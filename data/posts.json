@@ -7976,5 +7976,172 @@
     },
     "status": "pending",
     "created_at": "2026-11-28T08:30:24+00:00"
+  },
+  {
+    "id": "2c0aed36",
+    "topic": "Eastern Chalukyas",
+    "format": "history_heritage",
+    "text": "ఈశాన్య చలుక్యులు (వేంగి చలుక్యులు)\n7వ నుండి 12వ శతాబ్దాల వరకు వేంగి ప్రాంతాన్ని ఏకీకృతం చేసి, పిష్టాపురం, వేంగి, రాజమహేంద్రవరం వంటి రాజధానులను స్థాపించారు.\nవారి పాలనలో తెలుగు సంస్కృతి, సాహిత్యం, కవిత్వం, కళలు రెండవ భాగంలో వికసించి, ప్రారంభ తెలుగు కళాత్మక పునాది ఏర్పడింది.\nచలుక్యులు చోళులతో వివాహ బంధాలు కలిగి, భారతీయ వారసత్వానికి సుదీర్ఘ ప్రభావాన్ని వదిలారు.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguCulture",
+      "#EasternChalukyas",
+      "#AncientIndia",
+      "#TeluguHistory"
+    ],
+    "image": "data/images/2c0aed36.jpg",
+    "source_title": "Eastern Chalukyas",
+    "source_url": "https://en.wikipedia.org/wiki/Eastern_Chalukyas",
+    "facts_used": [
+      "The Eastern Chalukyas ruled parts of South India between the 7th and 12th centuries.",
+      "The five centuries of the Eastern Chalukya rule of Vengi saw the efflorescence of Telugu culture, literature, poetry and art during the later half of their rule.",
+      "Originally, the capital was located at Pishtapura, then moved to Vengi, and then to Rajamahendravaram.",
+      "They had marital relationship with Cholas."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Typo \"రెండర\" should be \"రెండవ\"; consider simplifying \"కళల విభాగాలు\" to \"కళలు\" for smoother flow."
+      ],
+      "final_text": "ఈశాన్య చలుక్యులు (వేంగి చలుక్యులు)\n7వ నుండి 12వ శతాబ్దాల వరకు వేంగి ప్రాంతాన్ని ఏకీకృతం చేసి, పిష్టాపురం, వేంగి, రాజమహేంద్రవరం వంటి రాజధానులను స్థాపించారు.\nవారి పాలనలో తెలుగు సంస్కృతి, సాహిత్యం, కవిత్వం, కళలు రెండవ భాగంలో వికసించి, ప్రారంభ తెలుగు కళాత్మక పునాది ఏర్పడింది.\nచలుక్యులు చోళులతో వివాహ బంధాలు కలిగి, భారతీయ వారసత్వానికి సుదీర్ఘ ప్రభావాన్ని వదిలారు."
+    },
+    "status": "pending",
+    "created_at": "2026-11-29T07:52:19+00:00"
+  },
+  {
+    "id": "a9e4b594",
+    "topic": "Vijayanagara Empire",
+    "format": "history_heritage",
+    "text": "కృష్ణదేవరాయ (1509‑1529)\nతన పరిపాలనలో విజయనగర సామ్రాజ్యం తెలుగు కవిత, నాటక, ఖగోళ‑గణిత‑వైద్య రచనలను విస్తరించి, సాహిత్య పరిపుష్టి కలిగించింది.\nవిజయనగర శిల్పకళలో చాళుక్య, హోయ్సల, పండ్య, చోళ శైలుల సమన్వయంతో రాజగోపురాలు, మందపాలు వంటి మహత్తర దేవాలయాలు నిర్మించబడ్డాయి.\nప్రాయోజిత కాలువలు, జలాశయాలు వ్యవసాయ‑నగర వృద్ధిని బలపరచి, సామ్రాజ్యానికి స్థిరత్వాన్ని ఇచ్చాయి.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#Vijayanagara",
+      "#IndianHistory",
+      "#TeluguCulture",
+      "#AncientIndia"
+    ],
+    "image": "data/images/a9e4b594.jpg",
+    "source_title": "Vijayanagara Empire",
+    "source_url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+    "facts_used": [
+      "Krishnadevaraya ruled from 1509 to 1529.",
+      "Court patronage stimulated literary production in Telugu.",
+      "Vijayanagara architecture combined Chalukya, Hoysala, Pandya and Chola styles and featured rajagopurams and mandapas.",
+      "The empire built state-sponsored irrigation canals and reservoirs that supported agriculture and urban growth."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Used English‑derived word \"స్పాన్సర్డ్\"; replaced with Telugu \"ప్రాయోజిత\". Minor grammatical smoothing."
+      ],
+      "final_text": "కృష్ణదేవరాయ (1509‑1529)\nతన పరిపాలనలో విజయనగర సామ్రాజ్యం తెలుగు కవిత, నాటక, ఖగోళ‑గణిత‑వైద్య రచనలను విస్తరించి, సాహిత్య పరిపుష్టి కలిగించింది.\nవిజయనగర శిల్పకళలో చాళుక్య, హోయ్సల, పండ్య, చోళ శైలుల సమన్వయంతో రాజగోపురాలు, మందపాలు వంటి మహత్తర దేవాలయాలు నిర్మించబడ్డాయి.\nప్రాయోజిత కాలువలు, జలాశయాలు వ్యవసాయ‑నగర వృద్ధిని బలపరచి, సామ్రాజ్యానికి స్థిరత్వాన్ని ఇచ్చాయి."
+    },
+    "status": "pending",
+    "created_at": "2026-11-29T07:53:25+00:00"
+  },
+  {
+    "id": "3c0d2404",
+    "topic": "Krishnadevaraya",
+    "format": "history_heritage",
+    "text": "కృష్ణదేవరాయ: తెలుగు సాహిత్య వికాసానికి దివ్య పాలకుడు\n1509‑1529 వరకు తులువు వంశపు మూడవ రాజుగా, విజయనగర సామ్రాట్‌గా సేవలందించారు.\nఅతని రాజ్యాన్ని తెలుగు సాహిత్యపు స్వర్ణయుగంగా మార్చి, అతను స్వయంగా 'అముక్తమాల్యద' రచించారు.\nఅశ్టదిగ్గజాలు—అల్లాసాని పేద్దన, ముక్కు తిమ్మన వంటి ఎనిమిది మహాకవులు—అతని సంరక్షణలో వికసించాయి.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguCulture",
+      "#Krishnadevaraya",
+      "#GoldenAge"
+    ],
+    "image": "data/images/3c0d2404.jpg",
+    "source_title": "Krishnadevaraya",
+    "source_url": "https://en.wikipedia.org/wiki/Krishnadevaraya",
+    "facts_used": [
+      "Krishnadevaraya reigned from 1509 to 1529.",
+      "He was the third ruler of the Tuluva dynasty.",
+      "His reign is regarded as a golden age of Telugu literature.",
+      "Krishnadevaraya composed the Telugu poetic work Amuktamalyada.",
+      "His court housed the Ashtadiggajas, eight legendary Telugu poets including Allasani Peddana and Mukku Timmana."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Plural form 'కృష్ణదేవరాయలు' corrected to singular 'కృష్ణదేవరాయ'"
+      ],
+      "final_text": "కృష్ణదేవరాయ: తెలుగు సాహిత్య వికాసానికి దివ్య పాలకుడు\n1509‑1529 వరకు తులువు వంశపు మూడవ రాజుగా, విజయనగర సామ్రాట్‌గా సేవలందించారు.\nఅతని రాజ్యాన్ని తెలుగు సాహిత్యపు స్వర్ణయుగంగా మార్చి, అతను స్వయంగా 'అముక్తమాల్యద' రచించారు.\nఅశ్టదిగ్గజాలు—అల్లాసాని పేద్దన, ముక్కు తిమ్మన వంటి ఎనిమిది మహాకవులు—అతని సంరక్షణలో వికసించాయి."
+    },
+    "status": "pending",
+    "created_at": "2026-11-29T07:55:30+00:00"
+  },
+  {
+    "id": "9f763231",
+    "topic": "అందని ద్రాక్ష పుల్లన",
+    "format": "saametha",
+    "text": "\"అందని ద్రాక్ష పుల్లన\"\nదూరంలో ఉన్న ద్రాక్ష పండ్లు పుల్లగా ఉంటాయని, చేరుకోలేని దాన్ని తక్కువగా భావించే మనసు.\nనిజాయితీతో స్వయాన్ని పరిశీలించి, సాధించలేనిదాన్ని అవమానించకుండా ఉండాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/9f763231.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "The grapes that are out of reach are sour.",
+      "Be honest with yourself and avoid belittling what you could not achieve."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-11-29T07:57:38+00:00"
+  },
+  {
+    "id": "220fc303",
+    "topic": "ఆకలి రుచి ఎరుగదు",
+    "format": "saametha",
+    "text": "ఆకలి రుచి ఎరుగదు\nనిజంగా ఆకలితో ఉన్నప్పుడు, ఏ ఆహారమైనా స్వాగతం; అవసరం ఎంచుకోవడాన్ని మించిపోతుంది.\nమనకు ఉన్నదానికి కృతజ్ఞత, అవసరంలో ఉన్నవారికి సహానుభూతి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#Gratitude"
+    ],
+    "image": "data/images/220fc303.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Hunger knows no taste.",
+      "When truly hungry, any food is welcome; need overrides choosiness.",
+      "Gratitude for what we have, and empathy for those in real need."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contained extra quotation marks; should match source proverb exactly.",
+        "Hashtag \"#TeluluSaamethalu\" is misspelled."
+      ],
+      "final_text": "ఆకలి రుచి ఎరుగదు\nనిజంగా ఆకలితో ఉన్నప్పుడు, ఏ ఆహారమైనా స్వాగతం; అవసరం ఎంచుకోవడాన్ని మించిపోతుంది.\nమనకు ఉన్నదానికి కృతజ్ఞత, అవసరంలో ఉన్నవారికి సహానుభూతి."
+    },
+    "status": "pending",
+    "created_at": "2026-11-29T07:58:59+00:00"
   }
 ]
