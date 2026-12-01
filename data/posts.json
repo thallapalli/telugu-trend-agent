@@ -8373,5 +8373,99 @@
     },
     "status": "pending",
     "created_at": "2026-11-30T09:06:47+00:00"
+  },
+  {
+    "id": "e751bb5c",
+    "topic": "పిట్ట కొంచెం కూత ఘనం",
+    "format": "saametha",
+    "text": "పిట్ట కొంచెం కూత ఘనం\nచిన్న పిట్ట యొక్క మధుర కూత ఘనంగా వినిపిస్తుంది; చిన్న వ్యక్తి కూడా గొప్ప సామర్థ్యం లేదా ప్రభావం కలిగి ఉంటాడు.\nపరిమాణం లేదా వయసు ఆధారంగా సామర్థ్యాన్ని నిర్ణయించకూడదని ఈ సామెత మనకు నేర్పుతుంది.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/e751bb5c.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "The bird is small but its call is mighty.",
+      "A small person can have great ability or presence.",
+      "Do not judge ability by size or age."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; should match the source proverb exactly.",
+        "Minor grammatical polishing needed for a more dignified cadence."
+      ],
+      "final_text": "పిట్ట కొంచెం కూత ఘనం\nచిన్న పిట్ట యొక్క మధుర కూత ఘనంగా వినిపిస్తుంది; చిన్న వ్యక్తి కూడా గొప్ప సామర్థ్యం లేదా ప్రభావం కలిగి ఉంటాడు.\nపరిమాణం లేదా వయసు ఆధారంగా సామర్థ్యాన్ని నిర్ణయించకూడదని ఈ సామెత మనకు నేర్పుతుంది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-01T16:34:35+00:00"
+  },
+  {
+    "id": "e8d25428",
+    "topic": "ఇల్లు కట్టి చూడు, పెళ్లి చేసి చూడు",
+    "format": "saametha",
+    "text": "\"ఇల్లు కట్టి చూడు, పెళ్లి చేసి చూడు\"\nఇల్లు నిర్మించడం, పెళ్లి ఏర్పాటుచేయడం వంటి పెద్ద పనులు, వాటిని స్వయంగా అనుభవించినప్పుడు మాత్రమే వాటి కష్టాన్ని గ్రహించగలం.\nఅందువల్ల, ఏ పెద్ద పనిని తీర్పు ఇవ్వడానికి ముందు, దాని పైన పెట్టిన శ్రమను గౌరవించాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/e8d25428.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Build a house and see; arrange a wedding and see.",
+      "Some tasks show their true difficulty only when you do them yourself.",
+      "Respect the effort behind big undertakings before judging them."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "English word 'undertaking' used in Telugu line; replace with pure Telugu."
+      ],
+      "final_text": "\"ఇల్లు కట్టి చూడు, పెళ్లి చేసి చూడు\"\nఇల్లు నిర్మించడం, పెళ్లి ఏర్పాటుచేయడం వంటి పెద్ద పనులు, వాటిని స్వయంగా అనుభవించినప్పుడు మాత్రమే వాటి కష్టాన్ని గ్రహించగలం.\nఅందువల్ల, ఏ పెద్ద పనిని తీర్పు ఇవ్వడానికి ముందు, దాని పైన పెట్టిన శ్రమను గౌరవించాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-01T16:35:25+00:00"
+  },
+  {
+    "id": "07a5c8bc",
+    "topic": "ఆలస్యం అమృతం విషం",
+    "format": "saametha",
+    "text": "\"ఆలస్యం అమృతం విషం\"\nఆలస్యం అమృతాన్ని విషంగా మార్చేస్తుంది; సమయానికి చేయని మంచి కూడా నాశనం అవుతుంది.\nకాబట్టి పనిని సమయానికి ప్రారంభించాలి, ఆలస్యం విలువను తగ్గిస్తుంది.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/07a5c8bc.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Delay turns nectar into poison.",
+      "Postponing good work wastes its value."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-01T16:35:59+00:00"
   }
 ]
