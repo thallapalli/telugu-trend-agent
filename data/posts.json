@@ -8467,5 +8467,175 @@
     },
     "status": "pending",
     "created_at": "2026-12-01T16:35:59+00:00"
+  },
+  {
+    "id": "e73d8d6f",
+    "topic": "Lepakshi Temple",
+    "format": "ancient_secrets",
+    "text": "లేపాక్షి వీరభద్ర ఆలయం\nలేపాక్షి గ్రామం ఆంధ్రప్రదేశ్‌లో, శ్రీ సత్యసాయి జిల్లాలో ఉంది.\nఇది హిందుపూర్ నుండి 15 km, కడిరి నుండి 82 km, బెంగళూరు నుండి 120 km దూరంలో ఉంది.\nవీరభద్ర ఆలయంలో వేలాడే స్తంభం వంటి అద్భుతాలు ఉన్నాయి.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#IndianArchitecture",
+      "#Lepakshi"
+    ],
+    "image": "data/images/e73d8d6f.jpg",
+    "source_title": "Lepakshi",
+    "source_url": "https://en.wikipedia.org/wiki/Lepakshi",
+    "facts_used": [
+      "Lepakshi is a village in the Sri Sathya Sai district of Andhra Pradesh, India.",
+      "It is situated 15 km eastward of Hindupur.",
+      "It is situated 82 km westward of Kadiri.",
+      "It is situated 120 km north of Bangalore.",
+      "The Veerabhadra Temple is located in the village.",
+      "The hanging pillar is mentioned as a wonder of Lepakshi."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Minor spelling/spacing improvements."
+      ],
+      "final_text": "లేపాక్షి వీరభద్ర ఆలయం\nలేపాక్షి గ్రామం ఆంధ్రప్రదేశ్‌లో, శ్రీ సత్యసాయి జిల్లాలో ఉంది.\nఇది హిందుపూర్ నుండి 15 km, కడిరి నుండి 82 km, బెంగళూరు నుండి 120 km దూరంలో ఉంది.\nవీరభద్ర ఆలయంలో వేలాడే స్తంభం వంటి అద్భుతాలు ఉన్నాయి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-02T21:55:40+00:00"
+  },
+  {
+    "id": "333dead0",
+    "topic": "Rudrama Devi",
+    "format": "history_heritage",
+    "text": "కాకతీయ రాజవంశం: రుద్రమ్మ దేవి\n1262‑1289 వరకు ఆమె తెలంగాణ‑ఆంధ్రప్రదేశ్ ప్రాంతాలను పాలించింది.\nగణపతి 1260లో ఆమెను సహ‑రాజుగా నియమించి, 1263లో ఏకైక శాసకగా స్థాపించాడు.\nవారంగల కోటను అంతర్గత గోడను ఎత్తి, బాహ్య గోడను కాలువతో చుట్టి బలపరిచింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguHistory",
+      "#Kakatiya",
+      "#RudramaDevi",
+      "#WarangalFort"
+    ],
+    "image": "data/images/333dead0.jpg",
+    "source_title": "Rudrama Devi",
+    "source_url": "https://en.wikipedia.org/wiki/Rudrama_Devi",
+    "facts_used": [
+      "Rudrama Devi reigned from 1262 to November 1289.",
+      "She ruled substantial parts of present-day Telangana and Andhra Pradesh.",
+      "Ganapati appointed her as co-regent around 1260 and she became sole ruler by 1263.",
+      "She strengthened Warangal Fort by raising its inner wall and constructing an outer wall surrounded by a moat."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Corrected spelling of Rudrama’s name and refined phrasing for dignity"
+      ],
+      "final_text": "కాకతీయ రాజవంశం: రుద్రమ్మ దేవి\n1262‑1289 వరకు ఆమె తెలంగాణ‑ఆంధ్రప్రదేశ్ ప్రాంతాలను పాలించింది.\nగణపతి 1260లో ఆమెను సహ‑రాజుగా నియమించి, 1263లో ఏకైక శాసకగా స్థాపించాడు.\nవారంగల కోటను అంతర్గత గోడను ఎత్తి, బాహ్య గోడను కాలువతో చుట్టి బలపరిచింది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-02T22:03:47+00:00"
+  },
+  {
+    "id": "8ecef847",
+    "topic": "Hampi",
+    "format": "history_heritage",
+    "text": "విజయనగర సామ్రాజ్యం – హంపి రాజధాని\n1336 నుండి 1565 వరకు హంపి విజయనగర (కర్నాటక) సామ్రాజ్య రాజధానిగా, గోడలతో కూడిన నగరంగా వికసించింది.\nపెర్సియన్, పోర్చుగీస్ ప్రయాణికుల వర్ణనల ప్రకారం, టుంగభద్ర నది తీరం వద్ద ఉన్న హంపి, అనేక దేవాలయాలు, వ్యవసాయభూములు, వాణిజ్య మార్కెట్లతో సంపన్న, మహత్తర నగరంగా నిలిచింది.\n1500 నాటికి, యునెస్కో ప్రకారం, 4,100 హెక్టార్ల విస్తీర్ణంలో 1,600కి పైగా అవశేషాలు – కోటలు, రాజ కుటుంబ సముదాయాలు, దేవాలయాలు, స్తంభ హాళ్లు, నీటి నిర్మాణాలు – కలిగిన ఒక శోభాయమాన, మహత్తర స్థలంగా గుర్తించబడింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#Hampi",
+      "#Vijayanagara",
+      "#IndianHistory",
+      "#AncientIndia"
+    ],
+    "image": "data/images/8ecef847.jpg",
+    "source_title": "Hampi",
+    "source_url": "https://en.wikipedia.org/wiki/Hampi",
+    "facts_used": [
+      "Hampi was the capital of the Vijayanagara (Karnata) Empire from 1336 to 1565.",
+      "It was a fortified city.",
+      "Chronicles describe Hampi as a prosperous, wealthy and grand city near the Tungabhadra River with numerous temples, farms and trading markets.",
+      "Hampi-Vijayanagara was estimated to be the world's second-largest city by 1500, after Beijing, and probably India's richest at that time, attracting traders from Persia and Portugal.",
+      "UNESCO describes the site as an austere, grandiose complex with more than 1,600 surviving remains including forts, royal and sacred complexes, temples, pillared halls and water structures.",
+      "The ruins spread over 4,100 hectares (16 sq mi)."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-02T22:05:37+00:00"
+  },
+  {
+    "id": "be64f897",
+    "topic": "పనిలేని మంగలి పిల్లి తల గొరిగినట్లు",
+    "format": "saametha",
+    "text": "\"పనిలేని మంగలి పిల్లి తల గొరిగినట్లు\"\nఅనవసరంగా ఖాళీ సమయం ఉన్నవారు, మంగలి పిల్లి తలను గొరిగేలా, అవసరంలేని పనిలోనే నిమగ్నమవుతారు.\nఅందువల్ల, అర్ధవంతమైన పనిలో తలపడాలి, ఖాళీ సమయాన్ని సార్థకంగా వినియోగించాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#MeaningfulWork",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/be64f897.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "The idle barber shaves the cat's head.",
+      "People with nothing to do busy themselves with pointless things.",
+      "Keep yourself engaged in meaningful work."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-02T22:06:31+00:00"
+  },
+  {
+    "id": "8a0ccadf",
+    "topic": "అతి సర్వత్ర వర్జయేత్",
+    "format": "saametha",
+    "text": "అతి సర్వత్ర వర్జయేత్\nఅధికం ఏ చోటైనా దూరం చేయాలి; మంచి విషయం కూడా అతిగా ఉంటే హాని కలిగిస్తుంది.\nజీవనంలో సమతౌల్యాన్ని, మితిని అనుసరించాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#Balance",
+      "#Moderation"
+    ],
+    "image": "data/images/8a0ccadf.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Excess is to be avoided everywhere.",
+      "Too much of anything, even a good thing, causes harm.",
+      "Seek balance and moderation in everything."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 includes extra quotation marks; should match proverb exactly."
+      ],
+      "final_text": "అతి సర్వత్ర వర్జయేత్\nఅధికం ఏ చోటైనా దూరం చేయాలి; మంచి విషయం కూడా అతిగా ఉంటే హాని కలిగిస్తుంది.\nజీవనంలో సమతౌల్యాన్ని, మితిని అనుసరించాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-02T22:10:05+00:00"
   }
 ]
