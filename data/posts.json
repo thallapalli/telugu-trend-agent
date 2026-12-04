@@ -8637,5 +8637,140 @@
     },
     "status": "pending",
     "created_at": "2026-12-02T22:10:05+00:00"
+  },
+  {
+    "id": "44f57817",
+    "topic": "Warangal Fort",
+    "format": "history_heritage",
+    "text": "కాకతీయుల వారంగల్ కోట\n12వ శతాబ్దంలో కాకతీయుల రాజధానిగా, గణపతిదేవ రాయి గోడలు, చతురస్ర బాస్టియన్లు, వలయాకార గోడలను నిర్మించి, రుద్రమదేవి, ప్రతాపరుద్ర II వాటిని మరింత బలపరిచారు.\n1309లో మలిక్ కఫూర్ 100,000 సైన్యంతో చుట్టి, అమిర్ ఖుస్రో వర్ణించిన బాహ్య మట్టి గోడ, లోతైన తడి, రాయి అంతర్గత కోట, చుట్టూ ఖాళీ నది (మొట్) రక్షణ.\nయునెస్కో తాత్కాలిక జాబితాలో చేరి, తెలంగాణ చిహ్నంగా కాకతీయ వంకర గోళం (Kakatiya Kala Thoranam) స్వీకరించబడింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#WarangalFort",
+      "#KakatiyaLegacy",
+      "#IndianHistory"
+    ],
+    "image": "data/images/44f57817.jpg",
+    "source_title": "Warangal Fort",
+    "source_url": "https://en.wikipedia.org/wiki/Warangal_Fort",
+    "facts_used": [
+      "Warangal Fort was the capital city of Kakatiya dynasty.",
+      "The fort appears to have existed since at least the 12th century when it was the capital of the Kakatiyas.",
+      "Ganapatideva replaced the earlier brick-walled structure with stone.",
+      "Rudrama Devi completed the stone construction.",
+      "Prataparudra II further strengthened the fort.",
+      "Ganapatideva, Rudrama Devi, and Prataparudra II added gateways, square bastions, and circular earthen walls.",
+      "In 1309 Malik Kafur attacked the fort with 100,000 men.",
+      "Amir Khusrow described the fortifications as a strong outer hardened mud structure with a deep ditch, an inner stone fortress, and a surrounding moat.",
+      "The fort is included in the tentative list of UNESCO World Heritage Site.",
+      "The Kakatiyan arch has been adopted and incorporated into the emblem of Telangana."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Minor grammatical smoothing and consistent terminology."
+      ],
+      "final_text": "కాకతీయుల వారంగల్ కోట\n12వ శతాబ్దంలో కాకతీయుల రాజధానిగా, గణపతిదేవ రాయి గోడలు, చతురస్ర బాస్టియన్లు, వలయాకార గోడలను నిర్మించి, రుద్రమదేవి, ప్రతాపరుద్ర II వాటిని మరింత బలపరిచారు.\n1309లో మలిక్ కఫూర్ 100,000 సైన్యంతో చుట్టి, అమిర్ ఖుస్రో వర్ణించిన బాహ్య మట్టి గోడ, లోతైన తడి, రాయి అంతర్గత కోట, చుట్టూ ఖాళీ నది (మొట్) రక్షణ.\nయునెస్కో తాత్కాలిక జాబితాలో చేరి, తెలంగాణ చిహ్నంగా కాకతీయ వంకర గోళం (Kakatiya Kala Thoranam) స్వీకరించబడింది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-04T01:36:32+00:00"
+  },
+  {
+    "id": "fc5cac89",
+    "topic": "ఏరు దాటాక తెప్ప తగలేసినట్లు",
+    "format": "saametha",
+    "text": "\"ఏరు దాటాక తెప్ప తగలేసినట్లు\"\nనది దాటిన తర్వాత తెప్పను దహనం చేయడం వంటి నిర్లక్ష్యం.\nసహాయం పొందిన వారిని మరచి, అవసరం ముగిసిన వెంటనే విడిచిపెట్టకండి; వారిని గౌరవించి, గుర్తుంచుకోండి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/fc5cac89.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Burning the raft after crossing the river.",
+      "Forgetting or discarding the help that got you across once the need is over.",
+      "Remember and respect those who helped you."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-04T01:37:36+00:00"
+  },
+  {
+    "id": "20d31267",
+    "topic": "ఆలస్యం అమృతం విషం",
+    "format": "saametha",
+    "text": "ఆలస్యం అమృతం విషం\nఆలస్యం చేయడం వల్ల అమృతం విషంగా మారుతుంది; సమయం పరిగణన లేకుండా మంచి కూడా నశిస్తుంది.\nకాబట్టి పనిని సమయానికి ప్రారంభించాలి; ఆలస్యం విలువను నష్టపరుస్తుంది.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/20d31267.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Delay turns nectar into poison.",
+      "Even a good thing is spoiled if it is done too late.",
+      "Act on time; postponing good work wastes its value."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; it must match the proverb exactly."
+      ],
+      "final_text": "ఆలస్యం అమృతం విషం\nఆలస్యం చేయడం వల్ల అమృతం విషంగా మారుతుంది; సమయం పరిగణన లేకుండా మంచి కూడా నశిస్తుంది.\nకాబట్టి పనిని సమయానికి ప్రారంభించాలి; ఆలస్యం విలువను నష్టపరుస్తుంది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-04T01:38:00+00:00"
+  },
+  {
+    "id": "3e079898",
+    "topic": "ఇంటి దొంగను ఈశ్వరుడైనా పట్టలేడు",
+    "format": "saametha",
+    "text": "ఇంటి దొంగను ఈశ్వరుడైనా పట్టలేడు\nఅంతర్గత వలయాల్లో దొంగను దేవుడు కూడా పట్టలేనని, లోపలికి వచ్చిన హానిని నిరోధించడం కష్టం అని అర్థం.\nఅందుకే మనకు ముఖ్యమైన విషయాలకు ఎవరు చేరుకుంటారు, ఏది అందిస్తారు అనే విషయంలో జాగ్రత్తగా ఉండాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#LifeLesson"
+    ],
+    "image": "data/images/3e079898.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Even God cannot catch the thief inside the house.",
+      "It is very hard to guard against harm from someone within one's own circle.",
+      "Be careful whom you trust with access to what matters."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; remove them.",
+        "Spelling error: \"అర్ధం\" should be \"అర్థం\"."
+      ],
+      "final_text": "ఇంటి దొంగను ఈశ్వరుడైనా పట్టలేడు\nఅంతర్గత వలయాల్లో దొంగను దేవుడు కూడా పట్టలేనని, లోపలికి వచ్చిన హానిని నిరోధించడం కష్టం అని అర్థం.\nఅందుకే మనకు ముఖ్యమైన విషయాలకు ఎవరు చేరుకుంటారు, ఏది అందిస్తారు అనే విషయంలో జాగ్రత్తగా ఉండాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-04T01:38:55+00:00"
   }
 ]
