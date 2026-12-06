@@ -8900,5 +8900,343 @@
     },
     "status": "pending",
     "created_at": "2026-12-05T08:29:31+00:00"
+  },
+  {
+    "id": "07efd450",
+    "topic": "Undavalli Caves",
+    "format": "ancient_secrets",
+    "text": "ఉండవల్లి గుహలు: పురాతన ఏకశిలా శిల్పకళా వైభవం\nగుంటూరు జిల్లాలో క్రీస్తుశకం 4–5వ శతాబ్దాలలో, విష్ణుకుండినుల కాలంలో ఇసుకరాయి కొండను తొలిచి నాలుగు అంతస్తుల గుహాలయంగా నిర్మించారు.\nరెండవ అంతస్తులో శేషనాగుపై శయనించిన భంగిమలో చెక్కిన 5 మీటర్ల పొడవైన విష్ణుమూర్తి విగ్రహం ప్రాచీన భారతీయ శిల్ప నైపుణ్యానికి నిదర్శనం.",
+    "hashtags": [
+      "#UndavalliCaves",
+      "#TeluguHeritage",
+      "#IndianArchitecture",
+      "#AncientIndia"
+    ],
+    "image": "data/images/07efd450.jpg",
+    "source_title": "Undavalli Caves",
+    "source_url": "https://en.wikipedia.org/wiki/Undavalli_Caves",
+    "facts_used": [
+      "The Undavalli Caves in Guntur district are monolithic rock-cut architecture carved out of solid sandstone hills in the 4th–5th centuries CE during the Vishnukundina dynasty era.",
+      "The monument is an impressive four-storey rock-cut temple.",
+      "The second storey features a 5-meter long statue of Vishnu in a reclining position on a serpent."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-06T07:58:25+00:00"
+  },
+  {
+    "id": "e2fcb78b",
+    "topic": "Krishnadevaraya",
+    "format": "history_heritage",
+    "text": "శ్రీకృష్ణదేవరాయలు: విజయనగర సామ్రాజ్య వైభవం\nతుళువ వంశానికి చెందిన కృష్ణదేవరాయల పాలనలో విజయనగరం రాజకీయ, సాంస్కృతిక శిఖరాలను అధిరోహించింది.\nస్వయంగా 'ఆముక్తమాల్యద'ను రచించి, అష్టదిగ్గజ కవులను ఆదరించి తెలుగు సాహిత్యానికి స్వర్ణయుగాన్ని అందించారు.\n'ఆంధ్రభోజుడు'గా ప్రసిద్ధి చెంది, ఉపఖండంలోనే అత్యంత శక్తివంతమైన చక్రవర్తిగా చరిత్రలో నిలిచారు.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguHistory",
+      "#Krishnadevaraya",
+      "#VijayanagaraEmpire"
+    ],
+    "image": "data/images/e2fcb78b.jpg",
+    "source_title": "Krishnadevaraya",
+    "source_url": "https://en.wikipedia.org/wiki/Krishnadevaraya",
+    "facts_used": [
+      "Krishnadevaraya was the ruler of the Tuluva dynasty in the Vijayanagara Empire.",
+      "He presided over the empire at its political and cultural zenith.",
+      "His reign is regarded as a golden age of Telugu literature.",
+      "Krishnadevaraya himself composed the Telugu poetic work Amuktamalyada.",
+      "His court was home to the Ashtadiggajas, eight legendary Telugu poets.",
+      "He was conferred with the honorific title Andhra Bhoja.",
+      "He was considered the most powerful ruler with the most extensive empire in the subcontinent during his time."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-06T08:00:41+00:00"
+  },
+  {
+    "id": "ca8d737e",
+    "topic": "Thousand Pillar Temple",
+    "format": "ancient_secrets",
+    "text": "హనుమకొండ వెయ్యి స్తంభాల గుడి: కాకతీయుల శిల్పకళా వైభవం\nకాకతీయ రాజు రుద్రదేవుని కాలంలో నిర్మితమైన ఈ త్రికూటాలయం నక్షత్రాకారంలో శివ, విష్ణు, సూర్య ప్రతిష్ఠలతో వెలసింది.\nవేయి స్తంభాలు, ఇసుక పునాది సాంకేతికత, ఏకశిలా డోలరైట్ నంది ఇక్కడి ప్రధాన విశేషాలు.\nడోలరైట్, గ్రానైట్ రాతి శిల్పాలలో కనిపించే తిరుగుడు యంత్రపు నునుపుదనం కాకతీయ శిల్పుల అద్భుత నైపుణ్యాన్ని చాటుతుంది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#KakatiyaArchitecture",
+      "#ThousandPillarTemple",
+      "#IndianArchitecture",
+      "#TelanganaHistory"
+    ],
+    "image": "data/images/ca8d737e.jpg",
+    "source_title": "Thousand Pillar Temple",
+    "source_url": "https://en.wikipedia.org/wiki/Thousand_Pillar_Temple",
+    "facts_used": [
+      "The Thousand Pillar Temple is located in Hanamakonda and was built by the order of Kakatiya king Rudra Deva.",
+      "The temple is star-shaped and a triple shrine (Trikutalaya) dedicated to Shiva, Vishnu, and Surya.",
+      "The temple has one thousand pillars, a monolithic dolerite Nandi, and used the sandbox technique for strengthening foundations.",
+      "Kakatiya sculptors demonstrated ingenuity through lathe turned and shiny polish in dolerite and granite stone sculpture."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-06T08:02:11+00:00"
+  },
+  {
+    "id": "d914a048",
+    "topic": "Chola Dynasty",
+    "format": "history_heritage",
+    "text": "చోళ సామ్రాజ్య మహా వైభవం\nకావేరీ నదీ లోయను కేంద్రంగా చేసుకుని, వీరు విస్తారమైన సముద్ర సామ్రాజ్యాన్ని పాలించారు.\nతుంగభద్ర నదికి దక్షిణాన ఉన్న ద్వీపకల్ప భారతదేశాన్ని ఏకం చేసి, 907 నుండి 1215 వరకు మూడు శతాబ్దాల పాటు పాలన సాగించారు.\nమొదటి రాజరాజ, రాజేంద్ర చోళుల కాలంలో దక్షిణ ఆసియా, ఆగ్నేయాసియాలలో సైనిక, ఆర్థిక, సాంస్కృతిక శక్తిగా విలసిల్లారు.",
+    "hashtags": [
+      "#CholaDynasty",
+      "#IndianHistory",
+      "#AncientIndia",
+      "#SouthIndianHistory"
+    ],
+    "image": "data/images/d914a048.jpg",
+    "source_title": "Chola dynasty",
+    "source_url": "https://en.wikipedia.org/wiki/Chola_dynasty",
+    "facts_used": [
+      "The Cholas ruled an expansive maritime empire with its heartland in the fertile valley of the Kaveri River.",
+      "They unified peninsular India south of the Tungabhadra River as one state for three centuries between 907 and 1215 CE.",
+      "Under Rajaraja I and Rajendra I, the empire became a military, economic and cultural powerhouse in South Asia and Southeast Asia."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-06T08:02:30+00:00"
+  },
+  {
+    "id": "b0f26d1a",
+    "topic": "Reddy Dynasty",
+    "format": "history_heritage",
+    "text": "కొండవీటి రెడ్డి రాజుల చారిత్రక వైభవం\nకాకతీయుల పతనం తర్వాత 1325 లో ప్రోలయ వేమారెడ్డి రెడ్డి రాజ్యాన్ని స్థాపించారు.\nకొండవీడు, కొండపల్లి వంటి దుర్భేద్యమైన గిరిదుర్గాలను నిర్మించి తమ నిర్మాణ కౌశలాన్ని చాటారు.\nకృష్ణా నది నుండి శ్రీశైల మల్లికార్జున స్వామి ఆలయానికి మెట్ల మార్గాన్ని నిర్మించి విశేష సేవలు అందించారు.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguHistory",
+      "#ReddyDynasty",
+      "#KondaveeduFort"
+    ],
+    "image": "data/images/b0f26d1a.jpg",
+    "source_title": "Reddi Kingdom",
+    "source_url": "https://en.wikipedia.org/wiki/Reddi_Kingdom",
+    "facts_used": [
+      "The Reddy Kingdom was established in about 1325 by Prolaya Vema Reddi in the post-Kakatiya period.",
+      "The Reddi kings were known for fort building skills, constructing major hill forts like Kondavidu and Kondapalli.",
+      "Prolaya Vema Reddi had a flight of steps built from the Krishna River to the Srisailam Mallikarjuna Swami temple."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-06T08:04:02+00:00"
+  },
+  {
+    "id": "1676da5b",
+    "topic": "ఆకలి రుచి ఎరుగదు",
+    "format": "saametha",
+    "text": "\"ఆకలి రుచి ఎరుగదు\"\nనిజమైన ఆకలి వేసినప్పుడు ఎలాంటి ఆహారమైనా సంతోషంగా స్వీకరిస్తాం; అవసరం ముందు ఎంపికలకు తావుండదు.\nమనకున్న దాని పట్ల కృతజ్ఞత కలిగి ఉండటం, నిజమైన అవసరంలో ఉన్నవారి పట్ల సానుభూతి చూపడమే దీని పరమార్థం.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#TeluguHeritage",
+      "#TeluguWisdom"
+    ],
+    "image": "data/images/1676da5b.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Hunger knows no taste.",
+      "When truly hungry, any food is welcome; need overrides choosiness.",
+      "The lesson is gratitude for what we have, and empathy for those in real need."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "The phrase 'స్వాగతింపబడుతుంది, అవసరం ఎంపికలను అధిగమిస్తుంది' is literal translationese; refined to natural, dignified Telugu cadence."
+      ],
+      "final_text": "\"ఆకలి రుచి ఎరుగదు\"\nనిజమైన ఆకలి వేసినప్పుడు ఎలాంటి ఆహారమైనా సంతోషంగా స్వీకరిస్తాం; అవసరం ముందు ఎంపికలకు తావుండదు.\nమనకున్న దాని పట్ల కృతజ్ఞత కలిగి ఉండటం, నిజమైన అవసరంలో ఉన్నవారి పట్ల సానుభూతి చూపడమే దీని పరమార్థం."
+    },
+    "status": "pending",
+    "created_at": "2026-12-06T08:04:48+00:00"
+  },
+  {
+    "id": "6b366857",
+    "topic": "ఆలస్యం అమృతం విషం",
+    "format": "saametha",
+    "text": "\"ఆలస్యం అమృతం విషం\"\nకాలయాపన చేస్తే అమృతం కూడా విషంగా మారుతుంది; ఎంత మంచి పనైనా బాగా ఆలస్యమైతే పాడవుతుంది.\nమంచి పనులను వాయిదా వేస్తే వాటి విలువ నశిస్తుంది, అందుకే సరైన సమయానికే ఆచరించాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#TeluguCulture",
+      "#TeluguWisdom"
+    ],
+    "image": "data/images/6b366857.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Delay turns nectar into poison.",
+      "Even a good thing is spoiled if it is done too late.",
+      "Act on time; postponing good work wastes its value."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-06T08:05:23+00:00"
+  },
+  {
+    "id": "c3a42d5d",
+    "topic": "పిట్ట కొంచెం కూత ఘనం",
+    "format": "saametha",
+    "text": "పిట్ట కొంచెం కూత ఘనం\nపిట్ట చిన్నది, కానీ దాని స్వరం ఘనంగా ఉంటుంది – చిన్నవారిలో కూడా మహత్తర సామర్థ్యం లేదా ప్రభావం ఉండవచ్చు.\nపరిమాణం, వయస్సు లేదా యువకుల స్థితి ఆధారంగా సామర్థ్యాన్ని అంచనా వేయకండి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/c3a42d5d.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "The bird is small but its call is mighty.",
+      "A small person can have great ability or presence.",
+      "Do not judge ability by size or age."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; should be exactly the proverb.",
+        "Minor phrasing improvement needed for dignified cadence."
+      ],
+      "final_text": "పిట్ట కొంచెం కూత ఘనం\nపిట్ట చిన్నది, కానీ దాని స్వరం ఘనంగా ఉంటుంది – చిన్నవారిలో కూడా మహత్తర సామర్థ్యం లేదా ప్రభావం ఉండవచ్చు.\nపరిమాణం, వయస్సు లేదా యువకుల స్థితి ఆధారంగా సామర్థ్యాన్ని అంచనా వేయకండి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-06T08:05:46+00:00"
+  },
+  {
+    "id": "2a6a44ee",
+    "topic": "పనిలేని మంగలి పిల్లి తల గొరిగినట్లు",
+    "format": "saametha",
+    "text": "పనిలేని మంగలి పిల్లి తల గొరిగినట్లు\nపనికి లేని వ్యక్తి, అవసరం లేని పనిలో తలపడుతాడు – ఇది అర్థం.\nఅనవసర పనులు మన శక్తిని వృథా చేస్తాయి.\nఅందువల్ల, అర్థవంతమైన పనిలో నిమగ్నమవ్వాలి అని పాఠం.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/2a6a44ee.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "People with nothing to do busy themselves with pointless things.",
+      "Keep yourself engaged in meaningful work."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; must match proverb exactly.",
+        "Spelling error: \"అర్ధం\" should be \"అర్థం\"."
+      ],
+      "final_text": "పనిలేని మంగలి పిల్లి తల గొరిగినట్లు\nపనికి లేని వ్యక్తి, అవసరం లేని పనిలో తలపడుతాడు – ఇది అర్థం.\nఅనవసర పనులు మన శక్తిని వృథా చేస్తాయి.\nఅందువల్ల, అర్థవంతమైన పనిలో నిమగ్నమవ్వాలి అని పాఠం."
+    },
+    "status": "pending",
+    "created_at": "2026-12-06T08:06:10+00:00"
+  },
+  {
+    "id": "a4737162",
+    "mode": "hacks",
+    "topic": "Windows clipboard history",
+    "format": "hack",
+    "text": "Clipboard history keeps up to 25 copied entries at up to 4 MB each.\nYou can also sync copied text across devices using your Microsoft account.\n\nComment \"HACK\" if you're trying this today.\nOfficial steps: https://support.microsoft.com/en-us/help/4464215",
+    "slides": {
+      "hook": "Access your **copied items** anytime with this built-in **Windows** shortcut.",
+      "problem": "Windows can store your last **25 copied entries** instead of just one.",
+      "step1": "Press **Windows logo key + V** on your keyboard, then select **Turn on**.",
+      "step2": "View up to 25 items, including **text**, **HTML**, and **bitmap** formats.",
+      "cta": "**Save** this post and **share** it with a friend who uses Windows."
+    },
+    "hashtags": [
+      "#windowstips",
+      "#windows11",
+      "#windows10",
+      "#pctricks",
+      "#techhacks",
+      "#productivitytips"
+    ],
+    "image": "data/images/a4737162_1.jpg",
+    "images": [
+      "data/images/a4737162_1.jpg",
+      "data/images/a4737162_2.jpg",
+      "data/images/a4737162_3.jpg",
+      "data/images/a4737162_4.jpg",
+      "data/images/a4737162_5.jpg"
+    ],
+    "source_title": "Windows clipboard history",
+    "source_url": "https://support.microsoft.com/en-us/help/4464215",
+    "facts_used": [
+      "To turn clipboard history on for the first time, press Windows logo key + V, then select 'Turn on'.",
+      "Clipboard history holds 25 copied entries.",
+      "Each item can be up to 4 MB.",
+      "Text, HTML, and bitmap formats are supported.",
+      "To sync across devices, turn on 'Clipboard history across your devices' in Clipboard settings and use the same Microsoft or work account on each device."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": []
+    },
+    "status": "pending",
+    "created_at": "2026-12-06T08:06:43+00:00"
   }
 ]
