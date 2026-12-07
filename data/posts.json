@@ -9238,5 +9238,77 @@
     },
     "status": "pending",
     "created_at": "2026-12-06T08:06:43+00:00"
+  },
+  {
+    "id": "f090c046",
+    "topic": "Mahanandi Temple",
+    "format": "ancient_secrets",
+    "text": "మహనంది దేవాలయం: సుదీర్ఘ కాలపు నీటి రహస్యం\nగర్భగృహంలో స్వయంభూ లింగం కిందనుండి నీరు ప్రవహించి, కాలమంతా స్థిరంగా ప్రవహిస్తుంది.\nప్రవేశ‑నిష్క్రమణల ద్వారా నీటి లోతు ఐదు అడుగులుగా నిలుపబడుతుంది, పూజారులకు శుద్ధి స్నానం లభిస్తుంది.\nవాహన నీరు 2,000 ఎకరాలు (8.1 km²) పంట పొలాలు, తోటలను సారంగా నింపి, గ్రామాన్ని సజీవంగా ఉంచుతుంది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#Mahanandi",
+      "#TempleArchitecture"
+    ],
+    "image": "data/images/f090c046.jpg",
+    "source_title": "Mahanandi",
+    "source_url": "https://en.wikipedia.org/wiki/Mahanandi",
+    "facts_used": [
+      "The water source originates at the Garbhagruha (inner shrine) just below Swayambhu Linga.",
+      "The water has a constant flow irrespective of the change of seasons.",
+      "The inlets and outlets of the tank are arranged so that the depth of the water is constantly kept at five feet.",
+      "The outgoing water irrigates 2,000 acres (8.1 km2) of fertile land surrounding the village."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Minor grammatical tweaks needed for natural flow."
+      ],
+      "final_text": "మహనంది దేవాలయం: సుదీర్ఘ కాలపు నీటి రహస్యం\nగర్భగృహంలో స్వయంభూ లింగం కిందనుండి నీరు ప్రవహించి, కాలమంతా స్థిరంగా ప్రవహిస్తుంది.\nప్రవేశ‑నిష్క్రమణల ద్వారా నీటి లోతు ఐదు అడుగులుగా నిలుపబడుతుంది, పూజారులకు శుద్ధి స్నానం లభిస్తుంది.\nవాహన నీరు 2,000 ఎకరాలు (8.1 km²) పంట పొలాలు, తోటలను సారంగా నింపి, గ్రామాన్ని సజీవంగా ఉంచుతుంది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-07T08:53:29+00:00"
+  },
+  {
+    "id": "7ed24a34",
+    "topic": "Western Chalukya Empire",
+    "format": "history_heritage",
+    "text": "పశ్చిమ చాళుక్య సామ్రాజ్యం: దేవాలయ శిల్పకళా పయనికులు\n10వ‑12వ శతాబ్దాల్లో పశ్చిమ చాళుక్యులు డెక్కన్‌లోని పశ్చిమ భాగాన్ని పాలించారు.\nకల్యాణి (ఇప్పటి బసవకల్యాణ) రాజధానితో, నర్మదా‑కావేరి వరకు విస్తరించిన వారు టుంగభద్ర తీరంలో కసివిస్వేశ్వర, లక్కుండి, మహాదేవ (ఇటాగి) వంటి దేవాలయాల్లో కొత్త, పరివర్తనశైలి శిల్పకళను సృష్టించారు.\nఈ శైలి ప్రారంభ చాళుక్య శైలి మరియు తరువాతి హోయ్సల వంశ శైలి మధ్య సేతుగా, దక్షిణ భారత శిల్పకళపై శాశ్వత ప్రభావాన్ని వదిలింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#IndianHistory",
+      "#TempleArchitecture",
+      "#WesternChalukyas",
+      "#DeccanCulture"
+    ],
+    "image": "data/images/7ed24a34.jpg",
+    "source_title": "Western Chalukya Empire",
+    "source_url": "https://en.wikipedia.org/wiki/Western_Chalukya_Empire",
+    "facts_used": [
+      "The Western Chalukya Empire ruled most of the western Deccan between the 10th and 12th centuries.",
+      "The capital was Kalyani, today Basavakalyan in the modern Bidar district of Karnataka.",
+      "Under Vikramaditya VI in the late 11th and early 12th centuries the empire reached its peak.",
+      "Western Chalukya architecture is a transitional style linking early Chalukya and later Hoysala architecture.",
+      "Most monuments are in districts bordering the Tungabhadra River in central Karnataka.",
+      "Well known examples include the Kasivisvesvara Temple, Lakkundi, Mallikarjuna Temple, Kuruvatti, Kalleshvara Temple, Bagali and the Mahadeva Temple, Itagi."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "కేవరి అనే పదాన్ని కావేరి గా సరిచేయాలి",
+        "టుంగభద్రా అనే పదంలో అదనపు స్వరచిహ్నం ఉంది; టుంగభద్ర గా మార్చవచ్చు"
+      ],
+      "final_text": "పశ్చిమ చాళుక్య సామ్రాజ్యం: దేవాలయ శిల్పకళా పయనికులు\n10వ‑12వ శతాబ్దాల్లో పశ్చిమ చాళుక్యులు డెక్కన్‌లోని పశ్చిమ భాగాన్ని పాలించారు.\nకల్యాణి (ఇప్పటి బసవకల్యాణ) రాజధానితో, నర్మదా‑కావేరి వరకు విస్తరించిన వారు టుంగభద్ర తీరంలో కసివిస్వేశ్వర, లక్కుండి, మహాదేవ (ఇటాగి) వంటి దేవాలయాల్లో కొత్త, పరివర్తనశైలి శిల్పకళను సృష్టించారు.\nఈ శైలి ప్రారంభ చాళుక్య శైలి మరియు తరువాతి హోయ్సల వంశ శైలి మధ్య సేతుగా, దక్షిణ భారత శిల్పకళపై శాశ్వత ప్రభావాన్ని వదిలింది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-07T09:03:34+00:00"
   }
 ]
