@@ -9310,5 +9310,40 @@
     },
     "status": "pending",
     "created_at": "2026-12-07T09:03:34+00:00"
+  },
+  {
+    "id": "72451c9c",
+    "topic": "Konark Sun Temple",
+    "format": "ancient_secrets",
+    "text": "కోణార్క్ సూర్య దేవాలయం\n1250 సి.ఇ.లో తూర్పు గంగా రాజు నరసింహ దేవ I చేత రాయి నుండి నిర్మించిన 30 మీటర్ల మహా చక్రవాహనము.\nఏడు గుర్రాలు, పన్నెండు జంటల చక్రాలు – ఇవి సూర్యుని ప్రయాణాన్ని, హిందూ క్యాలెండర్‌లో 12 నెలలను సూచిస్తాయి.\nఈ రాతి చక్రవాహనము సూర్యుని ప్రయాణాన్ని ప్రతిబింబిస్తుంది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#KonarkSunTemple",
+      "#IndianArchitecture",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/72451c9c.jpg",
+    "source_title": "Konark Sun Temple",
+    "source_url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+    "facts_used": [
+      "The temple is attributed to king Narasingha Deva I of the Eastern Ganga dynasty about 1250 CE.",
+      "The remains of the temple complex have the appearance of a 30‑metre high chariot with immense wheels and horses, all carved from stone.",
+      "The chariot's twelve pairs of wheels correspond to the 12 months of the Hindu calendar.",
+      "Surya is represented as traveling across the sky in a chariot drawn by seven horses."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Minor spacing and abbreviation issues; use Telugu script for CE and improve flow."
+      ],
+      "final_text": "కోణార్క్ సూర్య దేవాలయం\n1250 సి.ఇ.లో తూర్పు గంగా రాజు నరసింహ దేవ I చేత రాయి నుండి నిర్మించిన 30 మీటర్ల మహా చక్రవాహనము.\nఏడు గుర్రాలు, పన్నెండు జంటల చక్రాలు – ఇవి సూర్యుని ప్రయాణాన్ని, హిందూ క్యాలెండర్‌లో 12 నెలలను సూచిస్తాయి.\nఈ రాతి చక్రవాహనము సూర్యుని ప్రయాణాన్ని ప్రతిబింబిస్తుంది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-08T11:26:13+00:00"
   }
 ]
