@@ -9422,5 +9422,163 @@
     },
     "status": "pending",
     "created_at": "2026-12-09T12:01:37+00:00"
+  },
+  {
+    "id": "c84faec1",
+    "topic": "Eastern Chalukyas",
+    "format": "history_heritage",
+    "text": "తూర్పు చలుక్య రాజవంశం (చలుక్యులు వేంగి)\n7వ నుండి 12వ శతాబ్దం వరకు దక్షిణ భారతంలో పాలన చేసి, 1001 CE వరకు ఆంధ్రప్రదేశ్‌లోని వేంగి ప్రాంతాన్ని ఏకీకృతం చేశారు.\nపిష్టాపురం, వేంగి, రాజమహేంద్రావరం వంటి రాజధానులను మార్చి, వారి పాలనలో తెలుగు సాహిత్యం, కవిత్వం, కళల వికాసం జరిగింది.\nఈ సాంస్కృతిక వికాసం భవిష్యత్ తరాలకు శాశ్వత ప్రేరణగా నిలుస్తుంది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguCulture",
+      "#TeluguHistory",
+      "#AncientIndia"
+    ],
+    "image": "data/images/c84faec1.jpg",
+    "source_title": "Eastern Chalukyas",
+    "source_url": "https://en.wikipedia.org/wiki/Eastern_Chalukyas",
+    "facts_used": [
+      "Eastern Chalukyas, also known as the Chalukyas of Vengi, ruled parts of South India between the 7th and 12th centuries.",
+      "They ruled the Vengi region of present‑day Andhra Pradesh until around 1001 CE.",
+      "Their capital moved from Pishtapura to Vengi and later to Rajamahendravaram.",
+      "Five centuries of their rule saw the consolidation of the region and the efflorescence of Telugu literature, poetry and art."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-10T14:45:19+00:00"
+  },
+  {
+    "id": "931ce159",
+    "topic": "Iron Pillar",
+    "format": "ancient_secrets",
+    "text": "దిల్లీలోని ఇనుము స్తంభం\nఇది 7.21 మీటర్ల ఎత్తు కలిగి, ఆరు టన్నులకుపైగా బరువు కలిగిన మహాకృతి.\nచంద్రగుప్త II (సి. 375‑415) చేత నిర్మించబడింది; అధిక ఫాస్ఫరస్ ఐరన్‌పై ఏర్పడిన ఐరన్(III) హైడ్రోజన్ ఫాస్ఫేట్ హైడ్రేట్ పొర రస్ట్‌ను నిరోధిస్తుంది.\nఇది మొదట ఉడయగిరి గుహల వెలుపల ఉండి, 11వ శతాబ్దంలో అనంగపాల్ టోమర్ ద్వారా ప్రస్తుతం ఉన్న స్థలానికి మార్చబడింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#IndianArchitecture",
+      "#IronPillar",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/931ce159.jpg",
+    "source_title": "Iron pillar of Delhi",
+    "source_url": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi",
+    "facts_used": [
+      "The pillar is 7.21 metres high.",
+      "It weighs more than six tonnes.",
+      "It was constructed by Chandragupta II (reigned c. 375–415 CE).",
+      "Its corrosion resistance results from an even layer of crystalline iron(III) hydrogen phosphate hydrate forming on the high-phosphorus-content iron.",
+      "It is thought to have been moved to its present location by Anangpal Tomar in the 11th century."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-10T14:46:44+00:00"
+  },
+  {
+    "id": "5e6fa2d9",
+    "topic": "ఇంటి దొంగను ఈశ్వరుడైనా పట్టలేడు",
+    "format": "saametha",
+    "text": "\"ఇంటి దొంగను ఈశ్వరుడైనా పట్టలేడు\"\n\"ఇంటి లోపల దొంగను ఈశ్వరుడైనా పట్టలేనట్టుగా, పరిచయ వలయంలోని హాని నివారించడం చాలా కష్టం.\"\n\"అందుకే ముఖ్యమైన విషయాలకు ఎవరు ప్రవేశిస్తారు అనేది జాగ్రత్తగా ఎంపిక చేసుకోవాలి.\"",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#LifeLesson"
+    ],
+    "image": "data/images/5e6fa2d9.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Even God cannot catch the thief inside the house.",
+      "It is very hard to guard against harm from someone within one's own circle.",
+      "Be careful whom you trust with access to what matters."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-10T14:51:27+00:00"
+  },
+  {
+    "id": "bf6127eb",
+    "topic": "ఆలస్యం అమృతం విషం",
+    "format": "saametha",
+    "text": "\"ఆలస్యం అమృతం విషం\"\nఆలస్యం, మధురాన్ని విషంగా మార్చుతుంది; సమయానికి చేయకపోతే మంచి కూడా చెడిపోతుంది.\nకాబట్టి సమయానికి చర్య తీసుకోవాలి; ఆలస్యం విలువను వృథా చేస్తుంది.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/bf6127eb.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Delay turns nectar into poison.",
+      "Act on time; postponing good work wastes its value."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-10T14:52:21+00:00"
+  },
+  {
+    "id": "74ce36b0",
+    "topic": "ఏరు దాటాక తెప్ప తగలేసినట్లు",
+    "format": "saametha",
+    "text": "ఏరు దాటాక తెప్ప తగలేసినట్లు\nనది దాటడానికి సహాయపడిన తెప్పను, దాటిన తర్వాత దహనం చేసి నాశనం చేసే చర్య.\nసహాయమిచ్చినవారిని ఎప్పటికీ గుర్తుంచుకొని, గౌరవించాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#Respect",
+      "#CulturalWisdom"
+    ],
+    "image": "data/images/74ce36b0.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Burning the raft after crossing the river.",
+      "Forgetting or discarding the help that got you across once the need is over.",
+      "Remember and respect those who helped you."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; should be the proverb exactly as in the source."
+      ],
+      "final_text": "ఏరు దాటాక తెప్ప తగలేసినట్లు\nనది దాటడానికి సహాయపడిన తెప్పను, దాటిన తర్వాత దహనం చేసి నాశనం చేసే చర్య.\nసహాయమిచ్చినవారిని ఎప్పటికీ గుర్తుంచుకొని, గౌరవించాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-10T14:52:45+00:00"
   }
 ]
