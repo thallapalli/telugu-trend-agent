@@ -9580,5 +9580,171 @@
     },
     "status": "pending",
     "created_at": "2026-12-10T14:52:45+00:00"
+  },
+  {
+    "id": "fa1cb181",
+    "topic": "Alampur Navabrahma Temples",
+    "format": "ancient_secrets",
+    "text": "అలంపూర్ నవబ్రహ్మ దేవాలయాలు\n7వ‑9వ శతాబ్దాలలో నిర్మించబడిన, టుంగభద్ర నది ఒడ్డున ఉన్న తొమ్మిది రాయి దేవాలయ సమూహం.\nబాదామి చాళుక్యుల నాగర శైలి, కట్ రాక్‌తో నిర్మించిన, తూర్పు ముఖం కలిగిన సరళ చతురస్ర పథం.\nశివుడి భక్తి, వైష్ణవ, శక్తి అంశాలు కలిగిన సూక్ష్మ శిల్పాలు, పంచతంత్ర కథలను చిత్రించే ఫ్రైజ్‌లు.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#IndianArchitecture",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/fa1cb181.jpg",
+    "source_title": "Alampur Navabrahma Temples",
+    "source_url": "https://en.wikipedia.org/wiki/Alampur_Navabrahma_Temples",
+    "facts_used": [
+      "The Alampur Navabrahma Temples are a group of nine early Badami Chalukyan Hindu temples dated between the 7th and 9th centuries.",
+      "They are located at Alampuram in Telangana, near the meeting point of the Tungabhadra River and Krishna River.",
+      "The temples exemplify early North Indian Nagara style architecture with cut rock as the building block.",
+      "The temples have east-facing simple square plans.",
+      "The temples contain intricate carvings of Shaivism, Vaishnavism and Shaktism and friezes that narrate legends from the Panchatantra."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-11T15:35:24+00:00"
+  },
+  {
+    "id": "24b61da9",
+    "topic": "Qutb Shahi Dynasty",
+    "format": "history_heritage",
+    "text": "కుత్‌బ్ షాహీ వంశము (గోల్కొండ సుల్తాన్)\n1518లో స్థాపితమైన ఈ వంశం, 171 సంవత్సరాలు గోల్కొండ‑హైదరాబాద్ (చార్ మినార్) నగరాల్లో శిల్ప సౌందర్యాన్ని వికసింపజేసింది.\n17వ శతాబ్ద ప్రారంభంలో తెలుగు అధికారిక భాషగా స్థాపించబడింది, కోర్టులో తెలుగు సాహిత్యాన్ని విస్తృతంగా సంరక్షించారు.\nఅందువల్ల, వాస್ತುశిల్ప మహిమను తెలుగు కవితా సంపదతో కలిపి, దక్షిణ భారత సంస్కృతికి ముద్ర వేశారు.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguCulture",
+      "#QutbShahi",
+      "#DeccanArchitecture",
+      "#TeluguPoetry"
+    ],
+    "image": "data/images/24b61da9.jpg",
+    "source_title": "Golconda Sultanate",
+    "source_url": "https://en.wikipedia.org/wiki/Golconda_Sultanate",
+    "facts_used": [
+      "The Qutb Shahi dynasty was established in 1518 by Quli Qutb Shah.",
+      "The dynasty ruled Golconda for 171 years.",
+      "Golconda and Hyderabad (with Char Minar) were embellished by the Qutb Shahi sultans.",
+      "In the early 17th century Telugu was elevated to the status of the official language.",
+      "The Qutb Shahis patronised Telugu literature."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Minor grammatical and stylistic tweaks needed for dignified cadence."
+      ],
+      "final_text": "కుత్‌బ్ షాహీ వంశము (గోల్కొండ సుల్తాన్)\n1518లో స్థాపితమైన ఈ వంశం, 171 సంవత్సరాలు గోల్కొండ‑హైదరాబాద్ (చార్ మినార్) నగరాల్లో శిల్ప సౌందర్యాన్ని వికసింపజేసింది.\n17వ శతాబ్ద ప్రారంభంలో తెలుగు అధికారిక భాషగా స్థాపించబడింది, కోర్టులో తెలుగు సాహిత్యాన్ని విస్తృతంగా సంరక్షించారు.\nఅందువల్ల, వాస್ತುశిల్ప మహిమను తెలుగు కవితా సంపదతో కలిపి, దక్షిణ భారత సంస్కృతికి ముద్ర వేశారు."
+    },
+    "status": "pending",
+    "created_at": "2026-12-11T15:38:37+00:00"
+  },
+  {
+    "id": "d193a906",
+    "topic": "నిదానమే ప్రధానం",
+    "format": "saametha",
+    "text": "\"నిదానమే ప్రధానం\"\nజీవితంలో నిలకడగా ఉండటమే అన్నిటికన్నా ముఖ్యం.\nతొందరపాటు చర్యల కంటే ఓర్పుతో, జాగ్రత్తగా సాగే పనులే మేలైనవి.\nఆత్రుత వల్ల తప్పులు జరుగుతాయి, ఆలోచనతో నిదానంగా చేసే పని శాశ్వతంగా నిలుస్తుంది.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#TeluguCulture",
+      "#TeluguWisdom"
+    ],
+    "image": "data/images/d193a906.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Steadiness is what matters most.",
+      "Careful, patient progress beats hasty action.",
+      "Haste often causes mistakes; steady, thoughtful work lasts."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Minor grammatical tweak: replace \"పనే\" with \"పని\" for smoother flow."
+      ],
+      "final_text": "\"నిదానమే ప్రధానం\"\nజీవితంలో నిలకడగా ఉండటమే అన్నిటికన్నా ముఖ్యం.\nతొందరపాటు చర్యల కంటే ఓర్పుతో, జాగ్రత్తగా సాగే పనులే మేలైనవి.\nఆత్రుత వల్ల తప్పులు జరుగుతాయి, ఆలోచనతో నిదానంగా చేసే పని శాశ్వతంగా నిలుస్తుంది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-11T15:40:10+00:00"
+  },
+  {
+    "id": "cbbd14e4",
+    "topic": "చేతులు కాలాక ఆకులు పట్టుకున్నట్లు",
+    "format": "saametha",
+    "text": "చేతులు కాలాక ఆకులు పట్టుకున్నట్లు\nఅంటే, కాలాలు దహించాకే ఆకులను పట్టుకోవడం, చికిత్స ఆలస్యంగా చేయడం.\nకష్టాలు రాకముందే సిద్ధంగా ఉండి, ముందుగా జాగ్రత్తలు తీసుకోవాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/cbbd14e4.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Grabbing leaves after the hands are already burnt, a remedy applied too late.",
+      "Prepare and prevent before trouble arrives."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; should be the proverb exactly as in source."
+      ],
+      "final_text": "చేతులు కాలాక ఆకులు పట్టుకున్నట్లు\nఅంటే, కాలాలు దహించాకే ఆకులను పట్టుకోవడం, చికిత్స ఆలస్యంగా చేయడం.\nకష్టాలు రాకముందే సిద్ధంగా ఉండి, ముందుగా జాగ్రత్తలు తీసుకోవాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-11T15:40:35+00:00"
+  },
+  {
+    "id": "47ee8671",
+    "topic": "అందని ద్రాక్ష పుల్లన",
+    "format": "saametha",
+    "text": "\"అందని ద్రాక్ష పుల్లన\"\nఅందని ద్రాక్ష పండ్లు పుల్లగా ఉంటాయని అనుకోవడం, తమకు లభించని వాటిని చులకన చేసి చెప్పటం.\nసాధించలేని వాటిని తక్కువగా చెప్పకుండా, మనతో నిజాయితీగా ఉండాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguWisdom",
+      "#TeluguHeritage",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/47ee8671.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "The grapes that are out of reach are sour.",
+      "People run down what they cannot have.",
+      "Be honest with yourself and avoid belittling what you could not achieve."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Minor phrasing improvements; redundant wording in line 3."
+      ],
+      "final_text": "\"అందని ద్రాక్ష పుల్లన\"\nఅందని ద్రాక్ష పండ్లు పుల్లగా ఉంటాయని అనుకోవడం, తమకు లభించని వాటిని చులకన చేసి చెప్పటం.\nసాధించలేని వాటిని తక్కువగా చెప్పకుండా, మనతో నిజాయితీగా ఉండాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-11T15:41:36+00:00"
   }
 ]
