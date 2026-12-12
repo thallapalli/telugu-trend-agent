@@ -9746,5 +9746,257 @@
     },
     "status": "pending",
     "created_at": "2026-12-11T15:41:36+00:00"
+  },
+  {
+    "id": "6bf5894d",
+    "topic": "Ramappa Temple",
+    "format": "ancient_secrets",
+    "text": "రామప్ప దేవాలయం: కాకతీయుల నిర్మాణ నైపుణ్యం\n1213లో కాకతీయ సేనాని రేచర్ల రుద్రుని ఆధ్వర్యంలో నిర్మితమైన ఈ శివాలయం విశిష్ట సాంకేతికతకు నిదర్శనం.\nభూకంపాల తీవ్రతను తట్టుకునే విధంగా దీనికి సాండ్‌బాక్స్ పునాదులను నిర్మించారు.\nఈ ఆలయ విమాన గోపురాన్ని నీటిపై తేలే తేలికపాటి మట్టి ఇటుకలతో రూపొందించారు.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#RamappaTemple",
+      "#KakatiyaDynasty",
+      "#IndianArchitecture"
+    ],
+    "image": "data/images/6bf5894d.jpg",
+    "source_title": "Ramappa Temple",
+    "source_url": "https://en.wikipedia.org/wiki/Ramappa_Temple",
+    "facts_used": [
+      "Ramappa Temple was commissioned in 1213 by Recherla Rudra, a general of the Kakatiya dynasty, and is dedicated to Shiva.",
+      "The temple features a sandbox-style foundation designed to absorb seismic loads from earthquakes.",
+      "The temple's vimana was built with lightweight, buoyant clay bricks."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-12T15:01:16+00:00"
+  },
+  {
+    "id": "8d1bc06e",
+    "topic": "Satavahana Dynasty",
+    "format": "history_heritage",
+    "text": "దక్కన్ మహోన్నత సామ్రాజ్యం: శాతవాహనులు\nపురాణాలలో 'ఆంధ్రులు'గా పేర్కొనబడిన శాతవాహనులు దక్కన్ ప్రాంతంలో శాంతిని నెలకొల్పి విదేశీ దండయాత్రలను నిలువరించారు.\nతమ పాలకుల చిత్రాలతో కూడిన నాణేలను ముద్రించిన తొలి భారతీయ రాజవంశాలలో వీరు ప్రముఖులుగా నిలిచారు.\nగంగా మైదానం నుండి దక్షిణ భారతదేశం వరకు ఆలోచనలు, సంస్కృతి మరియు వాణిజ్య వారధిగా విశేష పాత్ర పోషించారు.",
+    "hashtags": [
+      "#Satavahanas",
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#IndianHistory"
+    ],
+    "image": "data/images/8d1bc06e.jpg",
+    "source_title": "Satavahana dynasty",
+    "source_url": "https://en.wikipedia.org/wiki/Satavahana_dynasty",
+    "facts_used": [
+      "The Satavahanas are referred to as the Andhras in the Puranas.",
+      "The Satavahanas established peace in the Deccan region and resisted the onslaught of foreign invaders.",
+      "The Satavahanas were early issuers of Indian state coinage struck with images of their rulers.",
+      "They formed a cultural bridge and played a vital role in trade and the transfer of ideas and culture to and from the Indo-Gangetic Plain to the southern tip of India."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-12T15:02:56+00:00"
+  },
+  {
+    "id": "f54c97b1",
+    "topic": "Lepakshi Temple",
+    "format": "ancient_secrets",
+    "text": "లేపాక్షి వీరభద్రస్వామి దేవాలయం\nకూర్మశైలం అనే తాబేలు ఆకారపు గ్రానైట్ రాతి గుట్టపై 16వ శతాబ్దంలో నిర్మితమైన విజయనగర శిల్పకళా వైభవం.\nఆలయ పైకప్పులు, స్తంభాలపై రామాయణ, మహాభారత, పురాణాల దృశ్యాలను వివరించే వర్ణచిత్రాలు ప్రకాశిస్తాయి.\nఒకే రాతిపై చెక్కబడిన ఇక్కడి భారీ నంది ప్రపంచంలోనే అతిపెద్ద ఏకశిలా శిల్పాలలో ఒకటిగా నిలిచింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#Lepakshi",
+      "#IndianArchitecture",
+      "#VijayanagaraEmpire"
+    ],
+    "image": "data/images/f54c97b1.jpg",
+    "source_title": "Veerabhadra Temple, Lepakshi",
+    "source_url": "https://en.wikipedia.org/wiki/Veerabhadra_Temple,_Lepakshi",
+    "facts_used": [
+      "The temple is dedicated to Virabhadra and located in Lepakshi, Andhra Pradesh.",
+      "Built in the 16th century, the architectural features of the temple are in the Vijayanagara style.",
+      "The temple is built on a hillock of granite rock in the shape of a tortoise, known as Kurma Saila.",
+      "The fresco paintings on columns and ceiling depict scenes from the Ramayana, Mahabharata, and Puranas in bright colours.",
+      "A very large Nandi carved from a single block of stone is said to be one of the largest of its type in the world."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-12T15:04:42+00:00"
+  },
+  {
+    "id": "c8faf699",
+    "topic": "Rani Rudrama Devi",
+    "format": "history_heritage",
+    "text": "కాకతీయ సామ్రాజ్ఞి రాణి రుద్రమదేవి\n'రుద్రదేవ మహారాజు' పేరిట నేటి తెలంగాణ, ఆంధ్రప్రదేశ్ ప్రాంతాలను సమర్థవంతంగా పాలించిన వీరవనిత.\nసేవునులు, గజపతుల దండయాత్రలను ధీటుగా తిప్పికొట్టి, కోల్పోయిన రాజ్యభాగాలను తిరిగి చేజిక్కించుకున్నారు.\nలోపలి గోడను మరింత ఎత్తు చేసి, కందకంతో కూడిన బాహ్య ప్రాకారాన్ని నిర్మించి ఓరుగల్లు కోటను సుదృఢం చేశారు.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#RudramaDevi",
+      "#KakatiyaDynasty",
+      "#IndianHistory"
+    ],
+    "image": "data/images/c8faf699.jpg",
+    "source_title": "Rudrama Devi",
+    "source_url": "https://en.wikipedia.org/wiki/Rudrama_Devi",
+    "facts_used": [
+      "Rudrama Devi ruled substantial parts of present-day Telangana and Andhra Pradesh under the regnal name Rudra-deva Maharaja.",
+      "She repulsed invasions by the Seunas (Yadavas) and the Gajapatis, and recovered lost territories.",
+      "She strengthened the Warangal Fort by raising its inner wall and constructing an outer wall surrounded by a moat."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-12T15:06:00+00:00"
+  },
+  {
+    "id": "10f301cb",
+    "topic": "Nagarjunakonda",
+    "format": "ancient_secrets",
+    "text": "నాగార్జునకొండ: ప్రాచీన విజయపురి వైభవం\nఇక్ష్వాకుల రాజధానిగా విలసిల్లిన ఈ ప్రాంతంలో 30కి పైగా బౌద్ధ విహారాలు వెలిశాయి.\nఇక్కడి బౌద్ధ విశ్వవిద్యాలయానికి చైనా, గాంధార, బెంగాల్, శ్రీలంకల నుండి విద్యార్థులు వచ్చేవారు.\nఅమరావతి శైలి శిల్పాలు, రోమన్ ప్రభావం గల అవశేషాలు నేడు నాగార్జునసాగర్ దీవిపై భద్రపరచబడ్డాయి.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#Nagarjunakonda",
+      "#AncientIndia",
+      "#TeluguHistory"
+    ],
+    "image": "data/images/10f301cb.jpg",
+    "source_title": "Nagarjunakonda",
+    "source_url": "https://en.wikipedia.org/wiki/Nagarjunakonda",
+    "facts_used": [
+      "The original name of Nagarjunakonda was Vijayapuri, established as a capital by the Ikshvaku dynasty.",
+      "During the early centuries, the site housed more than 30 Buddhist viharas.",
+      "It was the location of a large Buddhist monastic university complex attracting students from China, Gandhara, Bengal, and Sri Lanka.",
+      "The site features Amaravati style sculptures and secular palace reliefs showing Roman influence, which were excavated and transferred to an island formed by the Nagarjuna Sagar Dam."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-12T15:09:18+00:00"
+  },
+  {
+    "id": "024249af",
+    "topic": "Kakatiya Dynasty",
+    "format": "history_heritage",
+    "text": "కాకతీయ సామ్రాజ్యం: తెలుగు సాంస్కృతిక వైభవం\nతెలుగు నేలల సంస్కృతులను ఏకతాటిపైకి తెచ్చి, తెలుగు మాట్లాడే ప్రజల మధ్య సాంస్కృతిక బంధాన్ని కాకతీయులు పరిఢవిల్లేలా చేశారు.\nసాగునీటి కోసం వీరు మెట్ట ప్రాంతాలలో నిర్మించిన చెరువుల వ్యవస్థ నేటికీ ఉపయోగంలో ఉంది.\nపుట్టుకతో నిమిత్తం లేకుండా ప్రతిభతో ఎవరైనా నాయక హోదాను పొందేలా సమానత్వాన్ని చాటారు.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#KakatiyaDynasty",
+      "#TeluguHistory",
+      "#IndianHeritage"
+    ],
+    "image": "data/images/024249af.jpg",
+    "source_title": "Kakatiya dynasty",
+    "source_url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty",
+    "facts_used": [
+      "The Kakatiyas unified the distinct upland and lowland cultures of Telugu lands, which brought way for the cultural affinity between those who spoke the Telugu language to flourish.",
+      "The Kakatiya period introduced the construction of reservoirs for irrigation in the uplands called 'tanks', many of which are still in use today.",
+      "They were egalitarian in nature and anyone, regardless of birth, could acquire the nayaka title that denoted the warrior status."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-12T15:11:53+00:00"
+  },
+  {
+    "id": "5914d41e",
+    "topic": "పనిలేని మంగలి పిల్లి తల గొరిగినట్లు",
+    "format": "saametha",
+    "text": "\"పనిలేని మంగలి పిల్లి తల గొరిగినట్లు\"\nచేయడానికి ఏ పనీ లేనివారు నిరర్థకమైన విషయాలతో కాలాన్ని వృథా చేస్తారు.\nవ్యర్థమైన వ్యాపకాలకు దూరంగా ఉంటూ, ఎల్లప్పుడూ అర్థవంతమైన పనిలో నిమగ్నమై ఉండాలన్నదే ఇందులోని హితవు.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#TeluguCulture",
+      "#TeluguWisdom"
+    ],
+    "image": "data/images/5914d41e.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Proverb: పనిలేని మంగలి పిల్లి తల గొరిగినట్లు",
+      "Meaning: People with nothing to do busy themselves with pointless things.",
+      "Lesson: Keep yourself engaged in meaningful work."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-12T15:13:25+00:00"
+  },
+  {
+    "id": "b6fd0aee",
+    "topic": "ఇంటి దొంగను ఈశ్వరుడైనా పట్టలేడు",
+    "format": "saametha",
+    "text": "\"ఇంటి దొంగను ఈశ్వరుడైనా పట్టలేడు\"\nఇంటి లోపలి దొంగను సాక్షాత్తూ దేవుడైనా పట్టుకోలేడు; మన సొంత పరిధిలోని వారి నుంచే హాని ఎదురైతే దానిని నివారించడం ఎంతో కష్టం.\nఅందుకే అత్యంత ముఖ్యమైన విషయాలలో ఎవరిని నమ్మి ప్రవేశం కల్పిస్తున్నామో ఎల్లప్పుడూ జాగ్రత్తగా ఉండాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguWisdom",
+      "#TeluguCulture",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/b6fd0aee.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Even God cannot catch the thief inside the house.",
+      "It is very hard to guard against harm from someone within one's own circle.",
+      "Be careful whom you trust with access to what matters."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-12T15:14:24+00:00"
   }
 ]
