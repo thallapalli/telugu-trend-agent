@@ -10287,5 +10287,52 @@
     },
     "status": "pending",
     "created_at": "2026-12-13T14:01:25+00:00"
+  },
+  {
+    "id": "14a8b7f0",
+    "mode": "hacks",
+    "topic": "Gmail Undo Send",
+    "format": "hack",
+    "text": "After you hit send, Gmail shows ‘Message sent’ with an Undo option.\nSet the cancellation period (5, 10, 20, or 30 seconds) in Settings > See all settings and save.\nComment \"HACK\" if you're trying this today.\nOfficial steps: https://support.google.com/mail/answer/2819488",
+    "slides": {
+      "hook": "Never regret a sent email again with **Undo Send**",
+      "problem": "Sent the wrong email? You can pull it back with **Undo Send**",
+      "step1": "After sending, look for ‘Message sent’ bottom left and click **Undo**",
+      "step2": "Or adjust the **Undo Send** window to 5‑30 seconds in Settings > See all settings",
+      "cta": "SAVE this tip and SHARE with a friend who needs it"
+    },
+    "hashtags": [
+      "#GmailTips",
+      "#EmailHack",
+      "#Productivity",
+      "#UndoSend",
+      "#TechTricks"
+    ],
+    "image": "data/images/14a8b7f0_1.jpg",
+    "images": [
+      "data/images/14a8b7f0_1.jpg",
+      "data/images/14a8b7f0_2.jpg",
+      "data/images/14a8b7f0_3.jpg",
+      "data/images/14a8b7f0_4.jpg",
+      "data/images/14a8b7f0_5.jpg"
+    ],
+    "source_title": "Gmail Undo Send",
+    "source_url": "https://support.google.com/mail/answer/2819488",
+    "facts_used": [
+      "After you send a message, 'Message sent' appears at the bottom left with 'Undo' and 'View message' options.",
+      "Click 'Undo' within the cancellation window to retract the message.",
+      "Open Gmail on your computer, click the Settings gear in the top-right corner, and choose 'See all settings'.",
+      "Next to 'Undo Send', pick a send cancellation period of 5, 10, 20, or 30 seconds.",
+      "Scroll to the bottom and save your changes."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": []
+    },
+    "status": "pending",
+    "created_at": "2026-12-14T14:46:00+00:00"
   }
 ]
