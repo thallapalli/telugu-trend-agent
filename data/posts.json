@@ -10334,5 +10334,100 @@
     },
     "status": "pending",
     "created_at": "2026-12-14T14:46:00+00:00"
+  },
+  {
+    "id": "458e2ef1",
+    "topic": "Warangal Fort",
+    "format": "history_heritage",
+    "text": "వరంగల్ కోట: కాకతీయ సామ్రాజ్య వైభవం\n12వ శతాబ్దం నుండి కాకతీయుల రాజధానిగా విలసిల్లిన ఈ దుర్గం వారి విశిష్ట నిర్మాణ శైలికి నిదర్శనం.\nగణపతిదేవుడు, రుద్రమదేవి, ప్రతాపరుద్రుల కాలంలో రాతిగోడలు మరియు బురుజులతో ఈ కోట ఎంతో పటిష్టమైంది.\nఇక్కడి నాలుగు ప్రవేశ ద్వారాలైన కాకతీయ కళాతోరణాలు నేడు తెలంగాణ అధికారిక చిహ్నంగా నిలిచాయి.",
+    "hashtags": [
+      "#WarangalFort",
+      "#KakatiyaDynasty",
+      "#TeluguHeritage",
+      "#TeluguHistory"
+    ],
+    "image": "data/images/458e2ef1.jpg",
+    "source_title": "Warangal Fort",
+    "source_url": "https://en.wikipedia.org/wiki/Warangal_Fort",
+    "facts_used": [
+      "Warangal Fort served as the capital of the Kakatiya dynasty since at least the 12th century.",
+      "Ganapatideva, Rudrama Devi, and Prataparudra II built stone walls, gateways, and square bastions to strengthen the fort.",
+      "The Kakatiya Kala Thoranam arch from the fort was officially incorporated into the emblem of Telangana."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-15T19:54:16+00:00"
+  },
+  {
+    "id": "e2dad912",
+    "topic": "Kakatiya Kala Thoranam",
+    "format": "ancient_secrets",
+    "text": "కాకతీయ కళాతోరణం: శిల్పకళా అద్భుతం\n12వ శతాబ్దంలో స్వయంభూశివ ఆలయ ప్రవేశ ద్వారాలుగా నిలిచిన ఈ నాలుగు తోరణాలు కాకతీయుల నిర్మాణ నైపుణ్యానికి ప్రతీకలు.\n10 మీటర్ల ఎత్తు గల ఈ కట్టడంపై తామర మొగ్గలు, పూలమాలలు, పౌరాణిక జంతువులు మరియు పక్షుల సుందరమైన చెక్కడాలు ఉన్నాయి.\nప్రస్తుతం తెలంగాణ అధికారిక చిహ్నంగా నిలిచిన ఈ అద్భుత కట్టడం యునెస్కో తాత్కాలిక వారసత్వ జాబితాలో చోటు దక్కించుకుంది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TelanganaHistory",
+      "#IndianArchitecture",
+      "#KakatiyaDynasty"
+    ],
+    "image": "data/images/e2dad912.jpg",
+    "source_title": "Kakatiya Kala Thoranam",
+    "source_url": "https://en.wikipedia.org/wiki/Kakatiya_Kala_Thoranam",
+    "facts_used": [
+      "The arch was built around the 12th century during the rule of the Kakatiya dynasty as entrance gates to the Swayambhusiva temple.",
+      "The height of the gate is 10 metres and it features intricate carvings of lotus buds, looped garlands, mythical animals, and birds.",
+      "The arch is officially incorporated as the Emblem of Telangana and was included in the tentative list of UNESCO World Heritage Sites."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-15T19:56:35+00:00"
+  },
+  {
+    "id": "0a01404c",
+    "topic": "తాను ఒకటి తలిస్తే దైవం ఒకటి తలుస్తుంది",
+    "format": "saametha",
+    "text": "తాను ఒకటి తలిస్తే దైవం ఒకటి తలుస్తుంది\nఒకరు ఒక విషయాన్ని యోచిస్తారు, దైవం వేరే దారి చూపుతుంది; ఫలితాలు మన యోచనతో వేరుగా ఉండవచ్చు.\nఅందువల్ల, బాగా ప్రణాళిక చేసి, శ్రమతో పని చేసి, ఫలితం వేరుగా వచ్చినప్పటికీ శాంతిగా ఉండాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#LifeLesson",
+      "#TeluguWisdom"
+    ],
+    "image": "data/images/0a01404c.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "One plans one thing, fate decides another.",
+      "Results may differ from what we planned.",
+      "Plan well, work hard, and stay calm when outcomes differ."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; should match the proverb exactly."
+      ],
+      "final_text": "తాను ఒకటి తలిస్తే దైవం ఒకటి తలుస్తుంది\nఒకరు ఒక విషయాన్ని యోచిస్తారు, దైవం వేరే దారి చూపుతుంది; ఫలితాలు మన యోచనతో వేరుగా ఉండవచ్చు.\nఅందువల్ల, బాగా ప్రణాళిక చేసి, శ్రమతో పని చేసి, ఫలితం వేరుగా వచ్చినప్పటికీ శాంతిగా ఉండాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-15T20:03:39+00:00"
   }
 ]
