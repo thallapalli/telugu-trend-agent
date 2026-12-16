@@ -10429,5 +10429,234 @@
     },
     "status": "pending",
     "created_at": "2026-12-15T20:03:39+00:00"
+  },
+  {
+    "id": "05f95da1",
+    "topic": "Amaravati Stupa",
+    "format": "ancient_secrets",
+    "text": "అమరావతి మహాచేతి\nమూడవ శతాబ్దం బి.సి. నుండి 250 సి.ఇ. వరకు దశలవారీగా నిర్మించబడింది, 50 సి.ఇ.లో విస్తరించి కొత్త శిల్పాలు జోడించబడ్డాయి.\nనారింజ రాయి స్తంభాల్లోని సూక్ష్మ శిల్పాలు, బౌద్ధ కళను దక్షిణ భారత, శ్రీలంక, దక్షిణ‑ఆశియా దేశాలకు ప్రభావితం చేసాయి.\nఆ కాలంలో ఇది “బౌద్ధ ఆసియా లో అతిపెద్ద స్మారకము” గా, “ప్రారంభ భారత కళల మాణిక్యము” గా ప్రశంసించబడింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#BuddhistArt",
+      "#Amaravati",
+      "#AncientIndia",
+      "#IndianArchitecture"
+    ],
+    "image": "data/images/05f95da1.jpg",
+    "source_title": "Amaravati Stupa",
+    "source_url": "https://en.wikipedia.org/wiki/Amaravati_Stupa",
+    "facts_used": [
+      "Amarāvati Stupa was built in phases between the third century BCE and about 250 CE.",
+      "New sculptures replaced earlier ones beginning about 50 CE.",
+      "Its intricate limestone relief sculptures influenced Buddhist art in South India, Sri Lanka and Southeast Asia.",
+      "It was described as 'the greatest monument in Buddhist Asia' and 'the jewel in the crown of early Indian art'."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "English words \"lime stone\" and \"relief\" used; replace with Telugu equivalents."
+      ],
+      "final_text": "అమరావతి మహాచేతి\nమూడవ శతాబ్దం బి.సి. నుండి 250 సి.ఇ. వరకు దశలవారీగా నిర్మించబడింది, 50 సి.ఇ.లో విస్తరించి కొత్త శిల్పాలు జోడించబడ్డాయి.\nనారింజ రాయి స్తంభాల్లోని సూక్ష్మ శిల్పాలు, బౌద్ధ కళను దక్షిణ భారత, శ్రీలంక, దక్షిణ‑ఆశియా దేశాలకు ప్రభావితం చేసాయి.\nఆ కాలంలో ఇది “బౌద్ధ ఆసియా లో అతిపెద్ద స్మారకము” గా, “ప్రారంభ భారత కళల మాణిక్యము” గా ప్రశంసించబడింది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-16T11:58:59+00:00"
+  },
+  {
+    "id": "450508a7",
+    "topic": "Thousand Pillar Temple",
+    "format": "ancient_secrets",
+    "text": "హనుమకొండ వెయ్యి స్తంభాల గుడి\nకాకతీయ రాజు రుద్రదేవుని ఆదేశంతో నక్షత్రాకార శైలిలో నిర్మితమైన ఈ త్రికూటాలయం శివ, విష్ణు, సూర్యుల పవిత్ర మందిరం.\nశాండ్‌బాక్స్ విధానంతో బలపరిచిన పునాదులు, వెయ్యి స్తంభాలు, ఏకశిలా డోలరైట్ నంది ఇక్కడి ప్రత్యేకతలు.\nడోలరైట్ రాళ్లపై లేత్ పద్ధతిలో తీర్చిదిద్దిన విశిష్టమైన మెరుపు, సూక్ష్మ శిల్పకళ కాకతీయుల నిర్మాణ నైపుణ్యానికి నిదర్శనం.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#ThousandPillarTemple",
+      "#KakatiyaArchitecture",
+      "#AncientIndia"
+    ],
+    "image": "data/images/450508a7.jpg",
+    "source_title": "Thousand Pillar Temple",
+    "source_url": "https://en.wikipedia.org/wiki/Thousand_Pillar_Temple",
+    "facts_used": [
+      "Thousand Pillar Temple (Rudreswara Temple) is located in Hanamakonda.",
+      "Built by the order of Kakatiya king Rudra Deva as a star-shaped Trikutalaya dedicated to Shiva, Vishnu, and Surya.",
+      "It features foundations strengthened with sandbox technique, one thousand pillars, and a monolithic dolerite Nandi.",
+      "Features lathe-turned, shiny polish on dolerite and granite stone sculptures displaying adroit craftsmanship."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-16T12:04:16+00:00"
+  },
+  {
+    "id": "e5537de9",
+    "topic": "Vishnukundina Dynasty",
+    "format": "history_heritage",
+    "text": "విష్ణుకుండిన సామ్రాజ్య వైభవం\n5వ శతాబ్దం నుండి 7వ శతాబ్దం వరకు నేటి ఆంధ్రప్రదేశ్, తెలంగాణ, మహారాష్ట్ర, ఒడిశా ప్రాంతాలను పాలించిన ఘనమైన రాజవంశం.\nరెండవ మాధవ వర్మ పాలనలో అత్యున్నత రాజ్య విస్తరణతో స్వర్ణయుగాన్ని సాధించి, దక్కన్ ప్రాంత చరిత్రను విశేషంగా ప్రభావితం చేశారు.\nఇంద్రపాలనగరం, దెందులూరు, అమరావతిల కేంద్రంగా స్వతంత్ర శక్తిగా విలసిల్లి తమ పాలనా వైభవాన్ని చాటారు.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#Vishnukundina",
+      "#AncientIndia",
+      "#TeluguHistory"
+    ],
+    "image": "data/images/e5537de9.jpg",
+    "source_title": "Vishnukundina dynasty",
+    "source_url": "https://en.wikipedia.org/wiki/Vishnukundina_dynasty",
+    "facts_used": [
+      "The Vishnukundina dynasty ruled over parts of present-day Andhra Pradesh, Telangana, Maharashtra, and Odisha between the 5th and 7th centuries.",
+      "Their rule significantly shaped the history of the Deccan region.",
+      "Madhava Varma II was the most powerful ruler and under him the dynasty reached its golden age and greatest territorial extent.",
+      "They emerged as an independent power and ruled from capitals including Indrapalanagara, Denduluru, and Amaravati."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-16T12:04:52+00:00"
+  },
+  {
+    "id": "f7400718",
+    "topic": "Eastern Ganga Dynasty",
+    "format": "history_heritage",
+    "text": "తూర్పు గాంగుల చారిత్రక వైభవం\nకళింగ, ఉత్తరాంధ్ర ప్రాంతాలను పాలించిన తూర్పు గాంగుల 11, 12వ శతాబ్దాల నాటి రాతి శాసనాలు ప్రధానంగా తెలుగులోనే ఉన్నాయి.\nవాణిజ్య వ్యాపారాల ద్వారా సమకూరిన సంపదను వీరు మహోన్నత దేవాలయాల నిర్మాణానికి విశేషంగా వినియోగించారు.\nముఖలింగం మధుకేశ్వర, సింహాచలం నరసింహ ఆలయాలతో పాటు జగన్నాథ, కోణార్క్ సూర్య దేవాలయాలను నిర్మించి చరిత్రలో నిలిచారు.",
+    "hashtags": [
+      "#TeluguHistory",
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#IndianArchitecture"
+    ],
+    "image": "data/images/f7400718.jpg",
+    "source_title": "Eastern Ganga dynasty",
+    "source_url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty",
+    "facts_used": [
+      "The Eastern Ganga dynasty ruled from Kalinga over major parts of north Andhra Pradesh.",
+      "Most of the dynasty's stone inscriptions of the 11th and 12th centuries are in Telugu.",
+      "The kingdom prospered through trade and commerce and the wealth was mostly used in the construction of temples.",
+      "They built the Jagannath Temple of Puri, Konark Sun Temple, Madhukeshwara temple at Mukhalingam, and Varaha Lakshmi Narasimha temple at Simhachalam."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-16T12:07:44+00:00"
+  },
+  {
+    "id": "28a71046",
+    "topic": "అతి సర్వత్ర వర్జయేత్",
+    "format": "saametha",
+    "text": "అతి సర్వత్ర వర్జయేత్\nఅతి ఎక్కువను ప్రతి చోట వదలాలి; మంచి విషయమై ఉన్నప్పటికీ అతిగా చేస్తే హానికరం.\nఅందువల్ల ప్రతి పనిలో సమతుల్యత, మితి, సంతులనం పాటించాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#Balance",
+      "#Moderation"
+    ],
+    "image": "data/images/28a71046.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Excess is to be avoided everywhere.",
+      "Too much of anything, even a good thing, causes harm.",
+      "Seek balance and moderation in everything."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; must match proverb exactly.",
+        "Uses English loanword “మోడరేషన్” – replace with pure Telugu.",
+        "Minor punctuation/spacing adjustments needed."
+      ],
+      "final_text": "అతి సర్వత్ర వర్జయేత్\nఅతి ఎక్కువను ప్రతి చోట వదలాలి; మంచి విషయమై ఉన్నప్పటికీ అతిగా చేస్తే హానికరం.\nఅందువల్ల ప్రతి పనిలో సమతుల్యత, మితి, సంతులనం పాటించాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-16T12:09:14+00:00"
+  },
+  {
+    "id": "e6247840",
+    "topic": "కొండను తవ్వి ఎలుకను పట్టినట్లు",
+    "format": "saametha",
+    "text": "కొండను తవ్వి ఎలుకను పట్టినట్లు\nపర్వతాన్ని తవ్వి ఎలుకను పట్టుకోవడం లాంటి పెద్ద శ్రమ చిన్న ఫలితాన్ని ఇస్తుంది.\nలక్ష్యానికి సరిపడా శ్రమను ఎంపిక చేసి, ముందుగా యోచన చేయాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#LifeWisdom"
+    ],
+    "image": "data/images/e6247840.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Digging up a mountain to catch a mouse",
+      "A huge effort that gives a tiny result",
+      "Match the effort to the goal and plan before starting"
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "minor punctuation and word order in line 2"
+      ],
+      "final_text": "కొండను తవ్వి ఎలుకను పట్టినట్లు\nపర్వతాన్ని తవ్వి ఎలుకను పట్టుకోవడం లాంటి పెద్ద శ్రమ చిన్న ఫలితాన్ని ఇస్తుంది.\nలక్ష్యానికి సరిపడా శ్రమను ఎంపిక చేసి, ముందుగా యోచన చేయాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-16T12:09:39+00:00"
+  },
+  {
+    "id": "8f0bc42d",
+    "topic": "గోరంత దీపం కొండంత వెలుగు",
+    "format": "saametha",
+    "text": "\"గోరంత దీపం కొండంత వెలుగు\"\nచిన్న దీపం కూడా కొండలంత వెలుగు ప్రసరిస్తుంది; చిన్న సహాయం లేదా మంచి కార్యం గొప్ప మార్పును తెస్తుంది.\nకాబట్టి చిన్న దయా చర్యను కూడా తక్కువగా భావించకండి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#Kindness",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/8f0bc42d.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "A tiny lamp gives a mountain of light.",
+      "A small help or good deed can make a great difference.",
+      "Never think a small act of kindness is too small to matter."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-16T12:10:04+00:00"
   }
 ]
