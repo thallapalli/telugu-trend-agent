@@ -10658,5 +10658,229 @@
     },
     "status": "pending",
     "created_at": "2026-12-16T12:10:04+00:00"
+  },
+  {
+    "id": "299aa987",
+    "topic": "Vijayanagara Empire",
+    "format": "history_heritage",
+    "text": "విజయనగర సామ్రాజ్యం: దక్షిణ భారత వైభవం\n1336లో స్థాపించబడిన ఈ సామ్రాజ్యం శ్రీకృష్ణదేవరాయల పాలనలో మహోన్నత స్థాయికి చేరుకుంది.\nచాళుక్య, హొయసల, పాండ్య, చోళ శైలుల కలయికతో ఎత్తైన రాజగోపురాలు, స్తంభాల మండపాలతో అద్భుత దేవాలయాలను నిర్మించారు.\nతెలుగు, కన్నడ, తమిళ, సంస్కృత సాహిత్యాలకు మరియు కర్ణాటక సంగీత శాస్త్రీయ రూపకల్పనకు విశేష ఆదరణ కల్పించారు.",
+    "hashtags": [
+      "#VijayanagaraEmpire",
+      "#TeluguHeritage",
+      "#IndianHistory",
+      "#SouthIndianHistory"
+    ],
+    "image": "data/images/299aa987.jpg",
+    "source_title": "Vijayanagara Empire",
+    "source_url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+    "facts_used": [
+      "The Vijayanagara Empire was established in 1336.",
+      "The empire reached its peak under Krishnadevaraya.",
+      "Its architectural legacy is characterized by a synthesis of Chalukya, Hoysala, Pandya, and Chola forms with tall rajagopurams and pillared mandapas.",
+      "Court patronage stimulated literary production in Kannada, Telugu, Tamil, and Sanskrit.",
+      "Carnatic music developed into its classical structural framework during this era."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-17T06:23:37+00:00"
+  },
+  {
+    "id": "5142b8fe",
+    "topic": "Hampi",
+    "format": "ancient_secrets",
+    "text": "హంపి పురాతన రాళ్ల నిర్మాణం\n1336‑1565 వరకు విజయనగర సామ్రాజ్య రాజధానిగా, 1,600‑కుపైగా రాయి అవశేషాలు, కోటలు, స్తంభాలు, మందపాలు నిలిచాయి.\n1500 సంవత్సరానికి ప్రపంచంలో బీజింగ్‌కి తర్వాత రెండవ పెద్ద నగరంగా, పర్షియా, పోర్చుగల్‌ నుండి వాణిజ్యులు వచ్చి సంపదను పెంచారు.\nరాళ్ల గోడలు, నీటి నిర్మాణాలు, టుంగభద్ర నది ఒడ్డున 4,100 హెక్టార్ల (16 చదరపు మైలు) విస్తీర్ణంలో ఈ మహా సామ్రాజ్యం మహిమను చూపుతాయి.",
+    "hashtags": [
+      "#Hampi",
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#StoneArchitecture",
+      "#Vijayanagara"
+    ],
+    "image": "data/images/5142b8fe.jpg",
+    "source_title": "Hampi",
+    "source_url": "https://en.wikipedia.org/wiki/Hampi",
+    "facts_used": [
+      "Hampi was the capital of the Vijayanagara Empire from 1336 to 1565.",
+      "More than 1,600 surviving remains include forts, pillared halls, mandapas, etc.",
+      "By 1500 Hampi was estimated to be the world's second-largest city after Beijing.",
+      "Traders from Persia and Portugal visited Hampi.",
+      "The ruins spread over 4,100 hectares (16 square miles)."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "misspelling of ‘విజయనగర’ corrected",
+        "minor stylistic polishing"
+      ],
+      "final_text": "హంపి పురాతన రాళ్ల నిర్మాణం\n1336‑1565 వరకు విజయనగర సామ్రాజ్య రాజధానిగా, 1,600‑కుపైగా రాయి అవశేషాలు, కోటలు, స్తంభాలు, మందపాలు నిలిచాయి.\n1500 సంవత్సరానికి ప్రపంచంలో బీజింగ్‌కి తర్వాత రెండవ పెద్ద నగరంగా, పర్షియా, పోర్చుగల్‌ నుండి వాణిజ్యులు వచ్చి సంపదను పెంచారు.\nరాళ్ల గోడలు, నీటి నిర్మాణాలు, టుంగభద్ర నది ఒడ్డున 4,100 హెక్టార్ల (16 చదరపు మైలు) విస్తీర్ణంలో ఈ మహా సామ్రాజ్యం మహిమను చూపుతాయి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-17T06:24:01+00:00"
+  },
+  {
+    "id": "a92a29dc",
+    "topic": "Western Chalukya Empire",
+    "format": "history_heritage",
+    "text": "పశ్చిమ చాళుక్య సామ్రాజ్యం\n10వ‑12వ శతాబ్దాల్లో పశ్చిమ డెక్కన్‌లో శక్తివంతమైన రాజవంశంగా, కాళ్యాణి రాజధానితో విస్తరించింది.\nవిక్రమాదిత్య VI కాలంలో నర్మదా నుండి కావేరి వరకూ విస్తరించి, కళా‑వాస్తు రంగాల్లో కాసివిశ్వేశ్వర, లక్కుండి, మహాదేవ, ఇటాగి వంటి అనేక దేవాలయాలు నిర్మించారు.\nఈ దేవాలయాలు ప్రారంభ చాళుక్య శైలి, హోయ్సల శైలి మధ్య బంధం కలిగించే ‘మధ్య‑కాలపు’ వాస్తు శైలి, డెక్కన్‌లో శిల్పకళను కొత్త శిఖరానికి తీసుకెళ్ళాయి.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#IndianHistory",
+      "#DeccanArchitecture",
+      "#WesternChalukyas",
+      "#TempleArt"
+    ],
+    "image": "data/images/a92a29dc.jpg",
+    "source_title": "Western Chalukya Empire",
+    "source_url": "https://en.wikipedia.org/wiki/Western_Chalukya_Empire",
+    "facts_used": [
+      "The Western Chalukya Empire ruled most of the western Deccan between the 10th and 12th centuries.",
+      "The dynasty is called Kalyani Chalukya after its capital at Kalyani.",
+      "During the rule of Vikramaditya VI the empire spread from the Narmada River in the north to the Kaveri River in the south.",
+      "Western Chalukya architecture is a transitional style linking early Chalukya and later Hoysala architecture.",
+      "Examples of Western Chalukya temples include Kasivisvesvara, Lakkundi, Mahadeva Temple at Itagi."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Minor spelling and phrasing improvements needed."
+      ],
+      "final_text": "పశ్చిమ చాళుక్య సామ్రాజ్యం\n10వ‑12వ శతాబ్దాల్లో పశ్చిమ డెక్కన్‌లో శక్తివంతమైన రాజవంశంగా, కాళ్యాణి రాజధానితో విస్తరించింది.\nవిక్రమాదిత్య VI కాలంలో నర్మదా నుండి కావేరి వరకూ విస్తరించి, కళా‑వాస్తు రంగాల్లో కాసివిశ్వేశ్వర, లక్కుండి, మహాదేవ, ఇటాగి వంటి అనేక దేవాలయాలు నిర్మించారు.\nఈ దేవాలయాలు ప్రారంభ చాళుక్య శైలి, హోయ్సల శైలి మధ్య బంధం కలిగించే ‘మధ్య‑కాలపు’ వాస్తు శైలి, డెక్కన్‌లో శిల్పకళను కొత్త శిఖరానికి తీసుకెళ్ళాయి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-17T06:26:50+00:00"
+  },
+  {
+    "id": "4d8617cf",
+    "topic": "Chand Baori",
+    "format": "ancient_secrets",
+    "text": "చంద్ బావరి: పురాతన జల నిర్వహణ వైభవం\n8వ‑9వ శతాబ్దంలో నిర్మించబడిన, 30 మీ (100 అడుగుల) లోతు, 13 అంతస్తులు, 3,500 మెట్లు కలిగిన విపరీతమైన అడుగు బావరి.\nఉల్టా పిరమిడ్ శైలి, మూడు వైపులలో వజ్ర‑సమాన జ్యామితి, దిగువలో 5‑6 °C చల్లని గాలి, రాజా చందా పేరుతో.\nఒక వైపు హవెలి పావిలియన్‌లో రాజ కుటుంబానికి విశ్రాంతి స్థలం.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#Stepwell",
+      "#IndianArchitecture",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/4d8617cf.jpg",
+    "source_title": "Chand Baori",
+    "source_url": "https://en.wikipedia.org/wiki/Chand_Baori",
+    "facts_used": [
+      "Chand Baori is a stepwell situated in the village of Abhaneri in the Indian state of Rajasthan",
+      "It extends approximately 30 m (100 ft) into the ground",
+      "Its construction is dated to the 8th–9th centuries",
+      "It has 3500 steps cascading 13 stories deep into a massive tank at the bottom",
+      "It has been constructed in an upside-down pyramid style",
+      "It has exquisite diamond‑setting geometry of the cascading steps on three sides",
+      "At the bottom of the well, the air remains 5‑6 °C cooler than at the surface",
+      "One side of the well has a haveli pavilion and resting room for the royals",
+      "It is named after a local ruler of the Nikumbh dynasty called Raja Chanda"
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Use of English loan word “పావిలియన్”; replace with more Telugu‑friendly phrasing."
+      ],
+      "final_text": "చంద్ బావరి: పురాతన జల నిర్వహణ వైభవం\n8వ‑9వ శతాబ్దంలో నిర్మించబడిన, 30 మీ (100 అడుగుల) లోతు, 13 అంతస్తులు, 3,500 మెట్లు కలిగిన విపరీతమైన అడుగు బావరి.\nఉల్టా పిరమిడ్ శైలి, మూడు వైపులలో వజ్ర‑సమాన జ్యామితి, దిగువలో 5‑6 °C చల్లని గాలి, రాజా చందా పేరుతో.\nఒక వైపు హవెలి పావిలియన్‌లో రాజ కుటుంబానికి విశ్రాంతి స్థలం."
+    },
+    "status": "pending",
+    "created_at": "2026-12-17T06:29:27+00:00"
+  },
+  {
+    "id": "8aac8010",
+    "topic": "పనిలేని మంగలి పిల్లి తల గొరిగినట్లు",
+    "format": "saametha",
+    "text": "పనిలేని మంగలి పిల్లి తల గొరిగినట్లు\nఅర్ధం: పనిలేని మంగలి (బార్బర్) పిల్లి తలను గొరగడం, పనిలేని వారు నిరర్థక పనుల్లో నిమగ్నమవుతారు.\nపాఠం: అర్ధవంతమైన పనిలోనే మనం నిమగ్నమై ఉండాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#MeaningfulWork"
+    ],
+    "image": "data/images/8aac8010.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "The idle barber shaves the cat's head.",
+      "People with nothing to do busy themselves with pointless things.",
+      "Keep yourself engaged in meaningful work."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; it should match the proverb exactly as in the source."
+      ],
+      "final_text": "పనిలేని మంగలి పిల్లి తల గొరిగినట్లు\nఅర్ధం: పనిలేని మంగలి (బార్బర్) పిల్లి తలను గొరగడం, పనిలేని వారు నిరర్థక పనుల్లో నిమగ్నమవుతారు.\nపాఠం: అర్ధవంతమైన పనిలోనే మనం నిమగ్నమై ఉండాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-17T06:33:50+00:00"
+  },
+  {
+    "id": "2be1df0a",
+    "mode": "hacks",
+    "topic": "Chrome keyboard shortcuts",
+    "format": "hack",
+    "text": "Use Ctrl + Shift + T to bring back any closed tab instantly.\nJump to the address bar with Ctrl + L, Alt + D, or F6 for lightning‑fast navigation.\nComment \"HACK\" if you're trying this today.\nOfficial steps: https://support.google.com/chrome/answer/157179",
+    "slides": {
+      "hook": "Unlock Chrome speed with hidden keyboard shortcuts!",
+      "problem": "Closed tabs, typing URLs, or need private browsing?",
+      "step1": "Press **Ctrl + Shift + T** to instantly restore closed tabs.",
+      "step2": "Hit **Ctrl + L** (or **Alt + D**, **F6**) to jump to address bar.",
+      "cta": "Save this post and share with a friend who needs faster browsing!"
+    },
+    "hashtags": [
+      "#ChromeTips",
+      "#KeyboardShortcuts",
+      "#ProductivityHacks",
+      "#WebTools",
+      "#BrowserBoost"
+    ],
+    "image": "data/images/2be1df0a_1.jpg",
+    "images": [
+      "data/images/2be1df0a_1.jpg",
+      "data/images/2be1df0a_2.jpg",
+      "data/images/2be1df0a_3.jpg",
+      "data/images/2be1df0a_4.jpg",
+      "data/images/2be1df0a_5.jpg"
+    ],
+    "source_title": "Chrome keyboard shortcuts",
+    "source_url": "https://support.google.com/chrome/answer/157179",
+    "facts_used": [
+      "Ctrl + Shift + T reopens previously closed tabs in the order they were closed.",
+      "Ctrl + L, Alt + D, or F6 jumps to the address bar."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "The problem slide mentions 'need private browsing?' but the steps do not include the Incognito shortcut (Ctrl + Shift + N)."
+      ]
+    },
+    "status": "pending",
+    "created_at": "2026-12-17T06:34:19+00:00"
   }
 ]
