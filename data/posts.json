@@ -11045,5 +11045,305 @@
     },
     "status": "pending",
     "created_at": "2026-12-18T06:01:40+00:00"
+  },
+  {
+    "id": "da271634",
+    "topic": "Alampur Navabrahma Temples",
+    "format": "ancient_secrets",
+    "text": "ఆలంపూర్ నవబ్రహ్మ దేవాలయాలు: చాళుక్యుల వాస్తు వైభవం\nతుంగభద్ర నదీ తీరాన బాదామి చాళుక్యులు 7వ శతాబ్దంలో నిర్మించిన తొమ్మిది రాతి శివాలయాల అపురూప సముదాయం ఇది.\nతొలి నాగర శైలిలో, తూర్పు ముఖ చతురస్రాకార ప్రణాళికతో చెక్కిన రాతితో ఈ నిర్మాణాలు రూపొందించబడ్డాయి.\nశైవ, వైష్ణవ, శాక్త శిల్పాలతో పాటు పంచతంత్ర కథలు చెక్కిన ఈ ఆలయాలు తర్వాతి కాకతీయుల శైలిపై విశేష ప్రభావం చూపాయి.",
+    "hashtags": [
+      "#AlampurTemples",
+      "#TeluguHeritage",
+      "#BadamiChalukyas",
+      "#IndianArchitecture",
+      "#AncientIndia"
+    ],
+    "image": "data/images/da271634.jpg",
+    "source_title": "Alampur Navabrahma Temples",
+    "source_url": "https://en.wikipedia.org/wiki/Alampur_Navabrahma_Temples",
+    "facts_used": [
+      "The Navabrahma temples are a group of nine temples dedicated to Shiva, built by the Badami Chalukyas starting in the 7th century near the Tungabhadra River.",
+      "They exemplify early North Indian Nagara style architecture built using cut rock with east-facing simple square plans.",
+      "The temples feature carvings of Shaivism, Vaishnavism, Shaktism, and friezes narrating Panchatantra fables.",
+      "The temples were a significant influence on later era Kakatiya Hindu temples."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-19T05:36:39+00:00"
+  },
+  {
+    "id": "982e609a",
+    "topic": "Andhra Ikshvaku Dynasty",
+    "format": "history_heritage",
+    "text": "విజయపురి ఆంధ్ర ఇక్ష్వాకులు\n3వ, 4వ శతాబ్దాలలో కృష్ణా నదీ లోయలోని విజయపురి రాజధానిగా ఇక్ష్వాకులు పాలన సాగించారు.\nఈ రాజులు శైవులై అశ్వమేధం వంటి వైదిక క్రతువులు నిర్వహించారు.\nఇదే సమయంలో వీరి రాణుల సహకారంతో నాగార్జునకొండలో బౌద్ధ కట్టడాలు విశేషంగా విలసిల్లాయి.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguHistory",
+      "#AncientIndia",
+      "#Nagarjunakonda"
+    ],
+    "image": "data/images/982e609a.jpg",
+    "source_title": "Andhra Ikshvaku",
+    "source_url": "https://en.wikipedia.org/wiki/Andhra_Ikshvaku",
+    "facts_used": [
+      "The Ikshvaku dynasty ruled in the eastern Krishna River valley from Vijayapuri (modern Nagarjunakonda) during the 3rd and 4th centuries CE.",
+      "The Ikshvaku kings were Shaivites and performed Vedic sacrifices such as Ashvamedha.",
+      "Buddhism flourished during their reign, and several Ikshvaku queens contributed to building Buddhist monuments at Nagarjunakonda."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-19T05:37:33+00:00"
+  },
+  {
+    "id": "3c1bf06e",
+    "topic": "Belum Caves",
+    "format": "ancient_secrets",
+    "text": "బెలుం గుహలు: భూగర్భ సహజ అద్భుతం\nనంద్యాల జిల్లాలో 3.23 కిలోమీటర్ల మేర విస్తరించిన బెలుం గుహలు, భారతదేశంలో రెండవ అతిపెద్ద గుహ వ్యవస్థ.\nభూగర్భ జలాలు, ప్రాచీన చిత్రావతి నది ప్రవాహాల వల్ల సున్నపురాతితో కూడిన వింతైన సహజ రూపాలు ఇక్కడ ఏర్పడ్డాయి.\nక్రీస్తుపూర్వం 4500 నాటి మానవ ఆనవాళ్లతో పాటు, ఇవి బౌద్ధ మరియు జైన సన్యాసుల నివాసంగా అలరారాయి.",
+    "hashtags": [
+      "#BelumCaves",
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#AndhraPradesh"
+    ],
+    "image": "data/images/3c1bf06e.jpg",
+    "source_title": "Belum Caves",
+    "source_url": "https://en.wikipedia.org/wiki/Belum_Caves",
+    "facts_used": [
+      "Belum Caves are located in Nandyal district of Andhra Pradesh and extend over 3.23 km, making them the second-largest cave network in India.",
+      "The caves were formed by dissolution of limestone by groundwater and sediment deposited by the historical Chitravathi River.",
+      "Archaeological evidence indicates human activity as early as 4500 BCE, and the site was later occupied by Buddhist and Jain ascetics."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-19T05:39:27+00:00"
+  },
+  {
+    "id": "76272b12",
+    "topic": "Rajaraja Narendra",
+    "format": "history_heritage",
+    "text": "రాజరాజ నరేంద్రుడు - తూర్పు చాళుక్యుల వైభవం\nవేంగి దేశాన్ని పాలించిన ఈ ప్రభువు రాజమహేంద్రవరం నగరాన్ని స్థాపించారు.\nతన గురువు, ఆస్థాన కవి అయిన నన్నయ్య భట్టారకుడిని మహాభారతాన్ని తెలుగులోకి అనువదించాల్సిందిగా కోరారు.\nతెలుగు, సంస్కృత భాషలను ఆదరించి 'ఆంధ్ర మహాభారతం' రచనకు మార్గం సుగమం చేశారు.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguHistory",
+      "#RajarajaNarendra",
+      "#AndhraMahabharatam"
+    ],
+    "image": "data/images/76272b12.jpg",
+    "source_title": "Rajaraja Narendra",
+    "source_url": "https://en.wikipedia.org/wiki/Rajaraja_Narendra",
+    "facts_used": [
+      "Rajaraja Narendra was an Eastern Chalukya king of the Vengi kingdom.",
+      "He founded the city of Rajahmahendravaram.",
+      "He requested his teacher, advisor, and court poet Nannayya Bhattaraka to translate the Mahabharata into Telugu as Andhra Mahabharatam.",
+      "He promoted the Telugu and Sanskrit languages and contributed to cultural heritage."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-19T05:41:42+00:00"
+  },
+  {
+    "id": "3b9acd91",
+    "topic": "Srikalahasti Temple",
+    "format": "ancient_secrets",
+    "text": "శ్రీకాళహస్తి ఆలయం: వాయు లింగ వైభవం\nపంచభూత స్థలాలలో గాలికి ప్రతీకగా నిలిచే వాయు లింగ క్షేత్రం శ్రీకాళహస్తి.\nగర్భగుడిలోని లింగం ఘనీభవించిన కర్పూర శిలగా ప్రతీతి; ఎన్నో దీపాల వెలుగులో ఉన్నా ఈ లింగం అగ్నికి ఆహుతి కాకపోవడం విశేషం.\nపాము, ఏనుగు దంతాలు, సాలీడు రూపాల చెక్కడాలతో కూడిన ఈ పవిత్ర లింగం పశ్చిమాభిముఖంగా కొలువై ఉంది.",
+    "hashtags": [
+      "#Srikalahasti",
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#IndianArchitecture"
+    ],
+    "image": "data/images/3b9acd91.jpg",
+    "source_title": "Srikalahasteeswara temple",
+    "source_url": "https://en.wikipedia.org/wiki/Srikalahasteeswara_temple",
+    "facts_used": [
+      "Srikalahasti temple is known for its Vayu Lingam representing wind, as one of the Pancha Bhuta Sthalams.",
+      "The Shiva Linga is believed to be the solidification of camphor.",
+      "The lingam is lit by many lamps in the sanctum and miraculously never caught fire despite camphor being flammable.",
+      "The lingam represents the snake, the tusks of the elephant, and has the carving of the spider, and the sanctum faces west."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-19T05:45:20+00:00"
+  },
+  {
+    "id": "1ebee3a9",
+    "topic": "Rani ki Vav",
+    "format": "ancient_secrets",
+    "text": "రాణీ కీ వావ్: భూగర్భంలోని శిల్ప కళాద్భుతం\nగుజరాత్‌లోని పటాన్‌లో మారు-గుర్జర శైలిలో నిర్మితమైన ఈ ఏడంతస్తుల దిగుడుబావి, నీటి పవిత్రతను చాటే తలకిందుల దేవాలయంగా రూపుదిద్దుకుంది.\nసుమారు 28 మీటర్ల లోతు ఉండే ఈ కట్టడంలో 500కు పైగా ప్రధాన శిల్పాలు, వెయ్యికి పైగా ఉప శిల్పాలు కొలువుదీరాయి.\n11వ శతాబ్దపు చాళుక్యుల కాలానికి చెందిన ఈ చారిత్రక నిర్మాణం యునెస్కో ప్రపంచ వారసత్వ సంపదగా గుర్తింపు పొందింది.",
+    "hashtags": [
+      "#RanikiVav",
+      "#AncientIndia",
+      "#IndianArchitecture",
+      "#HeritageOfIndia"
+    ],
+    "image": "data/images/1ebee3a9.jpg",
+    "source_title": "Rani ki Vav",
+    "source_url": "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+    "facts_used": [
+      "Rani ki Vav in Patan, Gujarat was built in the Maru-Gurjara architectural style during the 11th-century Chaulukya dynasty.",
+      "It is designed as an underground shrine or inverted temple divided into seven stair levels, symbolizing the sanctity of water.",
+      "It is approximately 28 metres deep and contains more than 500 principal sculptures and over a thousand minor ones.",
+      "It is listed as a UNESCO World Heritage Site."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-19T05:50:58+00:00"
+  },
+  {
+    "id": "f05ac7e0",
+    "topic": "ఇల్లు కట్టి చూడు, పెళ్లి చేసి చూడు",
+    "format": "saametha",
+    "text": "\"ఇల్లు కట్టి చూడు, పెళ్లి చేసి చూడు\"\nఇల్లు నిర్మించడంలో, పెళ్లి ఏర్పాటులో నిజమైన కష్టాన్ని స్వయంగా అనుభవిస్తేనే తెలుసుకోవచ్చు.\nపెద్ద పనుల వెనుక ఉన్న శ్రమను గౌరవించి, ముందుగా తీర్పు ఇవ్వకూడదు.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/f05ac7e0.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Build a house and see; arrange a wedding and see.",
+      "Some tasks show their true difficulty only when you do them yourself.",
+      "Respect the effort behind big undertakings before judging them."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-19T05:51:58+00:00"
+  },
+  {
+    "id": "4d5b4e40",
+    "topic": "తనదాకా వస్తే గానీ తెలియదు",
+    "format": "saametha",
+    "text": "\"తనదాకా వస్తే గానీ తెలియదు\"\nతాత్పర్యం: ఇతరుల బాధను స్వయంగా అనుభవించకపోతే అర్ధం చేసుకోవడం కష్టం.\nజీవన సత్యం: కఠిన అనుభవం ద్వారా కాకుండా, ముందుగా సహానుభూతి చూపించాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#Empathy"
+    ],
+    "image": "data/images/4d5b4e40.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "One does not understand until it comes to oneself.",
+      "We grasp another's hardship only when we face it yourself.",
+      "Practice empathy before you have to learn it the hard way."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-19T05:52:51+00:00"
+  },
+  {
+    "id": "6d960251",
+    "mode": "hacks",
+    "topic": "Windows clipboard history",
+    "format": "hack",
+    "text": "Turn on Clipboard history with Windows + V and keep 25 copies, up to 4 MB each.\nSync text across devices by enabling it in Settings > System > Clipboard.\nComment \"HACK\" if you're trying this today.\nOfficial steps: https://support.microsoft.com/en-us/help/4464215",
+    "slides": {
+      "hook": "Secret Windows **Clipboard** trick: recall up to 25 copies instantly",
+      "problem": "Turn on **Clipboard** history to store up to 25 items",
+      "step1": "Press Windows+V and tap **Turn on**",
+      "step2": "Access up to 25 recent **text**, **HTML**, or **bitmap** entries",
+      "cta": "Save this, share with a friend who needs smarter pasting"
+    },
+    "hashtags": [
+      "#WindowsTips",
+      "#ClipboardHack",
+      "#Productivity",
+      "#TechTricks",
+      "#PCShortcuts"
+    ],
+    "image": "data/images/6d960251_1.jpg",
+    "images": [
+      "data/images/6d960251_1.jpg",
+      "data/images/6d960251_2.jpg",
+      "data/images/6d960251_3.jpg",
+      "data/images/6d960251_4.jpg",
+      "data/images/6d960251_5.jpg"
+    ],
+    "source_title": "Windows clipboard history",
+    "source_url": "https://support.microsoft.com/en-us/help/4464215",
+    "facts_used": [
+      "To turn clipboard history on for the first time, press Windows logo key + V, then select 'Turn on'.",
+      "Clipboard history holds 25 copied entries.",
+      "Each item can be up to 4 MB.",
+      "Text, HTML, and bitmap formats are supported.",
+      "To sync across devices, turn on 'Clipboard history across your devices' in Clipboard settings and use the same Microsoft or work account on each device.",
+      "The automatic sync option covers text only.",
+      "The setting is at Start > Settings > System > Clipboard."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": []
+    },
+    "status": "pending",
+    "created_at": "2026-12-19T05:53:15+00:00"
   }
 ]
