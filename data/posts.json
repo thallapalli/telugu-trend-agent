@@ -11345,5 +11345,227 @@
     },
     "status": "pending",
     "created_at": "2026-12-19T05:53:15+00:00"
+  },
+  {
+    "id": "a359965b",
+    "topic": "Satavahana dynasty",
+    "format": "history_heritage",
+    "text": "శాతవాహన సామ్రాజ్య వైభవం\nదక్కన్ ప్రాంతంలో శాంతిని నెలకొల్పి, గంగా మైదానం నుండి దక్షిణ భారతదేశం వరకు సంస్కృతి, ఆలోచనలు మరియు వాణిజ్యానికి వారధిగా నిలిచారు.\nతమ పాలకుల చిత్రాలతో నాణేలను ముద్రించిన తొలి భారతీయ రాజవంశాలలో వీరు ప్రముఖులు.\nప్రతిష్ఠానపురం, ధాన్యకటకం వంటి రాజధానులతో భారతీయ చరిత్రలో విశిష్ట స్థానం సాధించారు.",
+    "hashtags": [
+      "#SatavahanaDynasty",
+      "#TeluguHistory",
+      "#AncientIndia",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/a359965b.jpg",
+    "source_title": "Satavahana dynasty",
+    "source_url": "https://en.wikipedia.org/wiki/Satavahana_dynasty",
+    "facts_used": [
+      "The Satavahanas established peace in the Deccan region.",
+      "They formed a cultural bridge and played a vital role in trade and the transfer of ideas and culture to and from the Indo-Gangetic Plain to the southern tip of India.",
+      "The Satavahanas were early issuers of Indian state coinage struck with images of their rulers.",
+      "The dynasty had different capital cities at different times, including Pratishthana and Dhanyakataka."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-20T05:32:04+00:00"
+  },
+  {
+    "id": "ef5a3c11",
+    "topic": "Brihadeeswarar Temple",
+    "format": "ancient_secrets",
+    "text": "తంజావూరు బృహదీశ్వరాలయం: చోళుల నిర్మాణ వైభవం\nచోళ చక్రవర్తి మొదటి రాజరాజు క్రీ.శ. 1003 నుండి 1010 మధ్య తంజావూరులో నిర్మించిన అద్భుత శైవ క్షేత్రమిది.\nగ్రానైట్ రాతితో నిర్మించిన దీని విమాన గోపురం దక్షిణ భారతదేశంలోనే అత్యంత ఎత్తైన వాటిలో ఒకటి.\nచోళుల వాస్తు శిల్ప కళా నైపుణ్యానికి నిదర్శనమైన ఈ ఆలయాన్ని 'దక్షిణ మేరు' అని కూడా పిలుస్తారు.",
+    "hashtags": [
+      "#BrihadeeswararTemple",
+      "#CholaArchitecture",
+      "#AncientIndia",
+      "#IndianHeritage"
+    ],
+    "image": "data/images/ef5a3c11.jpg",
+    "source_title": "Brihadisvara Temple",
+    "source_url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+    "facts_used": [
+      "Brihadisvara Temple was built by Chola emperor Rajaraja I between 1003 and 1010 CE in Thanjavur.",
+      "Built using granite, the vimana tower above the shrine is one of the tallest in South India.",
+      "The temple is built in a Chola architectural style and is also called Dakshina Meru."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-20T05:35:26+00:00"
+  },
+  {
+    "id": "c2c0fa18",
+    "topic": "Golconda Fort",
+    "format": "history_heritage",
+    "text": "గోల్కొండ కోట: దక్కన్ చారిత్రక వైభవం\n11వ శతాబ్దంలో కాకతీయుల మట్టికోటగా ప్రారంభమై, కుతుబ్ షాహీల పాలనలో సుమారు 5 కిలోమీటర్ల భారీ గ్రానైట్ రాతి దుర్గంగా రూపుదిద్దుకుంది.\nకొల్లూరు గనుల సమీపంలో కోహి‑నూర్, హోప్ వంటి అపురూప వజ్రాల భాండాగారంగా, ప్రసిద్ధ వాణిజ్య కేంద్రంగా వికసించింది.\nహైదరాబాద్ పశ్చిమ అంచులో నిలిచిన ఈ సుదృఢ కోట నగర చారిత్రక వైభవానికి సజీవ నిదర్శనం.",
+    "hashtags": [
+      "#GolcondaFort",
+      "#TeluguHeritage",
+      "#TelanganaHistory",
+      "#IndianArchitecture"
+    ],
+    "image": "data/images/c2c0fa18.jpg",
+    "source_title": "Golconda",
+    "source_url": "https://en.wikipedia.org/wiki/Golconda",
+    "facts_used": [
+      "The fort was initially built in the 11th century by the Kakatiyas as a mud fort.",
+      "The first three Qutb Shahi sultans expanded the fort into a massive granite fortification extending around 5 km in circumference.",
+      "Golconda flourished as a trade centre of diamonds near the Kollur Mine and stored the Koh-i-Noor and Hope diamonds in its vault.",
+      "Golconda is a fortified citadel located on the western outskirts of Hyderabad."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 4 had typo \"శివార్లలో\"; corrected to \"పశ్చిమ అంచులో\" for proper Telugu."
+      ],
+      "final_text": "గోల్కొండ కోట: దక్కన్ చారిత్రక వైభవం\n11వ శతాబ్దంలో కాకతీయుల మట్టికోటగా ప్రారంభమై, కుతుబ్ షాహీల పాలనలో సుమారు 5 కిలోమీటర్ల భారీ గ్రానైట్ రాతి దుర్గంగా రూపుదిద్దుకుంది.\nకొల్లూరు గనుల సమీపంలో కోహి‑నూర్, హోప్ వంటి అపురూప వజ్రాల భాండాగారంగా, ప్రసిద్ధ వాణిజ్య కేంద్రంగా వికసించింది.\nహైదరాబాద్ పశ్చిమ అంచులో నిలిచిన ఈ సుదృఢ కోట నగర చారిత్రక వైభవానికి సజీవ నిదర్శనం."
+    },
+    "status": "pending",
+    "created_at": "2026-12-20T05:38:45+00:00"
+  },
+  {
+    "id": "fef4a032",
+    "topic": "Sanchi Stupa",
+    "format": "ancient_secrets",
+    "text": "సాంచీ స్తూపం: ప్రాచీన బౌద్ధ వాస్తు శిల్ప కళా వైభవం\nక్రీస్తుపూర్వం 3వ శతాబ్దంలో మౌర్య చక్రవర్తి అశోకుడు బుద్ధుని పవిత్ర ధాతువులపై ఈ మహాస్తూపాన్ని నిర్మింపజేశారు.\nఉన్నత హోదాకు ప్రతీకగా దీని శిఖరాన ఛత్రం, క్రీస్తుపూర్వం 1వ శతాబ్దంలో చెక్కిన నాలుగు అద్భుత తోరణాలు చేర్చబడ్డాయి.\nప్రాచీన భారతీయ వాస్తుశిల్పం మరియు బౌద్ధ కళా వికాసాల సమ్మేళనానికి ఇది గొప్ప నిదర్శనం.",
+    "hashtags": [
+      "#AncientIndia",
+      "#IndianArchitecture",
+      "#BuddhistHeritage",
+      "#SanchiStupa"
+    ],
+    "image": "data/images/fef4a032.jpg",
+    "source_title": "Sanchi Stupa",
+    "source_url": "https://en.wikipedia.org/wiki/Sanchi_Stupa",
+    "facts_used": [
+      "The Great Stupa was originally commissioned by the Mauryan emperor Ashoka in the 3rd century BCE over the relics of the Buddha.",
+      "The stupa was crowned by the chatra, a parasol-like structure symbolising high rank.",
+      "In the 1st century BCE, four elaborately carved toranas (ornamental gateways) were added.",
+      "Sanchi encompasses the evolutions of ancient Indian architecture and ancient Buddhist architecture in India."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-20T05:41:51+00:00"
+  },
+  {
+    "id": "4388bb78",
+    "topic": "Kakatiya dynasty",
+    "format": "history_heritage",
+    "text": "కాకతీయ రాజవంశం: తెలుగు సాంస్కృతిక వైభవం\n12 నుండి 14వ శతాబ్దాల మధ్య ఓరుగల్లు రాజధానిగా తూర్పు దక్కన్ ప్రాంతాన్ని పాలించిన విశిష్ట తెలుగు వంశం ఇది.\nఎగువ, దిగువ ప్రాంతాల ప్రజలను ఏకం చేసి తెలుగు సంస్కృతి వికసించేలా మార్గం సుగమం చేశారు.\nనేటికీ ఉపయోగంలో ఉన్న సాగునీటి చెరువులను, హనుమకొండ వేయి స్తంభాల గుడి, రామప్ప వంటి విశిష్ట కట్టడాలను వీరు నిర్మించారు.",
+    "hashtags": [
+      "#KakatiyaDynasty",
+      "#TeluguHeritage",
+      "#TeluguHistory",
+      "#IndianArchitecture"
+    ],
+    "image": "data/images/4388bb78.jpg",
+    "source_title": "Kakatiya dynasty",
+    "source_url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty",
+    "facts_used": [
+      "The Kakatiya dynasty was a Telugu dynasty that ruled most of the eastern Deccan region between the 12th and 14th centuries with Orugallu as their capital.",
+      "The Kakatiyas unified the distinct upland and lowland cultures of Telugu lands, fostering cultural affinity among Telugu speakers.",
+      "They introduced reservoirs (tanks) for irrigation in the uplands, many of which are still in use today.",
+      "Their architectural style includes the Thousand Pillar Temple in Hanamkonda and the Ramappa Temple in Palampet."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-20T05:42:42+00:00"
+  },
+  {
+    "id": "5c076254",
+    "topic": "ఏరు దాటాక తెప్ప తగలేసినట్లు",
+    "format": "saametha",
+    "text": "ఏరు దాటాక తెప్ప తగలేసినట్లు\nనది దాటిన తరువాత తెప్పను దహించుట వలె, సహాయాన్ని మరచిపోవడం.\nసహాయాన్ని పొందిన తర్వాత దానిని విస్మరించటం లేదా విరమించడం.\nసహాయకారులను గుర్తుచేసి గౌరవించాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/5c076254.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Burning the raft after crossing the river.",
+      "Forgetting or discarding the help that got you across once the need is over.",
+      "Remember and respect those who helped you."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; should match the proverb exactly."
+      ],
+      "final_text": "ఏరు దాటాక తెప్ప తగలేసినట్లు\nనది దాటిన తరువాత తెప్పను దహించుట వలె, సహాయాన్ని మరచిపోవడం.\nసహాయాన్ని పొందిన తర్వాత దానిని విస్మరించటం లేదా విరమించడం.\nసహాయకారులను గుర్తుచేసి గౌరవించాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-20T05:45:18+00:00"
+  },
+  {
+    "id": "f9c8101d",
+    "topic": "కొండను తవ్వి ఎలుకను పట్టినట్లు",
+    "format": "saametha",
+    "text": "\"కొండను తవ్వి ఎలుకను పట్టినట్లు\"\nపర్వతాన్ని తవ్వి ఎలుకను పట్టుకోవడం అనేది అపార శ్రమతో చిన్న ఫలితం పొందడమే.\nలక్ష్యానికి అనుగుణంగా శ్రమను సమతుల్యం చేసి, ముందుగా యోచన చేయాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/f9c8101d.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Digging up a mountain to catch a mouse is a huge effort that gives a tiny result.",
+      "One should match the effort to the goal and plan before starting."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-20T05:48:05+00:00"
   }
 ]
