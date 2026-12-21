@@ -11567,5 +11567,69 @@
     },
     "status": "pending",
     "created_at": "2026-12-20T05:48:05+00:00"
+  },
+  {
+    "id": "903e0c8d",
+    "topic": "Veerabhadra Temple, Lepakshi",
+    "format": "ancient_secrets",
+    "text": "లేపాక్షి వీరభద్రస్వామి దేవాలయం\n16వ శతాబ్దంలో విజయనగర శైలిలో నిర్మితమైన ఈ క్షేత్రం అద్భుతమైన కళా విశేషాలతో అలరారుతోంది.\nఇక్కడి పైకప్పులు, స్తంభాలపై రామాయణ, మహాభారత గాథలను తెలిపే ప్రకాశవంతమైన ఫ్రెస్కో చిత్రాలు విస్తరించి ఉన్నాయి.\nఆలయానికి 200 మీటర్ల దూరంలో ఒకే రాతితో చెక్కిన భారీ నంది విగ్రహం కొలువై ఉంది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#Lepakshi",
+      "#IndianArchitecture",
+      "#Vijayanagara"
+    ],
+    "image": "data/images/903e0c8d.jpg",
+    "source_title": "Veerabhadra Temple, Lepakshi",
+    "source_url": "https://en.wikipedia.org/wiki/Veerabhadra_Temple,_Lepakshi",
+    "facts_used": [
+      "The Veerabhadra temple at Lepakshi was built in the 16th century in the Vijayanagara architectural style.",
+      "The columns and ceiling feature well-preserved fresco paintings in bright colours with scenes from the Ramayana, Mahabharata, and Puranas.",
+      "There is a very large Nandi carved from a single block of stone about 200 metres away from the temple."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-21T06:05:20+00:00"
+  },
+  {
+    "id": "12c7c8a8",
+    "topic": "Krishnadevaraya",
+    "format": "history_heritage",
+    "text": "విజయనగర చక్రవర్తి శ్రీకృష్ణదేవరాయలు\nఈయన పరిపాలనా కాలం తెలుగు సాహిత్యానికి అసలైన స్వర్ణయుగంగా నిలిచింది.\nఅల్లసాని పెద్దన, ముక్కు తిమ్మన వంటి అష్టదిగ్గజ కవులను పోషించి 'ఆంధ్రభోజుడు'గా ఖ్యాతి గడించారు.\nస్వయంగా సాహితీవేత్త అయిన రాయలు భక్తి, సాహిత్య విశిష్టత కలిగిన 'ఆముక్తమాల్యద' కావ్యాన్ని రచించారు.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguHistory",
+      "#Krishnadevaraya",
+      "#AndhraBhoja"
+    ],
+    "image": "data/images/12c7c8a8.jpg",
+    "source_title": "Krishnadevaraya",
+    "source_url": "https://en.wikipedia.org/wiki/Krishnadevaraya",
+    "facts_used": [
+      "Krishnadevaraya was emperor of the Vijayanagara Empire.",
+      "His reign is regarded as a golden age of Telugu literature.",
+      "His court was home to the Ashtadiggajas—eight legendary Telugu poets—including Allasani Peddana and Mukku Timmana.",
+      "Krishnadevaraya was conferred with the honorific title Andhra Bhoja.",
+      "Krishnadevaraya himself composed the Telugu poetic work Amuktamalyada, celebrated for its literary and devotional value."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-21T06:09:13+00:00"
   }
 ]
