@@ -11631,5 +11631,173 @@
     },
     "status": "pending",
     "created_at": "2026-12-21T06:09:13+00:00"
+  },
+  {
+    "id": "eb8338b3",
+    "topic": "Chola dynasty",
+    "format": "history_heritage",
+    "text": "చోళ సామ్రాజ్యం: దక్షిణ భారత వైభవం\nకావేరీ నదీ లోయ కేంద్రంగా చోళులు విస్తృతమైన సముద్ర సామ్రాజ్యాన్ని నెలకొల్పారు.\nక్రీ.శ. 907 నుండి 1215 మధ్య తుంగభద్రకు దక్షిణాన ఉన్న భూభాగాన్ని మూడు శతాబ్దాల పాటు పాలించారు.\nమొదటి రాజరాజ, రాజేంద్ర చోళుల పాలనలో దక్షిణ మరియు ఆగ్నేయాసియాలో సైనిక, ఆర్థిక, సాంస్కృతిక శక్తిగా వెలిగారు.",
+    "hashtags": [
+      "#CholaDynasty",
+      "#IndianHistory",
+      "#AncientIndia",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/eb8338b3.jpg",
+    "source_title": "Chola dynasty",
+    "source_url": "https://en.wikipedia.org/wiki/Chola_dynasty",
+    "facts_used": [
+      "The heartland of the Cholas was the fertile valley of the Kaveri River, and they ruled an expansive maritime empire.",
+      "They unified peninsular India south of the Tungabhadra River and held the territory as one state for three centuries between 907 and 1215 CE.",
+      "Under Rajaraja I and his successors including Rajendra I, the empire became a military, economic and cultural powerhouse in South Asia and Southeast Asia."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-22T06:58:11+00:00"
+  },
+  {
+    "id": "60a5e747",
+    "topic": "Kota Gullu",
+    "format": "ancient_secrets",
+    "text": "కోట గుల్లు\nగణపతిదేవుడు (1199‑1260) కాలంలో కాకతీయుల 12వ శతాబ్దపు శిల్పకళతో నిర్మించబడింది.\nద్వంద్వ గోడలలోని సభా మండప పోర్చ్‌లో మదనికాలు, గజ కేసరి వంటి పౌరాణిక రూపాలు అలంకరించబడ్డాయి.\n14వ‑16వ శతాబ్దాల్లో ముస్లిం దాడులు లేదా 17వ శతాబ్దపు భూకంపం వల్ల గణనీయ నష్టం కలిగింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#Kakatiya",
+      "#AncientIndia",
+      "#TempleArchitecture"
+    ],
+    "image": "data/images/60a5e747.jpg",
+    "source_title": "Kota Gullu",
+    "source_url": "https://en.wikipedia.org/wiki/Kota_Gullu",
+    "facts_used": [
+      "Kota Gullu are a group of 12th‑century stone temples located near Warangal, Telangana",
+      "Constructed by King Ganapatideva who ruled 1199–1260 CE",
+      "Temples are constructed within a double‑walled stone enclosure and feature Sabha mandapa porches with madanikas and mythical figures like Gaja Kesari",
+      "They suffered major damage either through attacks from Muslim armies between 14th and 16th centuries or a major earthquake in the 17th century"
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Minor spelling correction: \"సబా\" → \"సభా\" for proper term."
+      ],
+      "final_text": "కోట గుల్లు\nగణపతిదేవుడు (1199‑1260) కాలంలో కాకతీయుల 12వ శతాబ్దపు శిల్పకళతో నిర్మించబడింది.\nద్వంద్వ గోడలలోని సభా మండప పోర్చ్‌లో మదనికాలు, గజ కేసరి వంటి పౌరాణిక రూపాలు అలంకరించబడ్డాయి.\n14వ‑16వ శతాబ్దాల్లో ముస్లిం దాడులు లేదా 17వ శతాబ్దపు భూకంపం వల్ల గణనీయ నష్టం కలిగింది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-22T07:04:06+00:00"
+  },
+  {
+    "id": "67b08bbe",
+    "topic": "Rashtrakuta dynasty",
+    "format": "history_heritage",
+    "text": "రాష్ట్రకూట సామ్రాజ్యం: చారిత్రక వైభవం\nఉత్తరాన గంగా-యమునా నదీ తీరాల నుండి దక్షిణాన కన్యాకుమారి వరకు వీరి పాలన విస్తరించింది.\nఎల్లోరాలోని విశిష్ట కైలాసనాథ ఆలయ నిర్మాణంతో ద్రావిడ వాస్తుశైలిలో నూతన మైలురాయిని నెలకొల్పారు.\nఅప్పటి అరబ్ గ్రంథాలు వీరిని ప్రపంచంలోని నాలుగు ప్రధాన సామ్రాజ్యాలలో ఒకటిగా పేర్కొన్నాయి.",
+    "hashtags": [
+      "#AncientIndia",
+      "#IndianHistory",
+      "#IndianArchitecture",
+      "#Rashtrakutas"
+    ],
+    "image": "data/images/67b08bbe.jpg",
+    "source_title": "Rashtrakuta Empire",
+    "source_url": "https://en.wikipedia.org/wiki/Rashtrakuta_Empire",
+    "facts_used": [
+      "The Rashtrakutas ruled a vast empire stretching from the Ganges River and Yamuna River doab in the north to Kanyakumari in the south.",
+      "Architecture reached a milestone in the Dravidian style, the finest example of which is seen in the Kailasanatha Temple at Ellora.",
+      "An Arabic text called the Rashtrakutas one of the four principal empires of the world."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-22T07:07:39+00:00"
+  },
+  {
+    "id": "8e142143",
+    "topic": "Kollur Mookambika Temple",
+    "format": "ancient_secrets",
+    "text": "కొల్లూరు మూకాంబికా ఆలయం: పవిత్ర దివ్య క్షేత్రం\nకొడచాద్రి కొండల పాదాల వద్ద సౌపర్ణికా నదీ తీరాన వెలసిన ఈ క్షేత్రం, 108 దుర్గాలయాలు మరియు 108 శివాలయాలలో ఒకటి.\nఇక్కడి స్వయంభూ లింగంపై ఉండే స్వర్ణరేఖ దానిని రెండుగా విభజిస్తుంది; ఎడమవైపు త్రిదేవతలను, కుడివైపు త్రిమూర్తులను సూచిస్తుంది.\nఆదిశంకరాచార్యులచే శంఖుచక్రాలతో కూడిన నాలుగు చేతుల పంచలోహ మూకాంబికా దేవి విగ్రహం ఇక్కడ ప్రతిష్ఠించబడింది.",
+    "hashtags": [
+      "#AncientIndia",
+      "#IndianArchitecture",
+      "#TempleHeritage",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/8e142143.jpg",
+    "source_title": "Kollur Mookambika Temple",
+    "source_url": "https://en.wikipedia.org/wiki/Kollur_Mookambika_Temple",
+    "facts_used": [
+      "The temple is situated in the foothills of Kodachadri hills, on the southern bank of Souparnika River.",
+      "It is part of the 108 Durgalayas and 108 Shivalayas.",
+      "The main deity is a swayambhu linga with a golden line cutting it into half, where the left represents the Tridevis and the right represents the Trimurtis.",
+      "A four-handed panchaloha idol of goddess Mookambika holding a Shankha and Chakra was installed by Adi Shankara."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 4,
+      "unsupported_claims": [],
+      "issues": [
+        "'కుడాచాద్రి'ని ప్రామాణికంగా 'కొడచాద్రి'గా సవరించాలి.",
+        "స్త్రీ దేవతా త్రయాన్ని (Tridevis) సూచించడానికి 'త్రిదేవులు' కాకుండా 'త్రిదేవతలు' అనే సరైన పదాన్ని ఉపయోగించాలి."
+      ],
+      "final_text": "కొల్లూరు మూకాంబికా ఆలయం: పవిత్ర దివ్య క్షేత్రం\nకొడచాద్రి కొండల పాదాల వద్ద సౌపర్ణికా నదీ తీరాన వెలసిన ఈ క్షేత్రం, 108 దుర్గాలయాలు మరియు 108 శివాలయాలలో ఒకటి.\nఇక్కడి స్వయంభూ లింగంపై ఉండే స్వర్ణరేఖ దానిని రెండుగా విభజిస్తుంది; ఎడమవైపు త్రిదేవతలను, కుడివైపు త్రిమూర్తులను సూచిస్తుంది.\nఆదిశంకరాచార్యులచే శంఖుచక్రాలతో కూడిన నాలుగు చేతుల పంచలోహ మూకాంబికా దేవి విగ్రహం ఇక్కడ ప్రతిష్ఠించబడింది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-22T07:09:47+00:00"
+  },
+  {
+    "id": "033335c1",
+    "topic": "Nizam of Hyderabad",
+    "format": "history_heritage",
+    "text": "అసఫ్ జాహి వంశం (నిజాం)\nఫర్రుఖ్‌సియార్ ముఘల్ చక్రవర్తి ద్వారా చిన్ కిలీచ్ ఖాన్ (అసఫ్ జాహ్ I)ను దక్కన్ వైసార్‌గా నియమించి “నిజాం” పదవి ఇచ్చారు.\n1724లో ముఘల్ శక్తి బలహీనమై, హైద్రాబాద్ కేంద్రంగా స్వతంత్ర రాజ్యాన్ని స్థాపించాడు, కానీ చక్రవర్తిని పరిపాలనా పరంగా ఇంకా గుర్తించుకున్నాడు.\nఖర్దా యుద్ధం తర్వాత బ్రిటిష్ సార్జన్యాన్ని అంగీకరించి, 17 సెప్టెంబర్ 1948 వరకు అంతర్గత శక్తిని నిలుపుకున్నాడు.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguHistory",
+      "#IndianHistory",
+      "#Hyderabad",
+      "#Nizam"
+    ],
+    "image": "data/images/033335c1.jpg",
+    "source_title": "Nizam of Hyderabad",
+    "source_url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad",
+    "facts_used": [
+      "The title Nizam was bestowed upon Asaf Jah I when he was appointed Viceroy of the Deccan by Mughal emperor Farrukhsiyar.",
+      "Asaf Jah I founded the Asaf Jahi dynasty and established an independent realm based in Hyderabad in 1724.",
+      "The Nizam continued to recognise the nominal authority of the Mughal emperor.",
+      "The Nizam later accepted British suzerainty after the defeat at Kharda and supported the British against the Marathas.",
+      "The Nizams retained internal power over Hyderabad State until 17 September 1948, when Hyderabad was integrated into the Indian Union."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Minor spelling error: \"సర్‌జన్యాన్ని\" should be \"సార్జన్యాన్ని\".",
+        "Transliteration of \"వైసర్\" can be refined to \"వైసార్\" for consistency."
+      ],
+      "final_text": "అసఫ్ జాహి వంశం (నిజాం)\nఫర్రుఖ్‌సియార్ ముఘల్ చక్రవర్తి ద్వారా చిన్ కిలీచ్ ఖాన్ (అసఫ్ జాహ్ I)ను దక్కన్ వైసార్‌గా నియమించి “నిజాం” పదవి ఇచ్చారు.\n1724లో ముఘల్ శక్తి బలహీనమై, హైద్రాబాద్ కేంద్రంగా స్వతంత్ర రాజ్యాన్ని స్థాపించాడు, కానీ చక్రవర్తిని పరిపాలనా పరంగా ఇంకా గుర్తించుకున్నాడు.\nఖర్దా యుద్ధం తర్వాత బ్రిటిష్ సార్జన్యాన్ని అంగీకరించి, 17 సెప్టెంబర్ 1948 వరకు అంతర్గత శక్తిని నిలుపుకున్నాడు."
+    },
+    "status": "pending",
+    "created_at": "2026-12-22T07:13:44+00:00"
   }
 ]
