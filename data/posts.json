@@ -11799,5 +11799,241 @@
     },
     "status": "pending",
     "created_at": "2026-12-22T07:13:44+00:00"
+  },
+  {
+    "id": "4acc2853",
+    "topic": "Vijayanagara Empire",
+    "format": "history_heritage",
+    "text": "విజయనగర సామ్రాజ్యం\nకృష్ణదేవరాయ (1509–1529) పాలనలో సామ్రాజ్యం దక్షిణ భారతంలో శిఖరాన్ని చేరుకుని, విస్తృత ప్రాంతాలను పాలించింది.\nవిజయనగర రాజధాని, ఆధునిక హంపీ సమీపంలో, యునెస్కో వారసత్వ స్థలంగా గుర్తించబడింది; నిర్మాణశైలి చాళుక్య, హోయ్సల, పాండ్య, చోళ శైలుల సమ్మేళనం, రాజగోపురాలు, మందపాలు.\nరాజ్య‑ప్రాయమైన కాలువలు, జలాశయాలు వ్యవసాయ‑నగర అభివృద్ధికి మద్దతు ఇచ్చి, తెలుగు సహా అనేక భాషలలో సాహిత్యం, సంగీతం, ఖగోళ‑గణిత‑వైద్య‑నాటక‑చరిత్ర రచనలను ప్రోత్సహించి, కార్నాటిక్ సంగీతాన్ని క్లాసికల్ రూపంలో స్థాపించాయి.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#Vijayanagara",
+      "#SouthIndianCulture",
+      "#TeluguHistory"
+    ],
+    "image": "data/images/4acc2853.jpg",
+    "source_title": "Vijayanagara Empire",
+    "source_url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+    "facts_used": [
+      "The Vijayanagara Empire was established in 1336 by the brothers Harihara I and Bukka Raya I of the Sangama dynasty.",
+      "At its territorial peak under Krishnadevaraya (r. 1509–1529), the empire held primacy across the peninsula.",
+      "The empire’s capital Vijayanagara, near modern Hampi, is a UNESCO World Heritage Site.",
+      "Its architecture combined Chalukya, Hoysala, Pandya and Chola forms, featuring tall gateway towers (rajagopurams) and pillared halls (mandapas).",
+      "State‑sponsored irrigation canals and reservoirs supported intense agriculture and urban growth.",
+      "Court patronage stimulated literary production in Telugu (as well as Kannada, Tamil and Sanskrit) and helped Carnatic music develop into its classical structural framework."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 3: \"హోయ్సల\" spelling acceptable but could be \"హోయ్సల\"; \"చాళుక్య\" should be \"చాళుక్య\".",
+        "Line 4: \"హ్రదయాలు\" is not the correct term for reservoirs; use \"జలాశయాలు\"."
+      ],
+      "final_text": "విజయనగర సామ్రాజ్యం\nకృష్ణదేవరాయ (1509–1529) పాలనలో సామ్రాజ్యం దక్షిణ భారతంలో శిఖరాన్ని చేరుకుని, విస్తృత ప్రాంతాలను పాలించింది.\nవిజయనగర రాజధాని, ఆధునిక హంపీ సమీపంలో, యునెస్కో వారసత్వ స్థలంగా గుర్తించబడింది; నిర్మాణశైలి చాళుక్య, హోయ్సల, పాండ్య, చోళ శైలుల సమ్మేళనం, రాజగోపురాలు, మందపాలు.\nరాజ్య‑ప్రాయమైన కాలువలు, జలాశయాలు వ్యవసాయ‑నగర అభివృద్ధికి మద్దతు ఇచ్చి, తెలుగు సహా అనేక భాషలలో సాహిత్యం, సంగీతం, ఖగోళ‑గణిత‑వైద్య‑నాటక‑చరిత్ర రచనలను ప్రోత్సహించి, కార్నాటిక్ సంగీతాన్ని క్లాసికల్ రూపంలో స్థాపించాయి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-24T06:40:27+00:00"
+  },
+  {
+    "id": "814231ed",
+    "topic": "Udayagiri Caves",
+    "format": "ancient_secrets",
+    "text": "ఉదయగిరి గుహలు: జైన శిల్ప సంపద\n2వ‑1వ శతాబ్దంలో రాజు ఖరవేలు కాలంలో రాయి‑కొట్టి 18 గుహలు, జైన మఠాలుగా నిర్మించబడ్డాయి.\nరాణి గుహ ద్వి-స్థర మఠంగా, హతి, గణేశ గుహలలో సూక్ష్మ శిల్పాలు, అలంకారాలు ప్రాచీన కళను ప్రతిబింబిస్తాయి.\nASI వాటిని “Must See” భారత వారసత్వంగా, ఆదర్శ స్మారకంగా గుర్తించింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#JainArt",
+      "#IndianArchitecture",
+      "#UdayagiriCaves"
+    ],
+    "image": "data/images/814231ed.jpg",
+    "source_title": "Udayagiri and Khandagiri caves",
+    "source_url": "https://en.wikipedia.org/wiki/Udayagiri_and_Khandagiri_caves",
+    "facts_used": [
+      "The caves were built during the 2nd or 1st century BCE.",
+      "Most caves were carved for Jain monks during the reign of King Kharavela.",
+      "Udayagiri has 18 caves.",
+      "Rani Gumpha, Hathi Gumpha, and Ganesha Gumpha are especially known for their sculptures and reliefs.",
+      "ASI listed the caves as a “Must See” Indian Heritage and as an Adarsh Smarak Monument."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Mixed English phrase “Must See” – could be rendered in Telugu for full purity."
+      ],
+      "final_text": "ఉదయగిరి గుహలు: జైన శిల్ప సంపద\n2వ‑1వ శతాబ్దంలో రాజు ఖరవేలు కాలంలో రాయి‑కొట్టి 18 గుహలు, జైన మఠాలుగా నిర్మించబడ్డాయి.\nరాణి గుహ ద్వి-స్థర మఠంగా, హతి, గణేశ గుహలలో సూక్ష్మ శిల్పాలు, అలంకారాలు ప్రాచీన కళను ప్రతిబింబిస్తాయి.\nASI వాటిని “Must See” భారత వారసత్వంగా, ఆదర్శ స్మారకంగా గుర్తించింది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-24T06:43:31+00:00"
+  },
+  {
+    "id": "247e0a15",
+    "topic": "Pallava dynasty",
+    "format": "history_heritage",
+    "text": "పల్లవ వంశం: దక్షిణ భారత ఆలయ నిర్మాణ పయనీకులు\n275‑897 కాలంలో పాలన చేసి, కంచీపురాన్ని రాజధానిగా, వైష్ణవ దేవాలయ కళను విస్తరించారు.\nమామల్లాపురంలోని షోర్ దేవాలయం, యునెస్కో ప్రపంచ వారసత్వంగా, వారి శిల్ప నైపుణ్యానికి శిఖరం.\nవారి శిల్ప సంప్రదాయము మధ్యయుగ దక్షిణ భారత వాస్తు శిల్పానికి పునాది వేసింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#IndianArchitecture",
+      "#Pallava",
+      "#ShoreTemple",
+      "#SouthIndianTemples"
+    ],
+    "image": "data/images/247e0a15.jpg",
+    "source_title": "Pallava dynasty",
+    "source_url": "https://en.wikipedia.org/wiki/Pallava_dynasty",
+    "facts_used": [
+      "Pallavas ruled from 275 to 897 in southern India.",
+      "Kanchipuram served as the capital of the Pallava kingdom.",
+      "The Pallavas are most noted for their patronage of Vaishnava Hindu temple architecture.",
+      "The Shore Temple in Mamallapuram is a UNESCO World Heritage Site and is the finest example of their architecture.",
+      "They are recognized to have established the foundations of medieval southern Indian architecture."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Use of English word \"టెంపుల్\"; minor grammatical tweaks needed."
+      ],
+      "final_text": "పల్లవ వంశం: దక్షిణ భారత ఆలయ నిర్మాణ పయనీకులు\n275‑897 కాలంలో పాలన చేసి, కంచీపురాన్ని రాజధానిగా, వైష్ణవ దేవాలయ కళను విస్తరించారు.\nమామల్లాపురంలోని షోర్ దేవాలయం, యునెస్కో ప్రపంచ వారసత్వంగా, వారి శిల్ప నైపుణ్యానికి శిఖరం.\nవారి శిల్ప సంప్రదాయము మధ్యయుగ దక్షిణ భారత వాస్తు శిల్పానికి పునాది వేసింది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-24T06:46:08+00:00"
+  },
+  {
+    "id": "18054d0f",
+    "topic": "అతి సర్వత్ర వర్జయేత్",
+    "format": "saametha",
+    "text": "\"అతి సర్వత్ర వర్జయేత్\"\nఅతి ఎక్కువగా ఉంటే, మంచి విషయమూ కూడా నష్టానికి దారితీస్తుంది.\nఅందువల్ల జీవనంలో సమతుల్యాన్ని, మితిని పాటించాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#BalanceInLife",
+      "#Moderation"
+    ],
+    "image": "data/images/18054d0f.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Excess is to be avoided everywhere.",
+      "Too much of anything, even a good thing, causes harm.",
+      "Seek balance and moderation in everything."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-24T06:48:02+00:00"
+  },
+  {
+    "id": "601fce89",
+    "topic": "పిట్ట కొంచెం కూత ఘనం",
+    "format": "saametha",
+    "text": "పిట్ట కొంచెం కూత ఘనం\nచిన్న పిట్ట గొంతు బలంగా ఉంటుంది; చిన్న వ్యక్తి కూడా గొప్ప సామర్థ్యం లేదా ప్రభావం కలిగి ఉండవచ్చు.\nపరిమాణం లేదా వయస్సు ఆధారంగా సామర్థ్యాన్ని అంచనా వేయకూడదు.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/601fce89.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "The bird is small but its call is mighty",
+      "A small person can have great ability or presence",
+      "Do not judge ability by size or age"
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; it should match the proverb exactly as in the source."
+      ],
+      "final_text": "పిట్ట కొంచెం కూత ఘనం\nచిన్న పిట్ట గొంతు బలంగా ఉంటుంది; చిన్న వ్యక్తి కూడా గొప్ప సామర్థ్యం లేదా ప్రభావం కలిగి ఉండవచ్చు.\nపరిమాణం లేదా వయస్సు ఆధారంగా సామర్థ్యాన్ని అంచనా వేయకూడదు."
+    },
+    "status": "pending",
+    "created_at": "2026-12-24T06:50:03+00:00"
+  },
+  {
+    "id": "9f30f95b",
+    "topic": "తాను ఒకటి తలిస్తే దైవం ఒకటి తలుస్తుంది",
+    "format": "saametha",
+    "text": "తాను ఒకటి తలిస్తే దైవం ఒకటి తలుస్తుంది\nమనము ఒకటి యోచిస్తే, దైవం మరొకటి నిర్ణయిస్తుంది; ఫలితాలు మన యోచనకు విభిన్నంగా ఉండవచ్చు.\nకావలసిన విధంగా బాగా యోచించి, శ్రమించి, ఫలితం వేరుగా వచ్చినా శాంతిగా ఉండాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/9f30f95b.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "One plans one thing, fate decides another.",
+      "Results may differ from what we planned.",
+      "Plan well, work hard, and stay calm when outcomes differ."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; should be exactly the proverb."
+      ],
+      "final_text": "తాను ఒకటి తలిస్తే దైవం ఒకటి తలుస్తుంది\nమనము ఒకటి యోచిస్తే, దైవం మరొకటి నిర్ణయిస్తుంది; ఫలితాలు మన యోచనకు విభిన్నంగా ఉండవచ్చు.\nకావలసిన విధంగా బాగా యోచించి, శ్రమించి, ఫలితం వేరుగా వచ్చినా శాంతిగా ఉండాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-24T06:50:27+00:00"
+  },
+  {
+    "id": "9f35da74",
+    "topic": "ఇంటి దొంగను ఈశ్వరుడైనా పట్టలేడు",
+    "format": "saametha",
+    "text": "ఇంటి దొంగను ఈశ్వరుడైనా పట్టలేడు\nఇంటి లోపల దొంగను దేవుడు కూడా పట్టలేడు; సన్నిహిత వర్గంలోనే హాని కలిగించే అవకాశం ఎక్కువ.\nఅందువల్ల, ముఖ్యమైన విషయాలకు ఎవరు ప్రవేశిస్తారో జాగ్రత్తగా ఎంపిక చేయాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/9f35da74.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Even God cannot catch the thief inside the house.",
+      "It is very hard to guard against harm from someone within one's own circle.",
+      "Be careful whom you trust with access to what matters."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; should match the proverb exactly."
+      ],
+      "final_text": "ఇంటి దొంగను ఈశ్వరుడైనా పట్టలేడు\nఇంటి లోపల దొంగను దేవుడు కూడా పట్టలేడు; సన్నిహిత వర్గంలోనే హాని కలిగించే అవకాశం ఎక్కువ.\nఅందువల్ల, ముఖ్యమైన విషయాలకు ఎవరు ప్రవేశిస్తారో జాగ్రత్తగా ఎంపిక చేయాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-24T06:50:52+00:00"
   }
 ]
