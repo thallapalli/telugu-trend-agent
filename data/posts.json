@@ -12035,5 +12035,103 @@
     },
     "status": "pending",
     "created_at": "2026-12-24T06:50:52+00:00"
+  },
+  {
+    "id": "367dfd88",
+    "topic": "Warangal Fort",
+    "format": "ancient_secrets",
+    "text": "వారంగల కోట\nకాకతీయ కళా థోరాణం అని పిలువబడే నాలుగు అలంకార ద్వారాలు కోటను అలంకరిస్తాయి.\nగణపతిదేవ (1199‑1262) రాయి గోడలను నిర్మించి, ఆయన కుమార్తె రుద్రమదేవి పూర్తి చేసి, పరతాపరుద్ర II మరింత బలపరిచారు.\nకాకతీయ వలయపు వంకరను తెలంగాణ చిహ్నంగా స్వీకరించారు, మరియు కోట 10/09/2010న UNESCO తాత్కాలిక జాబితాలో చేరింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#KakatiyaEngineering",
+      "#WarangalFort",
+      "#AncientIndia"
+    ],
+    "image": "data/images/367dfd88.jpg",
+    "source_title": "Warangal Fort",
+    "source_url": "https://en.wikipedia.org/wiki/Warangal_Fort",
+    "facts_used": [
+      "Warangal Fort has four ornamental gates known as Kakatiya Kala Thoranam.",
+      "The stone fortifications were replaced by Ganapatideva (1199‑1262 AD) and completed by his daughter Rudrama Devi.",
+      "The Kakatiyan arch from the fort is incorporated into the emblem of Telangana.",
+      "Warangal Fort is on the tentative list of UNESCO World Heritage Sites, submitted on 10/09/2010."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-25T06:46:02+00:00"
+  },
+  {
+    "id": "8ed5be6f",
+    "topic": "Rudrama Devi",
+    "format": "history_heritage",
+    "text": "కాకతీయ రాజవంశం – రుద్రామ దేవి\n1260లో సహారాజుగా నియమించబడి, 1263లో ఏకైక శాసకురాలిగా, 1269 వరకు అధికారిక రాజుగా స్థాపించబడలేదు.\nపండ్యులతో కోల్పోయిన ప్రాంతాలను తిరిగి పొందుతూ, సెుణాలు, గజపతులు దాడులను నిరోధించి, వరంగల్ కోటకు అంతర్గత గోడను పెంచి, బాహ్య గోడను ఖాళీతో కలిసి నిర్మించింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguHistory",
+      "#Kakatiya",
+      "#RudramaDevi"
+    ],
+    "image": "data/images/8ed5be6f.jpg",
+    "source_title": "Rudrama Devi",
+    "source_url": "https://en.wikipedia.org/wiki/Rudrama_Devi",
+    "facts_used": [
+      "Rudrama Devi was a Kakatiya queen regnant who ruled substantial parts of present-day Telangana and Andhra Pradesh.",
+      "Her father Ganapati appointed her as co-regent around 1260 and she became sole ruler by 1263.",
+      "She was not formally anointed as sovereign until at least 1269.",
+      "She recovered territories lost to the Pandyas and repulsed invasions by the Seunas (Yadavas) and the Gajapatis.",
+      "She strengthened Warangal Fort by raising its inner wall and constructing an outer wall surrounded by a moat."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-25T06:52:05+00:00"
+  },
+  {
+    "id": "7d0ffc3a",
+    "topic": "Eastern Chalukyas",
+    "format": "history_heritage",
+    "text": "ఈశాన్య చాళుక్యులు (వెంగి చాళుక్యులు)\nవెంగి ప్రాంతాన్ని ఐదు శతాబ్దాల పాటు పాలిస్తూ, ప్రాంతాన్ని ఏకీకృతం చేసి, తెలుగు సంస్కృతి, సాహిత్యం, కవిత్వం, కళల వికాసానికి పునాది వేశారు.\nమూల రాజధాని పిష్టాపురం, తరువాత వెంగి, రాజమహేంద్రవరం వంటి నగరాలకు మార్పు చేశారు; పరిపాలనలో సప్తాంగాలు, అష్టాదశ తీర్థాలు వంటి వ్యవస్థలు స్థాపించారు.\nచోళులతో వివాహ సంబంధాలు బలపడి, సాంస్కృతిక మార్పిడిని మరింత పెంచాయి.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguCulture",
+      "#TeluguHistory",
+      "#IndianHistory"
+    ],
+    "image": "data/images/7d0ffc3a.jpg",
+    "source_title": "Eastern Chalukyas",
+    "source_url": "https://en.wikipedia.org/wiki/Eastern_Chalukyas",
+    "facts_used": [
+      "The Eastern Chalukyas ruled the Vengi region for five centuries.",
+      "Their rule consolidated the region and saw the efflorescence of Telugu culture, literature, poetry and art during the later half of their rule.",
+      "The capital was originally Pishtapura, later moved to Vengi and then to Rajamahendravaram.",
+      "The Eastern Chalukya administration referred to the traditional seven components of the state (Saptanga) and eighteen Tirthas (offices).",
+      "They had marital relationships with the Cholas."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-25T07:00:57+00:00"
   }
 ]
