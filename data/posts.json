@@ -12133,5 +12133,40 @@
     },
     "status": "pending",
     "created_at": "2026-12-25T07:00:57+00:00"
+  },
+  {
+    "id": "2f6c58a6",
+    "topic": "Ramappa Temple",
+    "format": "ancient_secrets",
+    "text": "రామప్పా దేవాలయం\n1213లో రేచెర్ల రుద్ర గారు కాకతీయుల రాజు గణపతి కాలంలో 40 సంవత్సరాలు నిర్మించారు.\nఎరుపు ఇసుక రాయితో, గ్రానైట్, డోలరైట్ బ్రాకెట్లతో నైపుణ్యంగా చెక్కబడిన స్తంభాలు.\nవిమానం తేలికైన మట్టి ఇటుకలతో, భూకంప శక్తిని శోషించే ‘సాండ్‌బాక్స్’ పునాది శైలి కలిగి ఉంది; 2021లో యునెస్కో ప్రపంచ వారసత్వంగా ప్రకటించబడింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#IndianArchitecture",
+      "#RamappaTemple"
+    ],
+    "image": "data/images/2f6c58a6.jpg",
+    "source_title": "Ramappa Temple",
+    "source_url": "https://en.wikipedia.org/wiki/Ramappa_Temple",
+    "facts_used": [
+      "The temple was commissioned in 1213 by Recherla Rudra, a military general of the Kakatiya dynasty.",
+      "It was constructed over a period of 40 years during the reign of Ganapati.",
+      "The temple is primarily constructed of red sandstone, with intricately carved pillars and brackets of granite and dolerite.",
+      "It includes a vimana built with lightweight, buoyant clay bricks and a 'sandbox'-style foundation designed to absorb seismic loads.",
+      "On July 25, 2021, the Ramappa Temple was declared a World Heritage Site by UNESCO."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Spelling error: \"కాటకీయుల\" should be \"కాకతీయుల\"; minor wording adjustments for clarity."
+      ],
+      "final_text": "రామప్పా దేవాలయం\n1213లో రేచెర్ల రుద్ర గారు కాకతీయుల రాజు గణపతి కాలంలో 40 సంవత్సరాలు నిర్మించారు.\nఎరుపు ఇసుక రాయితో, గ్రానైట్, డోలరైట్ బ్రాకెట్లతో నైపుణ్యంగా చెక్కబడిన స్తంభాలు.\nవిమానం తేలికైన మట్టి ఇటుకలతో, భూకంప శక్తిని శోషించే ‘సాండ్‌బాక్స్’ పునాది శైలి కలిగి ఉంది; 2021లో యునెస్కో ప్రపంచ వారసత్వంగా ప్రకటించబడింది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-26T06:44:12+00:00"
   }
 ]
