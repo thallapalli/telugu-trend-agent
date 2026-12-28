@@ -12168,5 +12168,131 @@
     },
     "status": "pending",
     "created_at": "2026-12-26T06:44:12+00:00"
+  },
+  {
+    "id": "1f23b15b",
+    "topic": "Venkateswara Temple",
+    "format": "ancient_secrets",
+    "text": "వెంకటేశ్వర దేవాలయం\nసప్తశిఖరాలలో ఏడవ శిఖరం (వెంకటాద్రి) పై, ఆదిశేష శిరస్సులను ప్రతిబింబించే ఈ పర్వత శ్రేణిలో ఉంది.\nసుమారు 300 సీ.ఈ.లో ప్రారంభమై, చోళ, పాండ్య, విజయనగర రాజవంశాల విస్తరణలతో డ్రావిడియన్ శిల్పశైలి సంపూర్ణమైంది.\nకలియుగ వైకుంఠంగా పిలవబడే ఈ స్థలం, సంవత్సరానికి 24 మిలియన్ భక్తులను, రోజుకు 60,000‑కు పైగా, పండగలలో ఒక లక్షకు మించి ఆకర్షిస్తుంది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#VenkateswaraTemple",
+      "#Tirumala",
+      "#AncientIndia"
+    ],
+    "image": "data/images/1f23b15b.jpg",
+    "source_title": "Venkateswara Temple, Tirumala",
+    "source_url": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala",
+    "facts_used": [
+      "The Venkateswara Swami Temple is located on the seventh peak (Venkatadri) of the Tirumala hills, which have seven peaks representing the seven heads of Adisesha.",
+      "The temple’s development began around 300 CE and later saw expansions by the Cholas, Pandyas and Vijayanagar dynasties.",
+      "The temple is built in Dravidian architecture and the sanctum sanctorum is called Ananda Nilayam, housing the deity facing east.",
+      "The site is also called Kaliyuga Vaikuntha and the deity is known as Kaliyuga Prathyaksha Daivam.",
+      "Around 24 million devotees visit the temple each year, with daily footfall above 60,000 and over one lakh during major festivals."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Minor language polishing for dignified style"
+      ],
+      "final_text": "వెంకటేశ్వర దేవాలయం\nసప్తశిఖరాలలో ఏడవ శిఖరం (వెంకటాద్రి) పై, ఆదిశేష శిరస్సులను ప్రతిబింబించే ఈ పర్వత శ్రేణిలో ఉంది.\nసుమారు 300 సీ.ఈ.లో ప్రారంభమై, చోళ, పాండ్య, విజయనగర రాజవంశాల విస్తరణలతో డ్రావిడియన్ శిల్పశైలి సంపూర్ణమైంది.\nకలియుగ వైకుంఠంగా పిలవబడే ఈ స్థలం, సంవత్సరానికి 24 మిలియన్ భక్తులను, రోజుకు 60,000‑కు పైగా, పండగలలో ఒక లక్షకు మించి ఆకర్షిస్తుంది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-28T07:24:06+00:00"
+  },
+  {
+    "id": "e42e8ca8",
+    "topic": "కొండను తవ్వి ఎలుకను పట్టినట్లు",
+    "format": "saametha",
+    "text": "కొండను తవ్వి ఎలుకను పట్టినట్లు\nకొండను తవ్వి ఎలుకను పట్టుకోవడం వంటి, విపరీత శ్రమకు తక్కువ ఫలితం.\nలక్ష్యానికి అనుగుణంగా శ్రమను సమతుల్యం చేసి, ముందుగా ప్రణాళిక చేసుకోవాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/e42e8ca8.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Digging up a mountain to catch a mouse.",
+      "A huge effort that gives a tiny result.",
+      "Match the effort to the goal and plan before starting."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Use of \"పర్వతాన్ని\" instead of the exact proverb word \"కొండను\"; minor stylistic polishing."
+      ],
+      "final_text": "కొండను తవ్వి ఎలుకను పట్టినట్లు\nకొండను తవ్వి ఎలుకను పట్టుకోవడం వంటి, విపరీత శ్రమకు తక్కువ ఫలితం.\nలక్ష్యానికి అనుగుణంగా శ్రమను సమతుల్యం చేసి, ముందుగా ప్రణాళిక చేసుకోవాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-28T07:26:09+00:00"
+  },
+  {
+    "id": "da0cf58e",
+    "topic": "చేతులు కాలాక ఆకులు పట్టుకున్నట్లు",
+    "format": "saametha",
+    "text": "\"చేతులు కాలాక ఆకులు పట్టుకున్నట్లు\"\nచేతులు కాలిన తర్వాత ఆకులను పట్టుకోవడం లాంటిది, చికిత్స చాలా ఆలస్యంగా చేయడం.\nసమస్య రాకముందే సిద్ధంగా ఉండి, ముందుగా నివారణ చేయాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/da0cf58e.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Grabbing leaves after the hands are already burnt. A remedy applied too late.",
+      "Prepare and prevent before trouble arrives."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-28T07:26:46+00:00"
+  },
+  {
+    "id": "73287568",
+    "topic": "పనిలేని మంగలి పిల్లి తల గొరిగినట్లు",
+    "format": "saametha",
+    "text": "\"పనిలేని మంగలి పిల్లి తల గొరిగినట్లు\"\nపనిలేని మంగలి పిల్లి తలను గొరిగినట్లు, పనిలేని వ్యక్తి ఖాళీ సమయాన్ని అర్ధరహిత పనుల్లో గడుపుతాడు.\nఅందువల్ల, మన జీవనంలో అర్ధవంతమైన పనిలో నిమగ్నంగా ఉండాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/73287568.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "The idle barber shaves the cat's head.",
+      "People with nothing to do busy themselves with pointless things.",
+      "Keep yourself engaged in meaningful work."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-28T07:27:10+00:00"
   }
 ]
