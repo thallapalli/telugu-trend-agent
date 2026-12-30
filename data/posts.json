@@ -12431,5 +12431,39 @@
     },
     "status": "pending",
     "created_at": "2026-12-29T07:51:08+00:00"
+  },
+  {
+    "id": "b11bb318",
+    "topic": "Charminar",
+    "format": "history_heritage",
+    "text": "కుతుబ్ షాహీ చారిత్రక నిర్మాణం: చార్మినార్\n1591లో మహమ్మద్ కులీ కుతుబ్ షా గోల్కొండ నుండి రాజధానిని మార్చి దీనిని నిర్మించారు.\nహైదరాబాద్ నగర కేంద్రంగా వెలసి, 396 ఏళ్ల పాటు నగరంలోనే అత్యంత ఎత్తైన కట్టడంగా నిలిచింది.\nఇండో‑ఇస్లామిక్ శైలిలో రూపొందిన చార్మినార్, నేడు తెలంగాణ అధికారిక చిహ్నంలో విశిష్ట స్థానం పొందింది.",
+    "hashtags": [
+      "#Charminar",
+      "#TelanganaHeritage",
+      "#TeluguHistory",
+      "#IndianArchitecture"
+    ],
+    "image": "data/images/b11bb318.jpg",
+    "source_title": "Charminar",
+    "source_url": "https://en.wikipedia.org/wiki/Charminar",
+    "facts_used": [
+      "Muhammad Quli Qutb Shah of the Qutb Shahi dynasty built Charminar in 1591 after shifting his capital from Golconda to Hyderabad.",
+      "The Old City of Hyderabad was designed with Charminar as its centrepiece.",
+      "It remained the tallest structure in Hyderabad for 396 years until 1987.",
+      "It is of Indo-Islamic architecture style and is officially incorporated in the emblem of Telangana."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Minor spelling/grammar adjustments for dignified style"
+      ],
+      "final_text": "కుతుబ్ షాహీ చారిత్రక నిర్మాణం: చార్మినార్\n1591లో మహమ్మద్ కులీ కుతుబ్ షా గోల్కొండ నుండి రాజధానిని మార్చి దీనిని నిర్మించారు.\nహైదరాబాద్ నగర కేంద్రంగా వెలసి, 396 ఏళ్ల పాటు నగరంలోనే అత్యంత ఎత్తైన కట్టడంగా నిలిచింది.\nఇండో‑ఇస్లామిక్ శైలిలో రూపొందిన చార్మినార్, నేడు తెలంగాణ అధికారిక చిహ్నంలో విశిష్ట స్థానం పొందింది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-30T07:14:15+00:00"
   }
 ]
