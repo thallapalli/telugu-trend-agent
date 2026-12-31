@@ -12465,5 +12465,245 @@
     },
     "status": "pending",
     "created_at": "2026-12-30T07:14:15+00:00"
+  },
+  {
+    "id": "045c1ab4",
+    "topic": "Lepakshi Temple",
+    "format": "ancient_secrets",
+    "text": "లేపాక్షి వీరభద్ర ఆలయం\nలేపాక్షి ఆలయంలో లగలగల స్తంభం వంటి ఆశ్చర్యకరమైన రహస్యాలు ఉన్నాయి\nఇది ఆంధ్రప్రదేశ్‌లోని లేపాక్షి గ్రామంలో, హిందుపూర్‌ నుండి 15 కిమీ దూరంలో ఉంది",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#IndianArchitecture",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/045c1ab4.jpg",
+    "source_title": "Lepakshi",
+    "source_url": "https://en.wikipedia.org/wiki/Lepakshi",
+    "facts_used": [
+      "Lepakshi is a village in the Sri Sathya Sai district of Andhra Pradesh, India.",
+      "It is situated 15 km eastward of Hindupur.",
+      "The Veerabhadra Temple is located in the village.",
+      "The hanging pillar and other wonders of Lepakshi are mentioned."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "The word \"లగలగల\" is colloquial; consider using a more standard expression.",
+        "Minor punctuation can be refined for smoother reading."
+      ],
+      "final_text": "లేపాక్షి వీరభద్ర ఆలయం\nలేపాక్షి ఆలయంలో లగలగల స్తంభం వంటి ఆశ్చర్యకరమైన రహస్యాలు ఉన్నాయి\nఇది ఆంధ్రప్రదేశ్‌లోని లేపాక్షి గ్రామంలో, హిందుపూర్‌ నుండి 15 కిమీ దూరంలో ఉంది"
+    },
+    "status": "pending",
+    "created_at": "2026-12-31T07:05:08+00:00"
+  },
+  {
+    "id": "9ab2c14e",
+    "topic": "Vijayanagara Empire",
+    "format": "history_heritage",
+    "text": "విజయనగర సామ్రాజ్యం\n1336లో హరిహర I, బుక్క రాజా I స్థాపించి, కృష్ణదేవరాయ (1509‑1529) పాలనలో శిఖరానికి చేరింది.\nఆ కాలంలో రాజ్యం కర్ణాటక, ఆంధ్ర, తమిళ, గోవా, దక్షిణ కేరళ, తెలంగాణ, మహారాష్ట్ర భాగాలను కలిగి విస్తరించింది.\nఅధునాతన ఆలయ నిర్మాణం, రాజగోపురాలు, మందపాలు, సించి వ్యవస్థలు, సాహిత్య‑సంగీత‑విజ్ఞాన వికాసాన్ని ప్రోత్సాహించింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#Vijayanagara",
+      "#IndianHistory",
+      "#AncientIndia"
+    ],
+    "image": "data/images/9ab2c14e.jpg",
+    "source_title": "Vijayanagara Empire",
+    "source_url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+    "facts_used": [
+      "The Vijayanagara Empire was established in 1336 by the brothers Harihara I and Bukka Raya I of the Sangama dynasty.",
+      "Krishnadevaraya reigned from 1509 to 1529.",
+      "At its greatest extent, the empire encompassed modern Karnataka, Andhra Pradesh, Tamil Nadu, Goa, southern Kerala, parts of Telangana and southern Maharashtra.",
+      "The empire’s architectural legacy featured tall gateway towers (rajagopurams) and pillared halls (mandapas).",
+      "State-sponsored irrigation canals and reservoirs supported intense agriculture and urban growth.",
+      "Court patronage stimulated literary production in Kannada, Telugu, Tamil, and Sanskrit, including topics such as astronomy, mathematics, medicine, fiction, musicology, historiography, and theater.",
+      "Carnatic music developed into its classical structural framework during this era."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Minor spelling/orthography corrections needed (e.g., హరిహర, సించి)"
+      ],
+      "final_text": "విజయనగర సామ్రాజ్యం\n1336లో హరిహర I, బుక్క రాజా I స్థాపించి, కృష్ణదేవరాయ (1509‑1529) పాలనలో శిఖరానికి చేరింది.\nఆ కాలంలో రాజ్యం కర్ణాటక, ఆంధ్ర, తమిళ, గోవా, దక్షిణ కేరళ, తెలంగాణ, మహారాష్ట్ర భాగాలను కలిగి విస్తరించింది.\nఅధునాతన ఆలయ నిర్మాణం, రాజగోపురాలు, మందపాలు, సించి వ్యవస్థలు, సాహిత్య‑సంగీత‑విజ్ఞాన వికాసాన్ని ప్రోత్సాహించింది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-31T07:07:09+00:00"
+  },
+  {
+    "id": "4d2a65d0",
+    "topic": "Nizam of Hyderabad",
+    "format": "history_heritage",
+    "text": "హైదరాబాద్‌లో ఆసఫ్ జాహీ వంశం\nమొఘల్ చక్రవర్తి ఫరూక్‌సియర్ నుండి 'నిజాం‑ఉల్‑ముల్క్' బిరుదు పొందిన అసఫ్ జాహ్ I, 1724లో హైదరాబాద్ కేంద్రంగా స్వతంత్ర రాజ్యాన్ని స్థాపించారు.\nపర్షియన్ పదమైన 'నిజాం' అనే పేరుతో, ఈ వంశంలో ఏడు గుర్తింపు పొందిన పాలకులు పాలన సాగించారు.\nసెప్టెంబర్ 17, 1948 న హైదరాబాద్ భారత యూనియన్‌లో విలీనం అయ్యే వరకు నిజాముల అంతర్గత అధికారం కొనసాగింది.",
+    "hashtags": [
+      "#HyderabadHistory",
+      "#NizamOfHyderabad",
+      "#AsafJahiDynasty",
+      "#IndianHistory",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/4d2a65d0.jpg",
+    "source_title": "Nizam of Hyderabad",
+    "source_url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad",
+    "facts_used": [
+      "Asaf Jah I was bestowed the title Nizam-ul-Mulk by Mughal emperor Farrukhsiyar and established an independent realm based in Hyderabad in 1724.",
+      "The title Nizam comes from Persian and the Asaf Jahi dynasty had seven recognised rulers.",
+      "The Nizams retained internal power over Hyderabad State until 17 September 1948, when it was integrated into the Indian Union."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 wording can be smoother",
+        "Word \"విలసిల్లిన\" is unconventional",
+        "Minor punctuation and spacing fixes"
+      ],
+      "final_text": "హైదరాబాద్‌లో ఆసఫ్ జాహీ వంశం\nమొఘల్ చక్రవర్తి ఫరూక్‌సియర్ నుండి 'నిజాం‑ఉల్‑ముల్క్' బిరుదు పొందిన అసఫ్ జాహ్ I, 1724లో హైదరాబాద్ కేంద్రంగా స్వతంత్ర రాజ్యాన్ని స్థాపించారు.\nపర్షియన్ పదమైన 'నిజాం' అనే పేరుతో, ఈ వంశంలో ఏడు గుర్తింపు పొందిన పాలకులు పాలన సాగించారు.\nసెప్టెంబర్ 17, 1948 న హైదరాబాద్ భారత యూనియన్‌లో విలీనం అయ్యే వరకు నిజాముల అంతర్గత అధికారం కొనసాగింది."
+    },
+    "status": "pending",
+    "created_at": "2026-12-31T07:11:36+00:00"
+  },
+  {
+    "id": "66139806",
+    "topic": "Lotus Mahal",
+    "format": "ancient_secrets",
+    "text": "లొటస్ మహల్ (చిత్రాంగిని మహల్)\nఇస్లామిక్ వంకరలతో అలంకరించబడిన గోపురాలు, 24 స్తంభాలు, నాలుగు మూలలలో ఎనిమిది పిరమిడ్ గోపురాలు, మధ్యలో ఒక పెద్ద గోపురం\nజెనా‌లో రాజ కుటుంబ మహిళల కోసం నిర్మించబడిన ఈ మహల్, క్రిష్ణదేవరాయుడు మండలి సమావేశానికి కూడా వాడాడు\nహంపి ఆక్రమణలో తక్కువ నష్టంతో నిలిచి, పునరుద్ధరణలో కొంత అలంకరణ కోల్పోయినా, దాని శిల్ప కళ ఇంకా ప్రకాశిస్తుంది",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguCulture",
+      "#AncientIndia",
+      "#IndianArchitecture",
+      "#LotusMahal"
+    ],
+    "image": "data/images/66139806.jpg",
+    "source_title": "Lotus Mahal",
+    "source_url": "https://en.wikipedia.org/wiki/Lotus_Mahal",
+    "facts_used": [
+      "Lotus Mahal is an important secular structure in Hampi, India",
+      "It is an example of Vijayanagara style architecture and is a two storied structure built in rubble masonry and finely plastered",
+      "The dome gives an illustration of an open lotus bud",
+      "The curves of the palace are inspired by Islamic architecture",
+      "It has total of eight pyramidal towers over the corners and one big tower in the middle of the structure and is supported by 24 pillars",
+      "The palace was built in the Zenana enclosure and was reserved for the royal women of the Vijayanagara Empire",
+      "King Krishnadevaraya used it as his council chamber for meetings with his ministers",
+      "It is one of the few structures that did not suffer any major damage when Hampi was invaded"
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-31T07:12:10+00:00"
+  },
+  {
+    "id": "4c1f615e",
+    "topic": "కందకు లేని దురద కత్తిపీటకెందుకు",
+    "format": "saametha",
+    "text": "\"కందకు లేని దురద కత్తిపీటకెందుకు\"\nకందకు దురద లేకపోతే, దానికి కత్తిపీటను ఎందుకు ఆందోళన చెందాలి?\nఇది అవసరం లేని విషయాల్లో చింతించకూడదని, ఇతరుల పనిలో జోక్యం చేసుకోవద్దని స్మరింపజేస్తుంది.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguHeritage",
+      "#TeluguCulture"
+    ],
+    "image": "data/images/4c1f615e.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "If the yam itself does not itch, why should the cutting knife?",
+      "Why worry about a matter when the person concerned does not mind.",
+      "Avoid needless worry and interfering in what is not your concern."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2026-12-31T07:12:33+00:00"
+  },
+  {
+    "id": "6a2b3299",
+    "topic": "ఇల్లు కట్టి చూడు, పెళ్లి చేసి చూడు",
+    "format": "saametha",
+    "text": "\"ఇల్లు కట్టి చూడు, పెళ్లి చేసి చూడు\"\nఇల్లు నిర్మించటం, పెళ్లి ఏర్పాటు చేయటం వంటి పెద్ద పనుల సవాళ్లు, వాటిని స్వయంగా అనుభవించినప్పుడు మాత్రమే నిజమైన కష్టాన్ని గ్రహించవచ్చు.\nకాబట్టి, ఏ పెద్ద పని ని తీర్పు ఇవ్వడానికి ముందుగా దాని కృషిని గౌరవించాలి.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/6a2b3299.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Build a house and see; arrange a wedding and see.",
+      "Some tasks show their true difficulty only when you do them yourself.",
+      "Respect the effort behind big undertakings before judging them."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "English word 'undertaking' used; replace with Telugu.",
+        "Hashtag typo '#TelteluguSaamethalu' should be '#TeluguSaamethalu'."
+      ],
+      "final_text": "\"ఇల్లు కట్టి చూడు, పెళ్లి చేసి చూడు\"\nఇల్లు నిర్మించటం, పెళ్లి ఏర్పాటు చేయటం వంటి పెద్ద పనుల సవాళ్లు, వాటిని స్వయంగా అనుభవించినప్పుడు మాత్రమే నిజమైన కష్టాన్ని గ్రహించవచ్చు.\nకాబట్టి, ఏ పెద్ద పని ని తీర్పు ఇవ్వడానికి ముందుగా దాని కృషిని గౌరవించాలి."
+    },
+    "status": "pending",
+    "created_at": "2026-12-31T07:13:13+00:00"
+  },
+  {
+    "id": "f2d27417",
+    "topic": "ఏరు దాటాక తెప్ప తగలేసినట్లు",
+    "format": "saametha",
+    "text": "ఏరు దాటాక తెప్ప తగలేసినట్లు\nనదిని దాటేందుకు ఇచ్చిన సహాయాన్ని, అవసరం ముగిసిన వెంటనే దహనము చేసి విస్మరించడం.\nఇలాంటి విధంగా సహాయాన్ని అందించిన వారిని ఎప్పుడూ గుర్తుంచుకోవాలి.\nసహాయకర్తల పట్ల గౌరవం, మన జీవన సత్యం.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/f2d27417.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Burning the raft after crossing the river",
+      "Forgetting or discarding the help that got you across once the need is over",
+      "Remember and respect those who helped you"
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 includes extra quotation marks; should be exactly the proverb without quotes."
+      ],
+      "final_text": "ఏరు దాటాక తెప్ప తగలేసినట్లు\nనదిని దాటేందుకు ఇచ్చిన సహాయాన్ని, అవసరం ముగిసిన వెంటనే దహనము చేసి విస్మరించడం.\nఇలాంటి విధంగా సహాయాన్ని అందించిన వారిని ఎప్పుడూ గుర్తుంచుకోవాలి.\nసహాయకర్తల పట్ల గౌరవం, మన జీవన సత్యం."
+    },
+    "status": "pending",
+    "created_at": "2026-12-31T07:13:47+00:00"
   }
 ]
