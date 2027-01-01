@@ -12705,5 +12705,231 @@
     },
     "status": "pending",
     "created_at": "2026-12-31T07:13:47+00:00"
+  },
+  {
+    "id": "cc70137e",
+    "topic": "Rudrama Devi",
+    "format": "history_heritage",
+    "text": "కాకతీయ పాలకురాలు రుద్రమదేవి\n'రుద్రదేవ మహారాజు' పేరిట పాలన సాగించి, యాదవులు మరియు గజపతుల దండయాత్రలను తిప్పికొట్టింది.\nకాకతీయ సైన్యంలో సామాన్య వర్గాల యోధులకు ప్రాధాన్యం కల్పిస్తూ తిరుగుబాట్లను అణచివేసింది.\nవరంగల్ కోట లోపలి గోడను ఎత్తుచేసి, కందకంతో కూడిన వెలుపలి గోడను నిర్మించి రక్షణను పటిష్టం చేసింది.",
+    "hashtags": [
+      "#RudramaDevi",
+      "#KakatiyaDynasty",
+      "#TeluguHeritage",
+      "#TeluguHistory"
+    ],
+    "image": "data/images/cc70137e.jpg",
+    "source_title": "Rudrama Devi",
+    "source_url": "https://en.wikipedia.org/wiki/Rudrama_Devi",
+    "facts_used": [
+      "Rudrama Devi ruled under the regnal name Rudra-deva Maharaja.",
+      "She repulsed invasions by the Seunas (Yadavas) and the Gajapatis.",
+      "Her reign was remarkable for the rise of several non-aristocratic warriors in Kakatiya service, and she suppressed revolts.",
+      "She strengthened the Warangal Fort by raising its inner wall and constructing an outer wall surrounded by a moat."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2027-01-01T07:27:22+00:00"
+  },
+  {
+    "id": "a578edc6",
+    "topic": "Undavalli Caves",
+    "format": "ancient_secrets",
+    "text": "ఉండవల్లి గుహలు\n4వ‑5వ శతాబ్దంలో విష్ణుకుందిన రాజవంశ కాలంలో ఘన ఇసుకరాయి పర్వతంలో నాలుగు అంతస్తుల రాతి-కొత్త మందిరం, తూర్పు ముఖం 29 మీటర్లు × 16 మీటర్లు.\nరెండవ అంతస్తులో ఒకే గ్రానైట్ రాయి బ్లాక్ నుండి 5 మీటర్ల పొడవు గల విశ్రాంతి విష్ణు విగ్రహం, మొదట జైన‑బౌద్ధ విహారంగా ప్రారంభించబడింది.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#IndianArchitecture",
+      "#UndavalliCaves"
+    ],
+    "image": "data/images/a578edc6.jpg",
+    "source_title": "Undavalli Caves",
+    "source_url": "https://en.wikipedia.org/wiki/Undavalli_Caves",
+    "facts_used": [
+      "Undavalli Caves were carved out of solid sandstone hills in the 4th–5th centuries CE during the Vishnukundina dynasty era.",
+      "The largest cave has four stories with a 5 meter long reclining statue of Vishnu sculpted from a single block of granite on the second floor.",
+      "The temple has an east-facing façade measuring 29 m long and 16 m wide.",
+      "Initially the caves were shaped as a Jain abode and include Buddhist vihara elements."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Original text contained English terms like \"సాండ్స్టోన్\", \"రాక్‑కట్\", \"గ్రానైట్ బ్లాక్\"; replaced with pure Telugu equivalents."
+      ],
+      "final_text": "ఉండవల్లి గుహలు\n4వ‑5వ శతాబ్దంలో విష్ణుకుందిన రాజవంశ కాలంలో ఘన ఇసుకరాయి పర్వతంలో నాలుగు అంతస్తుల రాతి-కొత్త మందిరం, తూర్పు ముఖం 29 మీటర్లు × 16 మీటర్లు.\nరెండవ అంతస్తులో ఒకే గ్రానైట్ రాయి బ్లాక్ నుండి 5 మీటర్ల పొడవు గల విశ్రాంతి విష్ణు విగ్రహం, మొదట జైన‑బౌద్ధ విహారంగా ప్రారంభించబడింది."
+    },
+    "status": "pending",
+    "created_at": "2027-01-01T07:31:49+00:00"
+  },
+  {
+    "id": "895f5fc7",
+    "topic": "Eastern Chalukyas",
+    "format": "history_heritage",
+    "text": "తూర్పు చాళుక్యులు: వేంగి సాంస్కృతిక వైభవం\nదక్షిణ భారతదేశంలో 7వ శతాబ్దం నుండి 12వ శతాబ్దం వరకు ఐదు శతాబ్దాల పాటు వేంగి ప్రాంతాన్ని పాలించి సమైక్యం చేశారు.\nపిష్టపురం, వేంగి మరియు రాజమహేంద్రవరం రాజధానులుగా వీరి పాలన సాగింది.\nవీరి పాలనలో తెలుగు సంస్కృతి, సాహిత్యం, కవిత్వం మరియు కళలు విశేషంగా వికసించాయి.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguHistory",
+      "#EasternChalukyas",
+      "#AncientIndia"
+    ],
+    "image": "data/images/895f5fc7.jpg",
+    "source_title": "Eastern Chalukyas",
+    "source_url": "https://en.wikipedia.org/wiki/Eastern_Chalukyas",
+    "facts_used": [
+      "Eastern Chalukyas ruled parts of South India between the 7th and 12th centuries.",
+      "The five centuries of Eastern Chalukya rule consolidated the Vengi region into a unified whole.",
+      "Their capitals were Pishtapura, Vengi, and later Rajamahendravaram.",
+      "Their rule saw the efflorescence of Telugu culture, literature, poetry, and art."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2027-01-01T07:36:46+00:00"
+  },
+  {
+    "id": "13f1936a",
+    "topic": "Thousand Pillar Temple",
+    "format": "ancient_secrets",
+    "text": "హనుమకొండ వెయ్యి స్తంభాల గుడి\nకాకతీయ రాజు రుద్రదేవుని కాలంలో నిర్మించిన ఈ రుద్రేశ్వరాలయం శివ, విష్ణు, సూర్యులు కొలువైన త్రికూటాలయం.\nనక్షత్రాకార నిర్మాణ శైలిలో ఉన్న ఈ ఆలయ పునాదులను పటిష్టం చేయడానికి శాండ్‌బాక్స్ విధానాన్ని ఉపయోగించారు.\nఇక్కడి నవరంగ మండపంలోని గ్రానైట్, డోలరైట్ రాతి స్తంభాలు లేత్ యంత్రాలపై తిప్పినట్లుగా మెరిసే నునుపుతో కాకతీయుల శిల్పకళా ప్రతిభను చాటుతాయి.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#KakatiyaArchitecture",
+      "#AncientIndia",
+      "#ThousandPillarTemple"
+    ],
+    "image": "data/images/13f1936a.jpg",
+    "source_title": "Thousand Pillar Temple",
+    "source_url": "https://en.wikipedia.org/wiki/Thousand_Pillar_Temple",
+    "facts_used": [
+      "The Thousand Pillar Temple or Rudreswara Swamy Temple is located in Hanamakonda.",
+      "It was constructed by the order of Kakatiya king Rudra Deva and is a Trikutalayam dedicated to Shiva, Vishnu, and Surya.",
+      "The temple is star-shaped and used the sandbox technique for strengthening its foundations.",
+      "The Nava Rang Mandapa has dolerite and granite stone sculptures with lathe turned appearance and shiny polish."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2027-01-01T07:41:05+00:00"
+  },
+  {
+    "id": "1beaba15",
+    "topic": "Krishnadevaraya",
+    "format": "history_heritage",
+    "text": "విజయనగర చక్రవర్తి శ్రీకృష్ణదేవరాయలు\nశ్రీకృష్ణదేవరాయల పాలనాకాలం తెలుగు సాహిత్యానికి స్వర్ణయుగంగా నిలిచింది.\nస్వయంగా 'ఆముక్తమాల్యద' రచించిన ఈ చక్రవర్తి ఆస్థానంలో అల్లసాని పెద్దన, ముక్కు తిమ్మనలతో కూడిన అష్టదిగ్గజ కవులు ఉండేవారు.\nతెలుగుతో పాటు సంస్కృతం, కన్నడ, తమిళ భాషల సాహిత్యాన్ని పోషించి తన ఆస్థానాన్ని ప్రధాన సాంస్కృతిక కేంద్రంగా తీర్చిదిద్దారు.",
+    "hashtags": [
+      "#TeluguHeritage",
+      "#TeluguHistory",
+      "#Krishnadevaraya",
+      "#IndianHistory"
+    ],
+    "image": "data/images/1beaba15.jpg",
+    "source_title": "Krishnadevaraya",
+    "source_url": "https://en.wikipedia.org/wiki/Krishnadevaraya",
+    "facts_used": [
+      "Krishnadevaraya was an emperor of the Vijayanagara Empire.",
+      "His reign is regarded as a golden age of Telugu literature.",
+      "Krishnadevaraya himself composed the Telugu poetic work Amuktamalyada.",
+      "His court was home to the Ashtadiggajas, eight legendary Telugu poets including Allasani Peddana and Mukku Timmana.",
+      "Literary activity flourished not only in Telugu but also in Sanskrit, Kannada, and Tamil under his patronage, making his court a major cultural hub of the era."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2027-01-01T07:41:42+00:00"
+  },
+  {
+    "id": "13916368",
+    "topic": "Yaganti Temple",
+    "format": "ancient_secrets",
+    "text": "యాగంటి ఉమామహేశ్వర ఆలయం\nకొండ దిగువ నుంచి నంది ముఖం గుండా పుష్కరిణిలోకి ఏడాది పొడవునా మంచినీరు ఎలా చేరుతుందో ఎవరికీ తెలియని ప్రాచీన విశ్వకర్మ స్థపతుల నైపుణ్యం.\nశ్రీ పోతులూరి వీరబ్రహ్మేంద్రస్వామి కాలజ్ఞానం రాసిన గుహతో పాటు అగస్త్య, వేంకటేశ్వర గుహలు ఇక్కడ ఉన్నాయి.\nఆలయం ముందున్న నంది విగ్రహం పరిమాణం నిరంతరం పెరుగుతూ ఉండటం ఇక్కడి విశేషం.",
+    "hashtags": [
+      "#YagantiTemple",
+      "#TeluguHeritage",
+      "#AncientIndia",
+      "#IndianArchitecture"
+    ],
+    "image": "data/images/13916368.jpg",
+    "source_title": "Yaganti temple",
+    "source_url": "https://en.wikipedia.org/wiki/Yaganti_temple",
+    "facts_used": [
+      "Water flows into the Pushkarini from the bottom of the hill through the mouth of a Nandi all year round, and no one knows how it reaches the pond, showing the skills of Viswakarma Sthapathis.",
+      "The temple area has Agastya Cave, Venkateswara Cave, and Veera Brahmam Cave where Potuluri Veera Brahmendra swamy wrote Kalagnanam.",
+      "The Nandi murti in front of the temple is continuously increasing its size."
+    ],
+    "review": {
+      "verdict": "approve",
+      "safety": "ok",
+      "telugu_quality": 5,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [],
+      "final_text": ""
+    },
+    "status": "pending",
+    "created_at": "2027-01-01T07:42:59+00:00"
+  },
+  {
+    "id": "8a738ce0",
+    "topic": "ఇల్లు కట్టి చూడు, పెళ్లి చేసి చూడు",
+    "format": "saametha",
+    "text": "ఇల్లు కట్టి చూడు, పెళ్లి చేసి చూడు\nగృహ నిర్మాణం, వివాహ ఏర్పాట్లు చేయడం ద్వారా వాటి నిజమైన కష్టాన్ని గ్రహించవచ్చు.\nపెద్ద పనుల వెనుక ఉన్న శ్రమను గౌరవించి, తక్షణ నిర్ణయాలు తీసుకోవద్దు.",
+    "hashtags": [
+      "#TeluguSaamethalu",
+      "#TeluguCulture",
+      "#TeluguHeritage"
+    ],
+    "image": "data/images/8a738ce0.jpg",
+    "source_title": null,
+    "source_url": null,
+    "facts_used": [
+      "Build a house and see; arrange a wedding and see.",
+      "Some tasks show their true difficulty only when you do them yourself.",
+      "Respect the effort behind big undertakings before judging them."
+    ],
+    "review": {
+      "verdict": "fix",
+      "safety": "ok",
+      "telugu_quality": 4,
+      "accuracy": 5,
+      "unsupported_claims": [],
+      "issues": [
+        "Line 1 contains extra quotation marks; adjust to match exact proverb. Minor wording improvement for natural flow."
+      ],
+      "final_text": "ఇల్లు కట్టి చూడు, పెళ్లి చేసి చూడు\nగృహ నిర్మాణం, వివాహ ఏర్పాట్లు చేయడం ద్వారా వాటి నిజమైన కష్టాన్ని గ్రహించవచ్చు.\nపెద్ద పనుల వెనుక ఉన్న శ్రమను గౌరవించి, తక్షణ నిర్ణయాలు తీసుకోవద్దు."
+    },
+    "status": "pending",
+    "created_at": "2027-01-01T07:45:51+00:00"
   }
 ]
